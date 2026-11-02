@@ -1,0 +1,22 @@
+{
+  "edits": 32,
+  "lyric_edits": 0,
+  "summary": {
+    "none": {
+      "genre_gain": 0.15205811825580895,
+      "chroma_similarity": 0.8712436545174569
+    },
+    "uniform": {
+      "genre_gain": 0.16733890981413424,
+      "chroma_similarity": 0.9163185262586921
+    },
+    "structure_controller": {
+      "genre_gain": 0.12605233979411423,
+      "chroma_similarity": 0.9021845078095794
+    }
+  },
+  "structure_vs_uniform_wins": {
+    "genre_gain": 8,
+    "chroma_similarity": 10
+  }
+}

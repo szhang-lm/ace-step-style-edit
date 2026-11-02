@@ -1,0 +1,104 @@
+[
+  {
+    "song": "The_Boxer",
+    "genre": "jazz",
+    "reference_words": 46,
+    "none": {
+      "text": "Oh, oh, oh, oh.",
+      "coverage": 0.0
+    },
+    "uniform": {
+      "text": "Oh, oh, oh.",
+      "coverage": 0.0
+    },
+    "structure_controller": {
+      "text": "Tell me everything.",
+      "coverage": 0.0
+    }
+  },
+  {
+    "song": "The_Boxer",
+    "genre": "rock",
+    "reference_words": 46,
+    "none": {
+      "text": "Oh.",
+      "coverage": 0.0
+    },
+    "uniform": {
+      "text": "Stand up, stand to fight. Everybody's a dream. He's never made every glove ever lean and down. It's a shame.",
+      "coverage": 0.10869565217391304
+    },
+    "structure_controller": {
+      "text": "Stand a box on a fire by his train, and he carries every razor, every clumsy glove that laid him down. Machine.",
+      "coverage": 0.30434782608695654
+    }
+  },
+  {
+    "song": "Time",
+    "genre": "jazz",
+    "reference_words": 32,
+    "none": {
+      "text": "Ah.",
+      "coverage": 0.0
+    },
+    "uniform": {
+      "text": "Never let them in. Never let them spend my money.",
+      "coverage": 0.03125
+    },
+    "structure_controller": {
+      "text": "It's an invisible, simple thing. It's a bird that's going home to make it happen. There's nothing left for.",
+      "coverage": 0.21875
+    }
+  },
+  {
+    "song": "Time",
+    "genre": "rock",
+    "reference_words": 32,
+    "none": {
+      "text": "I'm not the only one.",
+      "coverage": 0.03125
+    },
+    "uniform": {
+      "text": "Living in the city, living.",
+      "coverage": 0.0625
+    },
+    "structure_controller": {
+      "text": "God is invisible to your eyes, and the man is going home. There's nothing left for",
+      "coverage": 0.34375
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "genre": "jazz",
+    "reference_words": 50,
+    "none": {
+      "text": "Oh, oh, oh.",
+      "coverage": 0.0
+    },
+    "uniform": {
+      "text": "They can work it out. They can work it out. Think of what you're saying. Say.",
+      "coverage": 0.28
+    },
+    "structure_controller": {
+      "text": "We can work it out. We can work it out. Think of what you're saying. You can get it wrong, still think that it's alright. Think of what I'm saying. We can work it out and get it straight. Don't say goodbye.",
+      "coverage": 0.78
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "genre": "rock",
+    "reference_words": 50,
+    "none": {
+      "text": "I'm not the one who's been waiting for you.",
+      "coverage": 0.02
+    },
+    "uniform": {
+      "text": "We can work it out. We can work it out. Think of what you say. You can get it wrong. Still you think that it's alright. Think of what I'm saying. I'll say goodnight.",
+      "coverage": 0.62
+    },
+    "structure_controller": {
+      "text": "We can work it out. We can work it out. Think of what you're saying. If you get it wrong, still you think that it's alright. Think of what I'm saying. We can work it out and get it straight. I'll say goodnight.",
+      "coverage": 0.82
+    }
+  }
+]

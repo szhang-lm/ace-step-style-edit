@@ -52,6 +52,11 @@ except ImportError:
 # Opt-in sampler-side correction for SNR-t bias; see the `dcw_*` kwargs
 # on `generate_audio` and docs/en/DCW.md for details.
 from acestep.models.common.dcw_correction import DCWCorrector
+from acestep.models.common.dynamic_controller_runtime import (
+    apply_dynamic_injection,
+    load_dynamic_controller_from_env,
+    pool_runtime_condition,
+)
 from acestep.models.common.vocal_noise_schedule import (
     apply_source_context_gate,
     context_gate_strength_from_env,
@@ -2077,6 +2082,19 @@ class AceStepConditionGenerationModel(AceStepPreTrainedModel):
             audio_codes=audio_codes,
             source_context_gate=source_context_gate,
         )
+        dynamic_controller = load_dynamic_controller_from_env(
+            src_latents, encoder_hidden_states.shape[-1]
+        )
+        dynamic_condition = (
+            pool_runtime_condition(encoder_hidden_states, encoder_attention_mask)
+            if dynamic_controller is not None
+            else None
+        )
+        if dynamic_controller is not None:
+            run_logger.info(
+                "[generate_audio] Dynamic source-path controller enabled: parameters={}",
+                sum(parameter.numel() for parameter in dynamic_controller.parameters()),
+            )
         
         encoder_hidden_states_non_cover, encoder_attention_mask_non_cover, context_latents_non_cover = None, None, None
         if audio_cover_strength < 1.0:
@@ -2310,6 +2328,16 @@ class AceStepConditionGenerationModel(AceStepPreTrainedModel):
                     vocal_spec.mask,
                     t_after_step,
                     strength=vocal_spec.anchor_strength,
+                )
+
+            if dynamic_controller is not None:
+                xt, _ = apply_dynamic_injection(
+                    dynamic_controller,
+                    xt,
+                    src_latents,
+                    noise,
+                    dynamic_condition,
+                    t_after_step,
                 )
 
             prev_vt = vt

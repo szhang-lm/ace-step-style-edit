@@ -1,0 +1,26 @@
+{
+  "uniform_validation_loss": 2.358999729156494,
+  "learned_validation_loss": 2.363823890686035,
+  "relative_improvement": -0.002045003002720135,
+  "mask_mean": 0.07833333313465118,
+  "mean_channel_std": 0.000986885861493647,
+  "mean_temporal_std": 0.0006033892277628183,
+  "validation_starts": [
+    400
+  ],
+  "curve": [
+    {
+      "step": 0,
+      "reconstruction": 2.4891109466552734,
+      "mean": 0.07833332568407059
+    }
+  ],
+  "source": "experiments/data/covers80_probe/faith/source.wav",
+  "target": "experiments/data/covers80_probe/faith/cover.wav",
+  "target_role": "loss_only",
+  "steps": 1,
+  "budget": 0.078333333,
+  "objective": "eight_step_latent_reconstruction",
+  "retained_timestep": 0.375,
+  "parameters": 96112
+}

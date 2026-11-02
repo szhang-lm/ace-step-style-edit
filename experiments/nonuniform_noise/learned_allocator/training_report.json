@@ -1,0 +1,18 @@
+{
+  "all_precision": 0.7404255319148936,
+  "all_recall": 0.7404255319148936,
+  "all_f1": 0.7404255319148936,
+  "all_iou": 0.5878378378378378,
+  "validation_precision": 0.07575757575757576,
+  "validation_recall": 0.07575757575757576,
+  "validation_f1": 0.07575757575757576,
+  "validation_iou": 0.03937007874015748,
+  "teacher_mean": 0.07833333313465118,
+  "raw_mean": 0.0575394481420517,
+  "parameters": 54865,
+  "source": "/Users/kkszhang/project/毕设/experiments/cover_test_kit/sources/chinese_female_120s.wav",
+  "teacher_mask": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/masks/vocal_mask_onset_budget_3000.npy",
+  "learned_mean": 0.07833333313465118,
+  "steps": 800,
+  "seed": 20261017
+}

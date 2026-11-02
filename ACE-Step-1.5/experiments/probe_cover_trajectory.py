@@ -23,6 +23,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 
 def parse_args() -> argparse.Namespace:
+    """Read source, real-cover reference, conditioning, and probe settings."""
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, required=True)
     parser.add_argument("--target", type=Path, required=True)
@@ -31,7 +32,28 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--seed", type=int, default=20261014)
     parser.add_argument("--steps", type=int, default=8)
     parser.add_argument("--cover-noise-strength", type=float, default=0.2)
+    parser.add_argument("--audio-cover-strength", type=float, default=1.0)
+    parser.add_argument("--shift", type=float, default=3.0)
+    parser.add_argument("--lyrics-file", type=Path)
+    parser.add_argument("--lyrics-manifest", type=Path)
+    parser.add_argument("--lyrics-song")
+    parser.add_argument("--vocal-language", default="en")
     return parser.parse_args()
+
+
+def _load_lyrics(args: argparse.Namespace) -> str:
+    """Load lyrics from a text file or an enriched Covers80 manifest."""
+    if args.lyrics_file is not None:
+        return args.lyrics_file.read_text(encoding="utf-8").strip()
+    if args.lyrics_manifest is None:
+        return ""
+    if not args.lyrics_song:
+        raise ValueError("--lyrics-song is required with --lyrics-manifest")
+    manifest = json.loads(args.lyrics_manifest.read_text(encoding="utf-8"))
+    matches = [pair for pair in manifest["pairs"] if pair["song"] == args.lyrics_song]
+    if len(matches) != 1:
+        raise ValueError(f"expected one manifest record for {args.lyrics_song}")
+    return str(matches[0]["transcript_a"]).strip()
 
 
 def load_audio(path: Path) -> torch.Tensor:
@@ -48,8 +70,10 @@ def cosine(first: torch.Tensor, second: torch.Tensor) -> float:
 
 
 def main() -> None:
+    """Generate one cover while recording its denoising trajectory."""
     args = parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
+    lyrics = _load_lyrics(args)
     handler = AceStepHandler()
     status, initialized = handler.initialize_service(
         project_root=str(REPO_ROOT),
@@ -117,12 +141,13 @@ def main() -> None:
         task_type="cover",
         src_audio=str(args.source),
         caption=args.caption,
-        lyrics="",
+        lyrics=lyrics,
         instrumental=False,
-        vocal_language="en",
-        audio_cover_strength=1.0,
+        vocal_language=args.vocal_language,
+        audio_cover_strength=args.audio_cover_strength,
         cover_noise_strength=args.cover_noise_strength,
         inference_steps=args.steps,
+        shift=args.shift,
         guidance_scale=1.0,
         thinking=False,
         use_cot_metas=False,
@@ -157,6 +182,12 @@ def main() -> None:
         "seed": args.seed,
         "steps_requested": args.steps,
         "cover_noise_strength": args.cover_noise_strength,
+        "audio_cover_strength": args.audio_cover_strength,
+        "shift": args.shift,
+        "lyrics_file": str(args.lyrics_file) if args.lyrics_file else None,
+        "lyrics_manifest": str(args.lyrics_manifest) if args.lyrics_manifest else None,
+        "lyrics_song": args.lyrics_song,
+        "vocal_language": args.vocal_language,
         "latent_frames": length,
         "source_cover_latent_cosine": cosine(source_latent, target_latent),
         "source_cover_latent_mse": float(
@@ -182,7 +213,14 @@ def main() -> None:
         },
         args.output_dir / "trajectory_tensors.pt",
     )
-    print(json.dumps(summary, ensure_ascii=False, indent=2, default=str))
+    print(
+        json.dumps(
+            {"summary": str(output_path),
+             "generated_audio": [str(item["path"]) for item in result.audios]},
+            ensure_ascii=False,
+            indent=2,
+        )
+    )
 
 
 if __name__ == "__main__":

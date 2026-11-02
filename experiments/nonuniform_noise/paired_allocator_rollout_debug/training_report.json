@@ -1,0 +1,29 @@
+{
+  "uniform_validation_loss": 1.7806423902511597,
+  "learned_validation_loss": 1.780007243156433,
+  "relative_improvement": 0.0003566954814756347,
+  "mask_mean": 0.07833332568407059,
+  "mean_channel_std": 0.0009307060390710831,
+  "mean_temporal_std": 0.0006466289050877094,
+  "validation_starts": [
+    500,
+    1125,
+    1750,
+    2375
+  ],
+  "curve": [
+    {
+      "step": 0,
+      "reconstruction": 1.427285075187683,
+      "mean": 0.07833333313465118
+    }
+  ],
+  "source": "/Users/kkszhang/project/毕设/experiments/cover_test_kit/sources/chinese_female_120s.wav",
+  "target": "/Users/kkszhang/project/毕设/experiments/cover_test_kit/04_corrected_covers/chinese_female_jazz.wav",
+  "target_role": "loss_only",
+  "steps": 1,
+  "budget": 0.078333333,
+  "objective": "eight_step_latent_reconstruction",
+  "retained_timestep": 0.375,
+  "parameters": 96112
+}

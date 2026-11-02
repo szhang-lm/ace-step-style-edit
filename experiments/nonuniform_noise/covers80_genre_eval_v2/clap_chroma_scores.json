@@ -1,0 +1,122 @@
+[
+  {
+    "song": "The_Boxer",
+    "genre": "jazz",
+    "original_score": 0.36342301964759827,
+    "none": {
+      "genre_score": 0.6099944114685059,
+      "genre_gain": 0.2465713918209076,
+      "chroma_similarity": 0.8232464045286179
+    },
+    "uniform": {
+      "genre_score": 0.5047816634178162,
+      "genre_gain": 0.1413586437702179,
+      "chroma_similarity": 0.8692101985216141
+    },
+    "structure_controller": {
+      "genre_score": 0.47306862473487854,
+      "genre_gain": 0.10964560508728027,
+      "chroma_similarity": 0.8725083470344543
+    }
+  },
+  {
+    "song": "The_Boxer",
+    "genre": "rock",
+    "original_score": 0.23563826084136963,
+    "none": {
+      "genre_score": 0.4844711720943451,
+      "genre_gain": 0.24883291125297546,
+      "chroma_similarity": 0.9188890904188156
+    },
+    "uniform": {
+      "genre_score": 0.4786432087421417,
+      "genre_gain": 0.2430049479007721,
+      "chroma_similarity": 0.8817318677902222
+    },
+    "structure_controller": {
+      "genre_score": 0.3546128571033478,
+      "genre_gain": 0.11897459626197815,
+      "chroma_similarity": 0.8836788907647133
+    }
+  },
+  {
+    "song": "Time",
+    "genre": "jazz",
+    "original_score": 0.41377949714660645,
+    "none": {
+      "genre_score": 0.636734664440155,
+      "genre_gain": 0.22295516729354858,
+      "chroma_similarity": 0.8137163817882538
+    },
+    "uniform": {
+      "genre_score": 0.5851983428001404,
+      "genre_gain": 0.17141884565353394,
+      "chroma_similarity": 0.8374374955892563
+    },
+    "structure_controller": {
+      "genre_score": 0.5233873128890991,
+      "genre_gain": 0.10960781574249268,
+      "chroma_similarity": 0.8664920479059219
+    }
+  },
+  {
+    "song": "Time",
+    "genre": "rock",
+    "original_score": 0.27408096194267273,
+    "none": {
+      "genre_score": 0.5134628415107727,
+      "genre_gain": 0.23938187956809998,
+      "chroma_similarity": 0.8549280613660812
+    },
+    "uniform": {
+      "genre_score": 0.46958622336387634,
+      "genre_gain": 0.1955052614212036,
+      "chroma_similarity": 0.8870567977428436
+    },
+    "structure_controller": {
+      "genre_score": 0.34988483786582947,
+      "genre_gain": 0.07580387592315674,
+      "chroma_similarity": 0.893862746655941
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "genre": "jazz",
+    "original_score": 0.2796635031700134,
+    "none": {
+      "genre_score": 0.34674072265625,
+      "genre_gain": 0.06707721948623657,
+      "chroma_similarity": 0.8715765029191971
+    },
+    "uniform": {
+      "genre_score": 0.4491744935512543,
+      "genre_gain": 0.16951099038124084,
+      "chroma_similarity": 0.9474868774414062
+    },
+    "structure_controller": {
+      "genre_score": 0.3897555470466614,
+      "genre_gain": 0.11009204387664795,
+      "chroma_similarity": 0.9546675011515617
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "genre": "rock",
+    "original_score": 0.4409153461456299,
+    "none": {
+      "genre_score": 0.4024854302406311,
+      "genre_gain": -0.03842991590499878,
+      "chroma_similarity": 0.8732168078422546
+    },
+    "uniform": {
+      "genre_score": 0.4783991277217865,
+      "genre_gain": 0.037483781576156616,
+      "chroma_similarity": 0.9352496638894081
+    },
+    "structure_controller": {
+      "genre_score": 0.4471858739852905,
+      "genre_gain": 0.0062705278396606445,
+      "chroma_similarity": 0.9520443826913834
+    }
+  }
+]

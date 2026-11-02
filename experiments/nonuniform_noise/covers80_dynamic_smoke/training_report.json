@@ -1,0 +1,24 @@
+{
+  "train_directions": 64,
+  "validation_directions": 8,
+  "steps": 2,
+  "parameters": 3766336,
+  "test_directions": 8,
+  "no_injection_validation_loss": 2.1735553294420242,
+  "uniform_validation_loss": 2.114312469959259,
+  "learned_validation_loss": 2.1122064739465714,
+  "learned_test_loss": 2.021686777472496,
+  "relative_improvement_vs_uniform": 0.0009960665902558215,
+  "curve": [
+    {
+      "step": 0,
+      "reconstruction": 2.9687438011169434,
+      "gate_sum": 0.07833332568407059
+    },
+    {
+      "step": 1,
+      "reconstruction": 2.0297293663024902,
+      "gate_sum": 0.0794805958867073
+    }
+  ]
+}

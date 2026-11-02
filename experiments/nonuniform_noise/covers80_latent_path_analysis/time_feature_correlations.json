@@ -1,0 +1,61 @@
+{
+  "source_song": "Time",
+  "matched_cover": "Time",
+  "hard_negative": "Heart_Of_Gold",
+  "metrics": {
+    "raw_pointwise": {"matched": 0.2649, "hard_negative": 0.2299, "negative_mean": 0.2502, "rank": 25},
+    "channel_temporal": {"matched": 0.0152, "hard_negative": 0.0061, "negative_mean": 0.0012, "rank": 5},
+    "smoothed_channel_temporal": {"matched": 0.0532, "hard_negative": 0.0272, "negative_mean": 0.0024, "rank": 10},
+    "best_lag_2_seconds": {"matched": 0.0849, "hard_negative": 0.0430, "negative_mean": 0.0575, "rank": 18},
+    "linear_cka": {"matched": 0.1163, "hard_negative": 0.0801, "negative_mean": 0.0957, "rank": 3},
+    "macro_self_similarity": {"matched": 0.6322, "hard_negative": 0.3308, "negative_mean": 0.3617, "rank": 1}
+  },
+  "top_time_correlated_channels": [
+    {"channel": 19, "matched": 0.3558, "hard_negative": 0.0182, "negative_mean": 0.0187, "z_score": 3.28, "rank": 1},
+    {"channel": 26, "matched": 0.1800, "hard_negative": -0.0118, "negative_mean": -0.0001, "z_score": 2.95, "rank": 1},
+    {"channel": 56, "matched": 0.2094, "hard_negative": 0.0868, "negative_mean": -0.0056, "z_score": 2.87, "rank": 1},
+    {"channel": 14, "matched": 0.2157, "hard_negative": 0.0190, "negative_mean": 0.0057, "z_score": 2.73, "rank": 1},
+    {"channel": 13, "matched": 0.2136, "hard_negative": 0.0337, "negative_mean": 0.0189, "z_score": 2.55, "rank": 1},
+    {"channel": 30, "matched": 0.1044, "hard_negative": -0.0533, "negative_mean": 0.0079, "z_score": 2.13, "rank": 3}
+  ],
+  "all_corpus_channel_evidence": {
+    "mean_over_64_channels": {"matched": 0.01017, "mismatched": 0.00077},
+    "most_consistent_channels": [19, 56, 0, 13, 12, 26]
+  },
+  "whole_matrix_comparison": {
+    "flattened_image_pearson": {
+      "matched": 0.2649,
+      "hard_negative": 0.2299,
+      "rank": 25
+    },
+    "channel_covariance_64x64": {
+      "matched": 0.1911,
+      "hard_negative": 0.1683,
+      "negative_mean": 0.2025,
+      "rank": 43
+    },
+    "channel_correlation_64x64": {
+      "matched": 0.2657,
+      "hard_negative": 0.1835,
+      "negative_mean": 0.2527,
+      "rank": 30
+    },
+    "uncentered_channel_gram_64x64": {
+      "matched": 0.6565,
+      "hard_negative": 0.4707,
+      "negative_mean": 0.5295,
+      "rank": 9
+    },
+    "time_self_similarity_500x500": {
+      "matched": 0.6322,
+      "hard_negative": 0.3308,
+      "negative_mean": 0.3617,
+      "rank": 1
+    }
+  },
+  "all_corpus_matrix_retrieval": {
+    "channel_covariance": {"matched": 0.2959, "mismatched": 0.2158, "auc": 0.6703, "top_1": 14, "top_10": 33},
+    "channel_correlation": {"matched": 0.3417, "mismatched": 0.2650, "auc": 0.6778, "top_1": 17, "top_10": 32},
+    "uncentered_channel_gram": {"matched": 0.7146, "mismatched": 0.6391, "auc": 0.6747, "top_1": 7, "top_10": 29}
+  }
+}

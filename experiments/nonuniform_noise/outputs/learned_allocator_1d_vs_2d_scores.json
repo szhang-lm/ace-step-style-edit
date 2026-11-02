@@ -1,0 +1,26 @@
+[
+  {
+    "arm": "learned_allocator_budget078_t0375",
+    "wav": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/outputs/learned_allocator_budget078_t0375/e9af9cc1-1d19-a2ce-2863-ca952dc8f762.wav",
+    "corr_vocal": 0.15811034249862405,
+    "corr_bg": 0.118536124904846,
+    "nmse_vocal_db": 1.9878787573817067,
+    "nmse_bg_db": 4.188559538792875,
+    "hf_vocal": 0.005772110433904036,
+    "hf_bg": 0.005868800838687633,
+    "coverage": 0.9696969696969697,
+    "asr_head": "让这歌陪我走过山海，每一句话不会被掩埋。我们时间把故事怎样更"
+  },
+  {
+    "arm": "learned_allocator_2d_t0375",
+    "wav": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/outputs/learned_allocator_2d_t0375/e9af9cc1-1d19-a2ce-2863-ca952dc8f762.wav",
+    "corr_vocal": 0.21457771893483205,
+    "corr_bg": 0.1104045422111078,
+    "nmse_vocal_db": 1.3898098615255214,
+    "nmse_bg_db": 4.106504516149992,
+    "hf_vocal": 0.006149955333029527,
+    "hf_bg": 0.006453650059964719,
+    "coverage": 0.9272727272727272,
+    "asr_head": "让这歌陪我走过深海，每一句话不会被掩埋。我们时间把故事怎样更"
+  }
+]

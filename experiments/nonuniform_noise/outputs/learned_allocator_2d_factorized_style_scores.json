@@ -1,0 +1,48 @@
+{
+  "prompts": {
+    "source_style": "Chinese pop ballad with melodic female vocals and modern pop accompaniment",
+    "target_style": "smooth vocal jazz with upright piano, brushed drums, double bass and warm saxophone"
+  },
+  "rows": [
+    {
+      "name": "source",
+      "path": "/Users/kkszhang/project/毕设/experiments/cover_test_kit/sources/chinese_female_120s.wav",
+      "style_scores": {
+        "source_style": 0.5757529735565186,
+        "target_style": 0.4303745627403259
+      }
+    },
+    {
+      "name": "real_cover",
+      "path": "/Users/kkszhang/project/毕设/experiments/cover_test_kit/04_corrected_covers/chinese_female_jazz.wav",
+      "style_scores": {
+        "source_style": 0.5597352385520935,
+        "target_style": 0.42099547386169434
+      }
+    },
+    {
+      "name": "generated",
+      "path": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/outputs/learned_allocator_2d_factorized_t0375/e9af9cc1-1d19-a2ce-2863-ca952dc8f762.wav",
+      "style_scores": {
+        "source_style": 0.5355023145675659,
+        "target_style": 0.4747682511806488
+      }
+    },
+    {
+      "name": "generated_alt",
+      "path": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/outputs/learned_allocator_budget078_t0375/e9af9cc1-1d19-a2ce-2863-ca952dc8f762.wav",
+      "style_scores": {
+        "source_style": 0.5641087889671326,
+        "target_style": 0.4830069839954376
+      }
+    }
+  ],
+  "audio_similarities": {
+    "source_to_real_cover": 0.9889293909072876,
+    "source_to_generated": 0.8382679224014282,
+    "generated_to_real_cover": 0.8129557371139526,
+    "source_to_generated_alt": 0.8304371237754822,
+    "generated_alt_to_real_cover": 0.7986986637115479,
+    "generated_to_generated_alt": 0.9841690063476562
+  }
+}

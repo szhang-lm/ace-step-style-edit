@@ -1,0 +1,48 @@
+{
+  "prompts": {
+    "source_style": "upbeat pop funk with acoustic guitar and clean male vocals",
+    "target_style": "aggressive alternative metal and rap rock with distorted electric guitars, heavy drums and forceful male vocals"
+  },
+  "rows": [
+    {
+      "name": "source",
+      "path": "experiments/data/covers80_probe/faith/source.wav",
+      "style_scores": {
+        "source_style": 0.6285276412963867,
+        "target_style": 0.38047468662261963
+      }
+    },
+    {
+      "name": "real_cover",
+      "path": "experiments/data/covers80_probe/faith/cover.wav",
+      "style_scores": {
+        "source_style": 0.2191961705684662,
+        "target_style": 0.45371055603027344
+      }
+    },
+    {
+      "name": "generated",
+      "path": "../experiments/nonuniform_noise/outputs/covers80_faith_learned/cd4d16b4-8f23-9bc1-a7f6-03206a2958f5.wav",
+      "style_scores": {
+        "source_style": 0.5562291145324707,
+        "target_style": 0.5246294736862183
+      }
+    },
+    {
+      "name": "generated_alt",
+      "path": "../experiments/nonuniform_noise/outputs/covers80_faith_uniform/cd4d16b4-8f23-9bc1-a7f6-03206a2958f5.wav",
+      "style_scores": {
+        "source_style": 0.5568338632583618,
+        "target_style": 0.49222391843795776
+      }
+    }
+  ],
+  "audio_similarities": {
+    "source_to_real_cover": 0.542933464050293,
+    "source_to_generated": 0.6586012840270996,
+    "generated_to_real_cover": 0.492073655128479,
+    "source_to_generated_alt": 0.6645070910453796,
+    "generated_alt_to_real_cover": 0.4729551672935486,
+    "generated_to_generated_alt": 0.9777997732162476
+  }
+}

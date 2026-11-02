@@ -162,23 +162,34 @@ def _load_precomputed_mask(
     src_latents: torch.Tensor,
     *,
     description: str,
+    allow_feature_mask: bool = False,
 ) -> torch.Tensor:
-    """Load and batch-expand a one-dimensional per-frame NumPy mask."""
+    """Load and batch-expand a temporal or time-by-feature NumPy mask."""
     import numpy as np
 
     path = Path(raw_path).expanduser()
     if not path.is_file():
         raise FileNotFoundError(f"{description} not found: {path}")
-    values = np.load(path).astype("float32").reshape(-1)
+    values = np.load(path).astype("float32")
+    if values.ndim == 1:
+        values = values[:, None]
+    if values.ndim != 2:
+        raise ValueError(f"{description} must have shape [time] or [time, channels]")
     num_frames = src_latents.shape[1]
-    if values.size != num_frames:
+    if values.shape[0] != num_frames:
         raise ValueError(
-            f"{description} has {values.size} frames but the latents have "
+            f"{description} has {values.shape[0]} frames but the latents have "
             f"{num_frames}; regenerate it for this audio length."
+        )
+    valid_channels = (1, src_latents.shape[-1]) if allow_feature_mask else (1,)
+    if values.shape[1] not in valid_channels:
+        raise ValueError(
+            f"{description} has {values.shape[1]} channels; expected one"
+            + (f" or {src_latents.shape[-1]}" if allow_feature_mask else "")
         )
     mask = torch.from_numpy(values).to(
         device=src_latents.device, dtype=src_latents.dtype
-    ).view(1, num_frames, 1)
+    ).unsqueeze(0)
     return mask.expand(src_latents.shape[0], -1, -1).contiguous()
 
 
@@ -654,6 +665,7 @@ def load_vocal_schedule_from_env(
             raw_npy,
             src_latents,
             description="Precomputed vocal mask",
+            allow_feature_mask=True,
         )
     else:
         if path is None:

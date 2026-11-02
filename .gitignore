@@ -42,3 +42,16 @@ ACE-Step-1.5/outputs/
 ACE-Step-1.5/test_audio/
 # uv tool env
 .tools/
+
+# --- 2026-11 additions ---
+# Third-party checkouts with their own git history; clone them on the server.
+MPEcho/
+external/
+# Covers80 corpus parquet (157 MB, copyrighted audio) -- rebuilt by prepare_covers80_corpus.py.
+datasets/
+# Personal documents (contain phone numbers) and slide build scratch.
+答辩材料/
+提交材料_张帅/
+.pptx-build/
+# Controller checkpoints (15 MB each); retrain in ~30 min from the scripts.
+experiments/**/*.pt

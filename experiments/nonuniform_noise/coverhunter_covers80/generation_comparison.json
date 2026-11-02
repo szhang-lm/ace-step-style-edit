@@ -1,0 +1,19 @@
+{
+  "labels": [
+    "source",
+    "real_cover",
+    "uniform_output",
+    "learned_output"
+  ],
+  "cosine_similarity": [
+    [1.0000001, 0.9360650, 0.6745540, 0.6866379],
+    [0.9360650, 0.9999998, 0.6485394, 0.6561790],
+    [0.6745540, 0.6485394, 1.0000001, 0.9832519],
+    [0.6866379, 0.6561790, 0.9832519, 0.9999999]
+  ],
+  "interpretation": {
+    "learned_minus_uniform_to_source": 0.0120839,
+    "learned_minus_uniform_to_real_cover": 0.0076396,
+    "uniform_learned_similarity": 0.9832519
+  }
+}

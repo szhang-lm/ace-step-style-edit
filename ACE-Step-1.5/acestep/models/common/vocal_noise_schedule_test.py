@@ -33,6 +33,7 @@ from acestep.models.common.vocal_noise_schedule import (
     prepare_nonuniform_start,
     resolve_mode,
     source_path_at,
+    _load_precomputed_mask,
 )
 
 
@@ -94,6 +95,22 @@ class VocalNoiseScheduleTest(unittest.TestCase):
         mask = torch.tensor([[[0.0], [0.5], [1.0]]])
         result = inject_source_path(xt, src, noise, mask, timestep=0.5)
         torch.testing.assert_close(result, torch.tensor([[[10.0], [5.5], [1.0]]]))
+
+    def test_precomputed_mask_supports_time_by_feature_allocation(self) -> None:
+        """Noise masks may independently protect every latent channel."""
+        src = torch.zeros(2, 3, 4)
+        values = np.arange(12, dtype=np.float32).reshape(3, 4) / 12.0
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "feature_mask.npy"
+            np.save(path, values)
+
+            loaded = _load_precomputed_mask(
+                str(path), src, description="test mask", allow_feature_mask=True
+            )
+
+        self.assertEqual(loaded.shape, (2, 3, 4))
+        torch.testing.assert_close(loaded[0], torch.from_numpy(values))
+        self.assertTrue(torch.equal(loaded[0], loaded[1]))
 
     def test_line_intervals_match_the_source_alignment(self) -> None:
         """Line-level extraction reproduces the alignment's own line bounds."""

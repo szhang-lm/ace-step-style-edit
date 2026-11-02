@@ -1,0 +1,104 @@
+[
+  {
+    "song": "The_Boxer",
+    "genre": "jazz",
+    "reference_words": 46,
+    "none": {
+      "text": "Oh, oh, oh.",
+      "coverage": 0.0
+    },
+    "uniform": {
+      "text": "Standard climbing stems a buzzbox to refine a finer body strain.",
+      "coverage": 0.043478260869565216
+    },
+    "structure_controller": {
+      "text": "Stems climbing stems. The boxer bites if faint, but if trained, he'll rip every glove and lay him down.",
+      "coverage": 0.13043478260869565
+    }
+  },
+  {
+    "song": "The_Boxer",
+    "genre": "rock",
+    "reference_words": 46,
+    "none": {
+      "text": "In the clearings, the blossoms and the water by the stream.",
+      "coverage": 0.10869565217391304
+    },
+    "uniform": {
+      "text": "And the clinic stands the boxer and the fighter by a train, and it carries the reminders of every glove that laid him down. Tending cradle in his arms.",
+      "coverage": 0.43478260869565216
+    },
+    "structure_controller": {
+      "text": "Extends as the boxer fights a fighter by his fan, and he carries the reminder of a lady glove. In redemption, I am leaving, I am leaving, but the fights are still the main.",
+      "coverage": 0.4782608695652174
+    }
+  },
+  {
+    "song": "Time",
+    "genre": "jazz",
+    "reference_words": 32,
+    "none": {
+      "text": "Oh, oh, oh.",
+      "coverage": 0.0
+    },
+    "uniform": {
+      "text": "Just buy that bag, just buy that watch. Just buy that bag, just buy that watch.",
+      "coverage": 0.0
+    },
+    "structure_controller": {
+      "text": "He's a visible fiance . He's a man who's going home . He's waiting at the street .",
+      "coverage": 0.0625
+    }
+  },
+  {
+    "song": "Time",
+    "genre": "rock",
+    "reference_words": 32,
+    "none": {
+      "text": "Oh, oh, oh.",
+      "coverage": 0.0
+    },
+    "uniform": {
+      "text": "I'm not the only one.",
+      "coverage": 0.03125
+    },
+    "structure_controller": {
+      "text": "His invisible fiance , and the man is going home .",
+      "coverage": 0.21875
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "genre": "jazz",
+    "reference_words": 50,
+    "none": {
+      "text": "We do what's in our hands. We do what's in our hands.",
+      "coverage": 0.04
+    },
+    "uniform": {
+      "text": "We can work it out. We can work it out. Think of what you say. You can get it wrong and still you think that it's all right. Think of what I'm saying. We're second to none.",
+      "coverage": 0.62
+    },
+    "structure_controller": {
+      "text": "We can work it out. We can work it out. Think of what you're saying. You can get it wrong, and still you think that it's all right. Think of what I'm saying. We can work it out and get it straight. I'll say goodnight.",
+      "coverage": 0.9
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "genre": "rock",
+    "reference_words": 50,
+    "none": {
+      "text": "Feel what I'm saying wrong, yet still you think that it's alright. Feel what I'm saying wrong. I said that.",
+      "coverage": 0.22
+    },
+    "uniform": {
+      "text": "Think about what you're saying. You can get it wrong and still you think that it's alright. Think about what I'm saying. We can work it out and get it straight.",
+      "coverage": 0.56
+    },
+    "structure_controller": {
+      "text": "We can work it out. We can work it out. Think of what you say. You can get it wrong and still you think that it's alright. Think of what I'm saying. We can work it out and get it straight. I'll say goodnight. We can work it out.",
+      "coverage": 0.92
+    }
+  }
+]

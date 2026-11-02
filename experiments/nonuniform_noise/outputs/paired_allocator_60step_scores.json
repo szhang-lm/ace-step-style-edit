@@ -1,0 +1,14 @@
+[
+  {
+    "arm": "paired_allocator_60step_t0375",
+    "wav": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/outputs/paired_allocator_60step_t0375/e9af9cc1-1d19-a2ce-2863-ca952dc8f762.wav",
+    "corr_vocal": 0.1811162018876174,
+    "corr_bg": 0.15944372544790178,
+    "nmse_vocal_db": 1.3019048910998516,
+    "nmse_bg_db": 1.7576338274864431,
+    "hf_vocal": 0.005506898310966746,
+    "hf_bg": 0.003261515890885609,
+    "coverage": 0.9515151515151515,
+    "asr_head": "让这歌陪我走过深海，每一句话都不会被掩埋。我们时间把故事怎样"
+  }
+]

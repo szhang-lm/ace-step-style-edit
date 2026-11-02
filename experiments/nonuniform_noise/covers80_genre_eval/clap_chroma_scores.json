@@ -1,0 +1,642 @@
+[
+  {
+    "song": "Take_On_Me",
+    "genre": "jazz",
+    "original_score": 0.2695595324039459,
+    "none": {
+      "genre_score": 0.5481908321380615,
+      "genre_gain": 0.2786312997341156,
+      "chroma_similarity": 0.8888038545846939
+    },
+    "uniform": {
+      "genre_score": 0.4665910005569458,
+      "genre_gain": 0.19703146815299988,
+      "chroma_similarity": 0.9660206660628319
+    },
+    "structure_controller": {
+      "genre_score": 0.47866979241371155,
+      "genre_gain": 0.20911026000976562,
+      "chroma_similarity": 0.9705040492117405
+    }
+  },
+  {
+    "song": "Take_On_Me",
+    "genre": "rock",
+    "original_score": 0.46087899804115295,
+    "none": {
+      "genre_score": 0.4651123583316803,
+      "genre_gain": 0.004233360290527344,
+      "chroma_similarity": 0.9015526995062828
+    },
+    "uniform": {
+      "genre_score": 0.6003333330154419,
+      "genre_gain": 0.13945433497428894,
+      "chroma_similarity": 0.959423404186964
+    },
+    "structure_controller": {
+      "genre_score": 0.6068543791770935,
+      "genre_gain": 0.14597538113594055,
+      "chroma_similarity": 0.9646703377366066
+    }
+  },
+  {
+    "song": "The_Boxer",
+    "genre": "jazz",
+    "original_score": 0.37411612272262573,
+    "none": {
+      "genre_score": 0.5708406567573547,
+      "genre_gain": 0.196724534034729,
+      "chroma_similarity": 0.8948194682598114
+    },
+    "uniform": {
+      "genre_score": 0.5879791975021362,
+      "genre_gain": 0.2138630747795105,
+      "chroma_similarity": 0.8656009286642075
+    },
+    "structure_controller": {
+      "genre_score": 0.5604453086853027,
+      "genre_gain": 0.186329185962677,
+      "chroma_similarity": 0.8664932399988174
+    }
+  },
+  {
+    "song": "The_Boxer",
+    "genre": "rock",
+    "original_score": 0.22143365442752838,
+    "none": {
+      "genre_score": 0.5013172030448914,
+      "genre_gain": 0.279883548617363,
+      "chroma_similarity": 0.9032788872718811
+    },
+    "uniform": {
+      "genre_score": 0.6181508302688599,
+      "genre_gain": 0.3967171758413315,
+      "chroma_similarity": 0.9541772305965424
+    },
+    "structure_controller": {
+      "genre_score": 0.47406965494155884,
+      "genre_gain": 0.25263600051403046,
+      "chroma_similarity": 0.871158093214035
+    }
+  },
+  {
+    "song": "Thin_Line_Between_Love_And_Hate",
+    "genre": "jazz",
+    "original_score": 0.31113579869270325,
+    "none": {
+      "genre_score": 0.5922395586967468,
+      "genre_gain": 0.2811037600040436,
+      "chroma_similarity": 0.8884918242692947
+    },
+    "uniform": {
+      "genre_score": 0.4712643027305603,
+      "genre_gain": 0.16012850403785706,
+      "chroma_similarity": 0.9202252328395844
+    },
+    "structure_controller": {
+      "genre_score": 0.4222193956375122,
+      "genre_gain": 0.11108359694480896,
+      "chroma_similarity": 0.9046757370233536
+    }
+  },
+  {
+    "song": "Thin_Line_Between_Love_And_Hate",
+    "genre": "rock",
+    "original_score": 0.3575667440891266,
+    "none": {
+      "genre_score": 0.535324215888977,
+      "genre_gain": 0.17775747179985046,
+      "chroma_similarity": 0.8996039181947708
+    },
+    "uniform": {
+      "genre_score": 0.5356602072715759,
+      "genre_gain": 0.17809346318244934,
+      "chroma_similarity": 0.9464679658412933
+    },
+    "structure_controller": {
+      "genre_score": 0.469465047121048,
+      "genre_gain": 0.11189830303192139,
+      "chroma_similarity": 0.9218417927622795
+    }
+  },
+  {
+    "song": "Time",
+    "genre": "jazz",
+    "original_score": 0.42408451437950134,
+    "none": {
+      "genre_score": 0.44032758474349976,
+      "genre_gain": 0.016243070363998413,
+      "chroma_similarity": 0.7580565512180328
+    },
+    "uniform": {
+      "genre_score": 0.42568254470825195,
+      "genre_gain": 0.0015980303287506104,
+      "chroma_similarity": 0.8643964678049088
+    },
+    "structure_controller": {
+      "genre_score": 0.39353469014167786,
+      "genre_gain": -0.030549824237823486,
+      "chroma_similarity": 0.8603684157133102
+    }
+  },
+  {
+    "song": "Time",
+    "genre": "rock",
+    "original_score": 0.30618816614151,
+    "none": {
+      "genre_score": 0.5497111678123474,
+      "genre_gain": 0.2435230016708374,
+      "chroma_similarity": 0.8388644009828568
+    },
+    "uniform": {
+      "genre_score": 0.3634224534034729,
+      "genre_gain": 0.05723428726196289,
+      "chroma_similarity": 0.8881189301609993
+    },
+    "structure_controller": {
+      "genre_score": 0.27930182218551636,
+      "genre_gain": -0.026886343955993652,
+      "chroma_similarity": 0.89471884816885
+    }
+  },
+  {
+    "song": "Tomorrow_Never_Knows",
+    "genre": "jazz",
+    "original_score": 0.13336876034736633,
+    "none": {
+      "genre_score": 0.532329261302948,
+      "genre_gain": 0.39896050095558167,
+      "chroma_similarity": 0.8717008829116821
+    },
+    "uniform": {
+      "genre_score": 0.5062217712402344,
+      "genre_gain": 0.37285301089286804,
+      "chroma_similarity": 0.8862384259700775
+    },
+    "structure_controller": {
+      "genre_score": 0.4847651422023773,
+      "genre_gain": 0.351396381855011,
+      "chroma_similarity": 0.920159101486206
+    }
+  },
+  {
+    "song": "Tomorrow_Never_Knows",
+    "genre": "rock",
+    "original_score": 0.5080669522285461,
+    "none": {
+      "genre_score": 0.5908137559890747,
+      "genre_gain": 0.08274680376052856,
+      "chroma_similarity": 0.8184957653284073
+    },
+    "uniform": {
+      "genre_score": 0.6699697971343994,
+      "genre_gain": 0.16190284490585327,
+      "chroma_similarity": 0.9471024498343468
+    },
+    "structure_controller": {
+      "genre_score": 0.6523455381393433,
+      "genre_gain": 0.14427858591079712,
+      "chroma_similarity": 0.923210084438324
+    }
+  },
+  {
+    "song": "Toys_In_The_Attic",
+    "genre": "jazz",
+    "original_score": 0.1752934455871582,
+    "none": {
+      "genre_score": 0.6045244932174683,
+      "genre_gain": 0.42923104763031006,
+      "chroma_similarity": 0.8732380270957947
+    },
+    "uniform": {
+      "genre_score": 0.54336017370224,
+      "genre_gain": 0.3680667281150818,
+      "chroma_similarity": 0.9211435094475746
+    },
+    "structure_controller": {
+      "genre_score": 0.5195122361183167,
+      "genre_gain": 0.34421879053115845,
+      "chroma_similarity": 0.919562891125679
+    }
+  },
+  {
+    "song": "Toys_In_The_Attic",
+    "genre": "rock",
+    "original_score": 0.6310911774635315,
+    "none": {
+      "genre_score": 0.5403055548667908,
+      "genre_gain": -0.09078562259674072,
+      "chroma_similarity": 0.9437027275562286
+    },
+    "uniform": {
+      "genre_score": 0.6360780000686646,
+      "genre_gain": 0.004986822605133057,
+      "chroma_similarity": 0.9467092119157314
+    },
+    "structure_controller": {
+      "genre_score": 0.6156672835350037,
+      "genre_gain": -0.015423893928527832,
+      "chroma_similarity": 0.9546215943992138
+    }
+  },
+  {
+    "song": "Train_In_Vain",
+    "genre": "jazz",
+    "original_score": 0.45761388540267944,
+    "none": {
+      "genre_score": 0.5332183837890625,
+      "genre_gain": 0.07560449838638306,
+      "chroma_similarity": 0.8129885941743851
+    },
+    "uniform": {
+      "genre_score": 0.46018990874290466,
+      "genre_gain": 0.0025760233402252197,
+      "chroma_similarity": 0.9181930646300316
+    },
+    "structure_controller": {
+      "genre_score": 0.43842869997024536,
+      "genre_gain": -0.019185185432434082,
+      "chroma_similarity": 0.917322963476181
+    }
+  },
+  {
+    "song": "Train_In_Vain",
+    "genre": "rock",
+    "original_score": 0.4607834815979004,
+    "none": {
+      "genre_score": 0.5967659950256348,
+      "genre_gain": 0.13598251342773438,
+      "chroma_similarity": 0.8341120034456253
+    },
+    "uniform": {
+      "genre_score": 0.5694453716278076,
+      "genre_gain": 0.10866189002990723,
+      "chroma_similarity": 0.8814850300550461
+    },
+    "structure_controller": {
+      "genre_score": 0.4782578945159912,
+      "genre_gain": 0.01747441291809082,
+      "chroma_similarity": 0.9010842964053154
+    }
+  },
+  {
+    "song": "Tush",
+    "genre": "jazz",
+    "original_score": 0.2315579056739807,
+    "none": {
+      "genre_score": 0.6262738108634949,
+      "genre_gain": 0.39471590518951416,
+      "chroma_similarity": 0.9471815899014473
+    },
+    "uniform": {
+      "genre_score": 0.4534044563770294,
+      "genre_gain": 0.2218465507030487,
+      "chroma_similarity": 0.9594606086611748
+    },
+    "structure_controller": {
+      "genre_score": 0.4837001860141754,
+      "genre_gain": 0.2521422803401947,
+      "chroma_similarity": 0.9540163166821003
+    }
+  },
+  {
+    "song": "Tush",
+    "genre": "rock",
+    "original_score": 0.6178900599479675,
+    "none": {
+      "genre_score": 0.44787469506263733,
+      "genre_gain": -0.1700153648853302,
+      "chroma_similarity": 0.9391117542982101
+    },
+    "uniform": {
+      "genre_score": 0.6924889087677002,
+      "genre_gain": 0.07459884881973267,
+      "chroma_similarity": 0.9614142626523972
+    },
+    "structure_controller": {
+      "genre_score": 0.653864860534668,
+      "genre_gain": 0.03597480058670044,
+      "chroma_similarity": 0.9626263119280338
+    }
+  },
+  {
+    "song": "Waiting_In_Vain",
+    "genre": "jazz",
+    "original_score": 0.3623659312725067,
+    "none": {
+      "genre_score": 0.5441135764122009,
+      "genre_gain": 0.1817476451396942,
+      "chroma_similarity": 0.8163516968488693
+    },
+    "uniform": {
+      "genre_score": 0.5308302640914917,
+      "genre_gain": 0.16846433281898499,
+      "chroma_similarity": 0.8813788741827011
+    },
+    "structure_controller": {
+      "genre_score": 0.3772890269756317,
+      "genre_gain": 0.014923095703125,
+      "chroma_similarity": 0.8771439120173454
+    }
+  },
+  {
+    "song": "Waiting_In_Vain",
+    "genre": "rock",
+    "original_score": 0.3638918101787567,
+    "none": {
+      "genre_score": 0.4514721632003784,
+      "genre_gain": 0.0875803530216217,
+      "chroma_similarity": 0.8839500695466995
+    },
+    "uniform": {
+      "genre_score": 0.4821729063987732,
+      "genre_gain": 0.11828109622001648,
+      "chroma_similarity": 0.9466317370533943
+    },
+    "structure_controller": {
+      "genre_score": 0.27967384457588196,
+      "genre_gain": -0.08421796560287476,
+      "chroma_similarity": 0.8498624265193939
+    }
+  },
+  {
+    "song": "Walk_This_Way",
+    "genre": "jazz",
+    "original_score": 0.11953824013471603,
+    "none": {
+      "genre_score": 0.4272800087928772,
+      "genre_gain": 0.30774176865816116,
+      "chroma_similarity": 0.906169131398201
+    },
+    "uniform": {
+      "genre_score": 0.42215317487716675,
+      "genre_gain": 0.3026149347424507,
+      "chroma_similarity": 0.9373438134789467
+    },
+    "structure_controller": {
+      "genre_score": 0.3573695123195648,
+      "genre_gain": 0.23783127218484879,
+      "chroma_similarity": 0.9272277727723122
+    }
+  },
+  {
+    "song": "Walk_This_Way",
+    "genre": "rock",
+    "original_score": 0.6123049259185791,
+    "none": {
+      "genre_score": 0.4242209792137146,
+      "genre_gain": -0.1880839467048645,
+      "chroma_similarity": 0.8605091571807861
+    },
+    "uniform": {
+      "genre_score": 0.6327608227729797,
+      "genre_gain": 0.020455896854400635,
+      "chroma_similarity": 0.9224852547049522
+    },
+    "structure_controller": {
+      "genre_score": 0.6230471134185791,
+      "genre_gain": 0.0107421875,
+      "chroma_similarity": 0.9029437303543091
+    }
+  },
+  {
+    "song": "Walking_After_Midnight",
+    "genre": "jazz",
+    "original_score": 0.12964653968811035,
+    "none": {
+      "genre_score": 0.4427012801170349,
+      "genre_gain": 0.31305474042892456,
+      "chroma_similarity": 0.8111105710268021
+    },
+    "uniform": {
+      "genre_score": 0.42921698093414307,
+      "genre_gain": 0.2995704412460327,
+      "chroma_similarity": 0.907554067671299
+    },
+    "structure_controller": {
+      "genre_score": 0.46111026406288147,
+      "genre_gain": 0.3314637243747711,
+      "chroma_similarity": 0.8285040408372879
+    }
+  },
+  {
+    "song": "Walking_After_Midnight",
+    "genre": "rock",
+    "original_score": 0.6461063027381897,
+    "none": {
+      "genre_score": 0.3985725939273834,
+      "genre_gain": -0.24753370881080627,
+      "chroma_similarity": 0.8232271820306778
+    },
+    "uniform": {
+      "genre_score": 0.6385918259620667,
+      "genre_gain": -0.007514476776123047,
+      "chroma_similarity": 0.8647384494543076
+    },
+    "structure_controller": {
+      "genre_score": 0.6765975952148438,
+      "genre_gain": 0.030491292476654053,
+      "chroma_similarity": 0.8468294888734818
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "genre": "jazz",
+    "original_score": 0.2820523679256439,
+    "none": {
+      "genre_score": 0.41731923818588257,
+      "genre_gain": 0.13526687026023865,
+      "chroma_similarity": 0.8736333698034286
+    },
+    "uniform": {
+      "genre_score": 0.4869701564311981,
+      "genre_gain": 0.2049177885055542,
+      "chroma_similarity": 0.8661769181489944
+    },
+    "structure_controller": {
+      "genre_score": 0.35929393768310547,
+      "genre_gain": 0.07724156975746155,
+      "chroma_similarity": 0.9238365665078163
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "genre": "rock",
+    "original_score": 0.4220520257949829,
+    "none": {
+      "genre_score": 0.36972489953041077,
+      "genre_gain": -0.052327126264572144,
+      "chroma_similarity": 0.9179086461663246
+    },
+    "uniform": {
+      "genre_score": 0.5109080672264099,
+      "genre_gain": 0.088856041431427,
+      "chroma_similarity": 0.9035798236727715
+    },
+    "structure_controller": {
+      "genre_score": 0.5057774782180786,
+      "genre_gain": 0.0837254524230957,
+      "chroma_similarity": 0.9291731417179108
+    }
+  },
+  {
+    "song": "What_s_Going_On",
+    "genre": "jazz",
+    "original_score": 0.24039658904075623,
+    "none": {
+      "genre_score": 0.6350176930427551,
+      "genre_gain": 0.3946211040019989,
+      "chroma_similarity": 0.9335996136069298
+    },
+    "uniform": {
+      "genre_score": 0.39892303943634033,
+      "genre_gain": 0.1585264503955841,
+      "chroma_similarity": 0.9529128633439541
+    },
+    "structure_controller": {
+      "genre_score": 0.4172956943511963,
+      "genre_gain": 0.17689910531044006,
+      "chroma_similarity": 0.9426756799221039
+    }
+  },
+  {
+    "song": "What_s_Going_On",
+    "genre": "rock",
+    "original_score": 0.4035116732120514,
+    "none": {
+      "genre_score": 0.5207984447479248,
+      "genre_gain": 0.11728677153587341,
+      "chroma_similarity": 0.9174833819270134
+    },
+    "uniform": {
+      "genre_score": 0.6300142407417297,
+      "genre_gain": 0.22650256752967834,
+      "chroma_similarity": 0.9493873417377472
+    },
+    "structure_controller": {
+      "genre_score": 0.5739027261734009,
+      "genre_gain": 0.1703910529613495,
+      "chroma_similarity": 0.9408867098391056
+    }
+  },
+  {
+    "song": "White_Room",
+    "genre": "jazz",
+    "original_score": 0.13954021036624908,
+    "none": {
+      "genre_score": 0.5406338572502136,
+      "genre_gain": 0.40109364688396454,
+      "chroma_similarity": 0.9431399405002594
+    },
+    "uniform": {
+      "genre_score": 0.47615310549736023,
+      "genre_gain": 0.33661289513111115,
+      "chroma_similarity": 0.9684871435165405
+    },
+    "structure_controller": {
+      "genre_score": 0.4566041827201843,
+      "genre_gain": 0.31706397235393524,
+      "chroma_similarity": 0.9549938403069973
+    }
+  },
+  {
+    "song": "White_Room",
+    "genre": "rock",
+    "original_score": 0.5983205437660217,
+    "none": {
+      "genre_score": 0.3860683739185333,
+      "genre_gain": -0.2122521698474884,
+      "chroma_similarity": 0.927460104227066
+    },
+    "uniform": {
+      "genre_score": 0.6395429372787476,
+      "genre_gain": 0.04122239351272583,
+      "chroma_similarity": 0.9683494679629803
+    },
+    "structure_controller": {
+      "genre_score": 0.6545788645744324,
+      "genre_gain": 0.056258320808410645,
+      "chroma_similarity": 0.925955556333065
+    }
+  },
+  {
+    "song": "Wish_You_Were_Here",
+    "genre": "jazz",
+    "original_score": 0.39461371302604675,
+    "none": {
+      "genre_score": 0.5588556528091431,
+      "genre_gain": 0.1642419397830963,
+      "chroma_similarity": 0.7926444858312607
+    },
+    "uniform": {
+      "genre_score": 0.5524687170982361,
+      "genre_gain": 0.15785500407218933,
+      "chroma_similarity": 0.8528134077787399
+    },
+    "structure_controller": {
+      "genre_score": 0.5714876651763916,
+      "genre_gain": 0.17687395215034485,
+      "chroma_similarity": 0.8029685467481613
+    }
+  },
+  {
+    "song": "Wish_You_Were_Here",
+    "genre": "rock",
+    "original_score": 0.26553547382354736,
+    "none": {
+      "genre_score": 0.491985023021698,
+      "genre_gain": 0.22644954919815063,
+      "chroma_similarity": 0.8374364227056503
+    },
+    "uniform": {
+      "genre_score": 0.4785289764404297,
+      "genre_gain": 0.21299350261688232,
+      "chroma_similarity": 0.8351418077945709
+    },
+    "structure_controller": {
+      "genre_score": 0.34847745299339294,
+      "genre_gain": 0.08294197916984558,
+      "chroma_similarity": 0.7631239742040634
+    }
+  },
+  {
+    "song": "Yesterday",
+    "genre": "jazz",
+    "original_score": 0.29624244570732117,
+    "none": {
+      "genre_score": 0.572644829750061,
+      "genre_gain": 0.27640238404273987,
+      "chroma_similarity": 0.8128700107336044
+    },
+    "uniform": {
+      "genre_score": 0.486469030380249,
+      "genre_gain": 0.19022658467292786,
+      "chroma_similarity": 0.894411675632
+    },
+    "structure_controller": {
+      "genre_score": 0.4845236837863922,
+      "genre_gain": 0.18828123807907104,
+      "chroma_similarity": 0.8804942443966866
+    }
+  },
+  {
+    "song": "Yesterday",
+    "genre": "rock",
+    "original_score": 0.2909505367279053,
+    "none": {
+      "genre_score": 0.5169801712036133,
+      "genre_gain": 0.226029634475708,
+      "chroma_similarity": 0.8083002120256424
+    },
+    "uniform": {
+      "genre_score": 0.46659713983535767,
+      "genre_gain": 0.1756466031074524,
+      "chroma_similarity": 0.8846228048205376
+    },
+    "structure_controller": {
+      "genre_score": 0.3832424283027649,
+      "genre_gain": 0.09229189157485962,
+      "chroma_similarity": 0.8662505447864532
+    }
+  }
+]

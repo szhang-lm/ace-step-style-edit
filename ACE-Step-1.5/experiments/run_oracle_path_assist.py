@@ -32,6 +32,14 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--seed", type=int, default=20261014)
     parser.add_argument("--steps", type=int, default=8)
     parser.add_argument("--cover-noise-strength", type=float, default=0.2)
+    parser.add_argument("--audio-cover-strength", type=float, default=1.0)
+    parser.add_argument("--lyrics-file", type=Path)
+    parser.add_argument("--vocal-language", default="en")
+    parser.add_argument(
+        "--assist-steps",
+        default="all",
+        help="comma-separated zero-based denoising steps, or 'all'",
+    )
     return parser.parse_args()
 
 
@@ -45,6 +53,14 @@ def main() -> None:
     """Generate one cover while adding a scaled real-cover velocity offset."""
     args = parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
+    lyrics = (
+        args.lyrics_file.read_text(encoding="utf-8").strip()
+        if args.lyrics_file is not None
+        else ""
+    )
+    selected_steps = None
+    if args.assist_steps != "all":
+        selected_steps = {int(value) for value in args.assist_steps.split(",")}
     original = load_trace(args.original_path)
     real_cover = load_trace(args.real_cover_path)
     count = min(len(original), len(real_cover))
@@ -92,16 +108,18 @@ def main() -> None:
             raise RuntimeError(
                 f"Reference shape {tuple(delta.shape)} != model {tuple(velocity.shape[1:])}"
             )
-        corrected = velocity + args.alpha * delta.unsqueeze(0)
+        active = selected_steps is None or assist_step in selected_steps
+        corrected = velocity + args.alpha * delta.unsqueeze(0) if active else velocity
         assist_log.append(
             {
                 "step": assist_step,
                 "timestep": timestep,
                 "raw_velocity_norm": float(velocity.float().norm().cpu()),
                 "reference_delta_norm": float(delta.float().norm().cpu()),
+                "active": active,
                 "applied_delta_norm": float(
                     (args.alpha * delta.float()).norm().cpu()
-                ),
+                ) if active else 0.0,
             }
         )
         assist_step += 1
@@ -131,10 +149,10 @@ def main() -> None:
         task_type="cover",
         src_audio=str(args.source),
         caption=args.caption,
-        lyrics="",
+        lyrics=lyrics,
         instrumental=False,
-        vocal_language="en",
-        audio_cover_strength=1.0,
+        vocal_language=args.vocal_language,
+        audio_cover_strength=args.audio_cover_strength,
         cover_noise_strength=args.cover_noise_strength,
         inference_steps=args.steps,
         guidance_scale=1.0,
@@ -173,6 +191,10 @@ def main() -> None:
         "steps_requested": args.steps,
         "steps_executed": assist_step,
         "cover_noise_strength": args.cover_noise_strength,
+        "audio_cover_strength": args.audio_cover_strength,
+        "lyrics_file": str(args.lyrics_file) if args.lyrics_file else None,
+        "vocal_language": args.vocal_language,
+        "assist_steps": args.assist_steps,
         "alpha": args.alpha,
         "reference_original": str(args.original_path),
         "reference_real_cover": str(args.real_cover_path),

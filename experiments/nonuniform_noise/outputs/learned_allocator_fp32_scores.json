@@ -1,0 +1,50 @@
+[
+  {
+    "arm": "stem_f0",
+    "wav": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/outputs/vocmask_test/stem_f0/e9af9cc1-1d19-a2ce-2863-ca952dc8f762.wav",
+    "corr_vocal": 0.3365505980456553,
+    "corr_bg": 0.14911297953847347,
+    "nmse_vocal_db": 0.6936814234611604,
+    "nmse_bg_db": 3.95189888875621,
+    "hf_vocal": 0.006327662382583147,
+    "hf_bg": 0.004346619878065289,
+    "coverage": 0.9515151515151515,
+    "asr_head": "让这颗陪我走过深海，每一句话都会被掩埋。我们时间把故事怎样更"
+  },
+  {
+    "arm": "learned_allocator_budget078_t0375",
+    "wav": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/outputs/learned_allocator_budget078_t0375/e9af9cc1-1d19-a2ce-2863-ca952dc8f762.wav",
+    "corr_vocal": 0.15811034249862405,
+    "corr_bg": 0.118536124904846,
+    "nmse_vocal_db": 1.9878787573817067,
+    "nmse_bg_db": 4.188559538792875,
+    "hf_vocal": 0.005772110433904036,
+    "hf_bg": 0.005868800838687633,
+    "coverage": 0.9696969696969697,
+    "asr_head": "让这歌陪我走过山海，每一句话不会被掩埋。我们时间把故事怎样更"
+  },
+  {
+    "arm": "learned_allocator_binary_full_t0375",
+    "wav": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/outputs/learned_allocator_binary_full_t0375/e9af9cc1-1d19-a2ce-2863-ca952dc8f762.wav",
+    "corr_vocal": 0.2780916274755007,
+    "corr_bg": 0.11854642562828968,
+    "nmse_vocal_db": 1.1677113921963687,
+    "nmse_bg_db": 3.701630540386216,
+    "hf_vocal": 0.00625368325382892,
+    "hf_bg": 0.00451302707894172,
+    "coverage": 0.9454545454545454,
+    "asr_head": "让这颗黑晚走过深海，每一句坏的不会被掩埋。我们时间把故事怎样"
+  },
+  {
+    "arm": "manual_stem_repro_current",
+    "wav": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/outputs/manual_stem_repro_current/e9af9cc1-1d19-a2ce-2863-ca952dc8f762.wav",
+    "corr_vocal": 0.38241884533675513,
+    "corr_bg": 0.1673199179719857,
+    "nmse_vocal_db": 0.2147292527192972,
+    "nmse_bg_db": 2.9733960886441997,
+    "hf_vocal": 0.006349348834426656,
+    "hf_bg": 0.00420544484138667,
+    "coverage": 0.9575757575757575,
+    "asr_head": "让这歌陪我走过深海，每一句话都会被掩埋。我们时间把故事怎样更"
+  }
+]

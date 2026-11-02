@@ -1,0 +1,482 @@
+[
+  {
+    "song": "Take_On_Me",
+    "split": "validation",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Take_On_Me/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.2552025616168976,
+        "ssm_corr_cover": 0.04564196988940239
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Take_On_Me/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.25605055689811707,
+        "ssm_corr_cover": 0.0464605987071991
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Take_On_Me/mse_controller.wav",
+        "gate_sum": 0.09871227294206619,
+        "ssm_corr_source": 0.2743675410747528,
+        "ssm_corr_cover": 0.04279670491814613
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Take_On_Me/structure_controller.wav",
+        "gate_sum": 0.08312676846981049,
+        "ssm_corr_source": 0.2626003324985504,
+        "ssm_corr_cover": 0.04579869285225868
+      }
+    }
+  },
+  {
+    "song": "The_Boxer",
+    "split": "validation",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/The_Boxer/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.2673802077770233,
+        "ssm_corr_cover": 0.17553618550300598
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/The_Boxer/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.2644951641559601,
+        "ssm_corr_cover": 0.17330604791641235
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/The_Boxer/mse_controller.wav",
+        "gate_sum": 0.1002354696393013,
+        "ssm_corr_source": 0.2706940770149231,
+        "ssm_corr_cover": 0.18196111917495728
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/The_Boxer/structure_controller.wav",
+        "gate_sum": 0.08299590647220612,
+        "ssm_corr_source": 0.2766081690788269,
+        "ssm_corr_cover": 0.16975641250610352
+      }
+    }
+  },
+  {
+    "song": "Thin_Line_Between_Love_And_Hate",
+    "split": "validation",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Thin_Line_Between_Love_And_Hate/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.43629416823387146,
+        "ssm_corr_cover": 0.15447159111499786
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Thin_Line_Between_Love_And_Hate/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.4398665130138397,
+        "ssm_corr_cover": 0.15529723465442657
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Thin_Line_Between_Love_And_Hate/mse_controller.wav",
+        "gate_sum": 0.09422127157449722,
+        "ssm_corr_source": 0.44014886021614075,
+        "ssm_corr_cover": 0.15802159905433655
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Thin_Line_Between_Love_And_Hate/structure_controller.wav",
+        "gate_sum": 0.08315157145261765,
+        "ssm_corr_source": 0.44508638978004456,
+        "ssm_corr_cover": 0.1583556979894638
+      }
+    }
+  },
+  {
+    "song": "Time",
+    "split": "validation",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Time/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.20478160679340363,
+        "ssm_corr_cover": 0.08932431042194366
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Time/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.20734739303588867,
+        "ssm_corr_cover": 0.09046835452318192
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Time/mse_controller.wav",
+        "gate_sum": 0.09536448121070862,
+        "ssm_corr_source": 0.19304600358009338,
+        "ssm_corr_cover": 0.08771972358226776
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Time/structure_controller.wav",
+        "gate_sum": 0.08301419019699097,
+        "ssm_corr_source": 0.2658348083496094,
+        "ssm_corr_cover": 0.13483206927776337
+      }
+    }
+  },
+  {
+    "song": "Tomorrow_Never_Knows",
+    "split": "validation",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Tomorrow_Never_Knows/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.1642196774482727,
+        "ssm_corr_cover": 0.08408220112323761
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Tomorrow_Never_Knows/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.1591261774301529,
+        "ssm_corr_cover": 0.08638103306293488
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Tomorrow_Never_Knows/mse_controller.wav",
+        "gate_sum": 0.09650244563817978,
+        "ssm_corr_source": 0.17296618223190308,
+        "ssm_corr_cover": 0.08330260962247849
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Tomorrow_Never_Knows/structure_controller.wav",
+        "gate_sum": 0.08313819766044617,
+        "ssm_corr_source": 0.1771198809146881,
+        "ssm_corr_cover": 0.08104950934648514
+      }
+    }
+  },
+  {
+    "song": "Toys_In_The_Attic",
+    "split": "validation",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Toys_In_The_Attic/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.27671194076538086,
+        "ssm_corr_cover": 0.041200339794158936
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Toys_In_The_Attic/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.2752862870693207,
+        "ssm_corr_cover": 0.04107407107949257
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Toys_In_The_Attic/mse_controller.wav",
+        "gate_sum": 0.09568328410387039,
+        "ssm_corr_source": 0.28043055534362793,
+        "ssm_corr_cover": 0.041781943291425705
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Toys_In_The_Attic/structure_controller.wav",
+        "gate_sum": 0.08316390961408615,
+        "ssm_corr_source": 0.2904012203216553,
+        "ssm_corr_cover": 0.03132941201329231
+      }
+    }
+  },
+  {
+    "song": "Train_In_Vain",
+    "split": "validation",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Train_In_Vain/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.3186461627483368,
+        "ssm_corr_cover": 0.15080156922340393
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Train_In_Vain/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.3249374330043793,
+        "ssm_corr_cover": 0.1489415466785431
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Train_In_Vain/mse_controller.wav",
+        "gate_sum": 0.09757569432258606,
+        "ssm_corr_source": 0.3459491431713104,
+        "ssm_corr_cover": 0.1439734846353531
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Train_In_Vain/structure_controller.wav",
+        "gate_sum": 0.08314883708953857,
+        "ssm_corr_source": 0.3264060616493225,
+        "ssm_corr_cover": 0.142471581697464
+      }
+    }
+  },
+  {
+    "song": "Tush",
+    "split": "validation",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Tush/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.12635131180286407,
+        "ssm_corr_cover": 0.1271001100540161
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Tush/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.12798328697681427,
+        "ssm_corr_cover": 0.12652458250522614
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Tush/mse_controller.wav",
+        "gate_sum": 0.09775923937559128,
+        "ssm_corr_source": 0.11345994472503662,
+        "ssm_corr_cover": 0.128372922539711
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Tush/structure_controller.wav",
+        "gate_sum": 0.0831085592508316,
+        "ssm_corr_source": 0.12867684662342072,
+        "ssm_corr_cover": 0.13517333567142487
+      }
+    }
+  },
+  {
+    "song": "Waiting_In_Vain",
+    "split": "test",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Waiting_In_Vain/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.17654360830783844,
+        "ssm_corr_cover": 0.15676049888134003
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Waiting_In_Vain/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.17966818809509277,
+        "ssm_corr_cover": 0.1534954458475113
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Waiting_In_Vain/mse_controller.wav",
+        "gate_sum": 0.09877623617649078,
+        "ssm_corr_source": 0.1842661201953888,
+        "ssm_corr_cover": 0.1600591391324997
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Waiting_In_Vain/structure_controller.wav",
+        "gate_sum": 0.08309317380189896,
+        "ssm_corr_source": 0.19027678668498993,
+        "ssm_corr_cover": 0.15753988921642303
+      }
+    }
+  },
+  {
+    "song": "Walk_This_Way",
+    "split": "test",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Walk_This_Way/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.18411293625831604,
+        "ssm_corr_cover": 0.27439042925834656
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Walk_This_Way/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.1815512329339981,
+        "ssm_corr_cover": 0.2711241543292999
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Walk_This_Way/mse_controller.wav",
+        "gate_sum": 0.09604765474796295,
+        "ssm_corr_source": 0.19163677096366882,
+        "ssm_corr_cover": 0.2752816081047058
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Walk_This_Way/structure_controller.wav",
+        "gate_sum": 0.08310526609420776,
+        "ssm_corr_source": 0.16642791032791138,
+        "ssm_corr_cover": 0.21025694906711578
+      }
+    }
+  },
+  {
+    "song": "Walking_After_Midnight",
+    "split": "test",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Walking_After_Midnight/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.30094054341316223,
+        "ssm_corr_cover": 0.12081028521060944
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Walking_After_Midnight/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.30179765820503235,
+        "ssm_corr_cover": 0.12442462891340256
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Walking_After_Midnight/mse_controller.wav",
+        "gate_sum": 0.09133389592170715,
+        "ssm_corr_source": 0.2806745171546936,
+        "ssm_corr_cover": 0.10675371438264847
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Walking_After_Midnight/structure_controller.wav",
+        "gate_sum": 0.08314912021160126,
+        "ssm_corr_source": 0.2755418121814728,
+        "ssm_corr_cover": 0.15512575209140778
+      }
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "split": "test",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/We_Can_Work_It_Out/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.18486331403255463,
+        "ssm_corr_cover": 0.11178267747163773
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/We_Can_Work_It_Out/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.17931129038333893,
+        "ssm_corr_cover": 0.11640840768814087
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/We_Can_Work_It_Out/mse_controller.wav",
+        "gate_sum": 0.10048329085111618,
+        "ssm_corr_source": 0.18216446042060852,
+        "ssm_corr_cover": 0.10834929347038269
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/We_Can_Work_It_Out/structure_controller.wav",
+        "gate_sum": 0.08305290341377258,
+        "ssm_corr_source": 0.2047925442457199,
+        "ssm_corr_cover": 0.12250695377588272
+      }
+    }
+  },
+  {
+    "song": "What_s_Going_On",
+    "split": "test",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/What_s_Going_On/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.2249906361103058,
+        "ssm_corr_cover": 0.17985254526138306
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/What_s_Going_On/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.22371695935726166,
+        "ssm_corr_cover": 0.17609155178070068
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/What_s_Going_On/mse_controller.wav",
+        "gate_sum": 0.10049232840538025,
+        "ssm_corr_source": 0.2160937786102295,
+        "ssm_corr_cover": 0.1656351536512375
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/What_s_Going_On/structure_controller.wav",
+        "gate_sum": 0.0830473080277443,
+        "ssm_corr_source": 0.24145692586898804,
+        "ssm_corr_cover": 0.18144819140434265
+      }
+    }
+  },
+  {
+    "song": "White_Room",
+    "split": "test",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/White_Room/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.03463630750775337,
+        "ssm_corr_cover": 0.1300978809595108
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/White_Room/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.035059720277786255,
+        "ssm_corr_cover": 0.1291400045156479
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/White_Room/mse_controller.wav",
+        "gate_sum": 0.08585143089294434,
+        "ssm_corr_source": 0.03474520146846771,
+        "ssm_corr_cover": 0.13000120222568512
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/White_Room/structure_controller.wav",
+        "gate_sum": 0.08317218720912933,
+        "ssm_corr_source": 0.09287341684103012,
+        "ssm_corr_cover": 0.10066704452037811
+      }
+    }
+  },
+  {
+    "song": "Wish_You_Were_Here",
+    "split": "test",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Wish_You_Were_Here/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.22595535218715668,
+        "ssm_corr_cover": 0.23617613315582275
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Wish_You_Were_Here/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.2265343815088272,
+        "ssm_corr_cover": 0.23647087812423706
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Wish_You_Were_Here/mse_controller.wav",
+        "gate_sum": 0.09144540131092072,
+        "ssm_corr_source": 0.22887174785137177,
+        "ssm_corr_cover": 0.2332289069890976
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Wish_You_Were_Here/structure_controller.wav",
+        "gate_sum": 0.08316855132579803,
+        "ssm_corr_source": 0.23674695193767548,
+        "ssm_corr_cover": 0.2292913943529129
+      }
+    }
+  },
+  {
+    "song": "Yesterday",
+    "split": "test",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Yesterday/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.07572556287050247,
+        "ssm_corr_cover": 0.16700482368469238
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Yesterday/uniform.wav",
+        "gate_sum": 0.07833333313465118,
+        "ssm_corr_source": 0.07713863998651505,
+        "ssm_corr_cover": 0.16723676025867462
+      },
+      "mse_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Yesterday/mse_controller.wav",
+        "gate_sum": 0.09593439102172852,
+        "ssm_corr_source": 0.07191253453493118,
+        "ssm_corr_cover": 0.1637718379497528
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_structure_eval/Yesterday/structure_controller.wav",
+        "gate_sum": 0.08313195407390594,
+        "ssm_corr_source": 0.2958090305328369,
+        "ssm_corr_cover": 0.25501999258995056
+      }
+    }
+  }
+]

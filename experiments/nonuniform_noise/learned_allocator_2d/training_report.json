@@ -1,0 +1,15 @@
+{
+  "validation_mae": 0.3101458251476288,
+  "validation_correlation": 0.434374064207077,
+  "raw_mean": 0.31360143423080444,
+  "parameters": 57952,
+  "mask_shape": [
+    3000,
+    64
+  ],
+  "learned_mean": 0.07833332568407059,
+  "mean_channel_std": 0.033070921897888184,
+  "mean_temporal_std": 0.09082578867673874,
+  "budget": 0.078333333,
+  "steps": 400
+}

@@ -1,0 +1,57 @@
+{
+  "steps": 3,
+  "args": {
+    "index": "experiments/data/covers80_dynamic/cache/index.json",
+    "output_dir": "../experiments/nonuniform_noise/covers80_structure_smoke",
+    "steps": "3",
+    "learning_rate": "0.0001",
+    "total_budget": "0.078333333",
+    "segment": "5",
+    "contrast_weight": "0.5",
+    "temperature": "0.05",
+    "seed": "20261018"
+  },
+  "validation": {
+    "none": {
+      "loss": 3.115438461303711,
+      "corr_src": 0.2561984546482563,
+      "corr_tgt": 0.10851978464052081,
+      "contrast": 2.960313357412815
+    },
+    "uniform": {
+      "loss": 3.109989508986473,
+      "corr_src": 0.2568866014480591,
+      "corr_tgt": 0.10855668364092708,
+      "contrast": 2.9508655965328217
+    },
+    "learned": {
+      "loss": 3.110473319888115,
+      "corr_src": 0.2567801605910063,
+      "corr_tgt": 0.10853715892881155,
+      "contrast": 2.9515811279416084
+    }
+  },
+  "curve": [
+    {
+      "step": 0,
+      "corr_src": 0.08047967404127121,
+      "corr_tgt": 0.08285344392061234,
+      "contrast": 7.242313861846924,
+      "gate_sum": 0.07833333313465118
+    },
+    {
+      "step": 1,
+      "corr_src": 0.1582317054271698,
+      "corr_tgt": 0.10723070800304413,
+      "contrast": 6.321548938751221,
+      "gate_sum": 0.07829947769641876
+    },
+    {
+      "step": 2,
+      "corr_src": 0.14931221306324005,
+      "corr_tgt": 0.16315804421901703,
+      "contrast": 4.331543922424316,
+      "gate_sum": 0.07817096263170242
+    }
+  ]
+}

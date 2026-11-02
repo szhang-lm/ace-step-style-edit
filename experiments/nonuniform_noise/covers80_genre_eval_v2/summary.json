@@ -1,0 +1,26 @@
+{
+  "edits": 6,
+  "lyric_edits": 6,
+  "summary": {
+    "none": {
+      "genre_gain": 0.16439810891946158,
+      "chroma_similarity": 0.85926220814387,
+      "lyric_coverage": 0.06144927536231884
+    },
+    "uniform": {
+      "genre_gain": 0.1597137451171875,
+      "chroma_similarity": 0.893028816829125,
+      "lyric_coverage": 0.2815851449275362
+    },
+    "structure_controller": {
+      "genre_gain": 0.08839907745520274,
+      "chroma_similarity": 0.9038756527006626,
+      "lyric_coverage": 0.45165760869565214
+    }
+  },
+  "structure_vs_uniform_wins": {
+    "genre_gain": 0,
+    "chroma_similarity": 6,
+    "lyric_coverage": 6
+  }
+}

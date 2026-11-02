@@ -1,0 +1,11 @@
+{
+  "song": "Time",
+  "negative_song": "Heart_Of_Gold",
+  "patch_frames": 31,
+  "stride": 5,
+  "matched_path_score": 0.08875421434640884,
+  "unrelated_path_score": 0.07595127075910568,
+  "path_score_gap": 0.012802943587303162,
+  "matched_diagonal_score": 0.025306235998868942,
+  "unrelated_diagonal_score": -0.00034369752393104136
+}

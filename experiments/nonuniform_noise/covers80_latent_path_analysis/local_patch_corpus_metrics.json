@@ -1,0 +1,666 @@
+{
+  "pair_count": 80,
+  "negative": "next song in index (cyclic)",
+  "patch_frames": 31,
+  "stride": 10,
+  "same_time_diagonal": {
+    "matched_mean": 0.02222871443227632,
+    "matched_std": 0.04924501854140058,
+    "mismatched_mean": 0.0019423503186771995,
+    "mismatched_std": 0.016999176316781064,
+    "mean_gap": 0.02028636411359912,
+    "paired_win_rate": 0.6375,
+    "distribution_auc": 0.6346875
+  },
+  "monotonic_path": {
+    "matched_mean": 0.10476920334622264,
+    "matched_std": 0.04689656657273705,
+    "mismatched_mean": 0.0772621522191912,
+    "mismatched_std": 0.014105575305328138,
+    "mean_gap": 0.027507051127031446,
+    "paired_win_rate": 0.7375,
+    "distribution_auc": 0.711875
+  },
+  "pairs": [
+    {
+      "song": "A_Whiter_Shade_Of_Pale",
+      "wrong_song": "Abracadabra",
+      "matched_diagonal": 0.1775875985622406,
+      "mismatched_diagonal": -0.016761749982833862,
+      "matched_path": 0.2253223955631256,
+      "mismatched_path": 0.08470893651247025
+    },
+    {
+      "song": "Abracadabra",
+      "wrong_song": "Addicted_To_Love",
+      "matched_diagonal": 0.0054333023726940155,
+      "mismatched_diagonal": -0.01176537200808525,
+      "matched_path": 0.09985341131687164,
+      "mismatched_path": 0.07148044556379318
+    },
+    {
+      "song": "Addicted_To_Love",
+      "wrong_song": "All_Along_The_Watchtower",
+      "matched_diagonal": -0.009246733970940113,
+      "mismatched_diagonal": -0.022363465279340744,
+      "matched_path": 0.060498084872961044,
+      "mismatched_path": 0.07984000444412231
+    },
+    {
+      "song": "All_Along_The_Watchtower",
+      "wrong_song": "All_Tomorrow_s_Parties",
+      "matched_diagonal": 0.011251026764512062,
+      "mismatched_diagonal": -0.027636010199785233,
+      "matched_path": 0.08779232203960419,
+      "mismatched_path": 0.060762207955121994
+    },
+    {
+      "song": "All_Tomorrow_s_Parties",
+      "wrong_song": "America",
+      "matched_diagonal": -0.0004631698247976601,
+      "mismatched_diagonal": 0.024712909013032913,
+      "matched_path": 0.08742742985486984,
+      "mismatched_path": 0.0912403017282486
+    },
+    {
+      "song": "America",
+      "wrong_song": "Before_You_Accuse_Me",
+      "matched_diagonal": 0.07248734682798386,
+      "mismatched_diagonal": 0.0446787029504776,
+      "matched_path": 0.1294138878583908,
+      "mismatched_path": 0.11698620021343231
+    },
+    {
+      "song": "Before_You_Accuse_Me",
+      "wrong_song": "Between_The_Bars",
+      "matched_diagonal": -0.018269652500748634,
+      "mismatched_diagonal": 0.00856224074959755,
+      "matched_path": 0.09002625942230225,
+      "mismatched_path": 0.066850945353508
+    },
+    {
+      "song": "Between_The_Bars",
+      "wrong_song": "Blue_Collar_Man",
+      "matched_diagonal": 0.03777880221605301,
+      "mismatched_diagonal": 0.009373897686600685,
+      "matched_path": 0.09189235419034958,
+      "mismatched_path": 0.07929464429616928
+    },
+    {
+      "song": "Blue_Collar_Man",
+      "wrong_song": "Caroline_No",
+      "matched_diagonal": 0.1574232429265976,
+      "mismatched_diagonal": -0.02403276227414608,
+      "matched_path": 0.24352841079235077,
+      "mismatched_path": 0.06962627917528152
+    },
+    {
+      "song": "Caroline_No",
+      "wrong_song": "Cecilia",
+      "matched_diagonal": -0.003758162260055542,
+      "mismatched_diagonal": 0.006839605513960123,
+      "matched_path": 0.07627303153276443,
+      "mismatched_path": 0.06863214075565338
+    },
+    {
+      "song": "Cecilia",
+      "wrong_song": "Claudette",
+      "matched_diagonal": 0.012182734906673431,
+      "mismatched_diagonal": 0.0007445077644661069,
+      "matched_path": 0.09244939684867859,
+      "mismatched_path": 0.07258119434118271
+    },
+    {
+      "song": "Claudette",
+      "wrong_song": "Cocaine",
+      "matched_diagonal": -0.003296216716989875,
+      "mismatched_diagonal": 0.010269016958773136,
+      "matched_path": 0.12047204375267029,
+      "mismatched_path": 0.07093162834644318
+    },
+    {
+      "song": "Cocaine",
+      "wrong_song": "Come_Together",
+      "matched_diagonal": -0.031127996742725372,
+      "mismatched_diagonal": -0.0024986141361296177,
+      "matched_path": 0.08468969166278839,
+      "mismatched_path": 0.08273002505302429
+    },
+    {
+      "song": "Come_Together",
+      "wrong_song": "Day_Tripper",
+      "matched_diagonal": 0.018350351601839066,
+      "mismatched_diagonal": 0.013101591728627682,
+      "matched_path": 0.1552911251783371,
+      "mismatched_path": 0.07761333882808685
+    },
+    {
+      "song": "Day_Tripper",
+      "wrong_song": "Don_t_Let_It_Bring_You_Down",
+      "matched_diagonal": 0.014758285135030746,
+      "mismatched_diagonal": 0.002292055869475007,
+      "matched_path": 0.04985009506344795,
+      "mismatched_path": 0.07551570981740952
+    },
+    {
+      "song": "Don_t_Let_It_Bring_You_Down",
+      "wrong_song": "Downtown_Lights",
+      "matched_diagonal": 0.06254246830940247,
+      "mismatched_diagonal": 0.008175271563231945,
+      "matched_path": 0.17279787361621857,
+      "mismatched_path": 0.09654492884874344
+    },
+    {
+      "song": "Downtown_Lights",
+      "wrong_song": "Enjoy_The_Silence",
+      "matched_diagonal": 0.04975239932537079,
+      "mismatched_diagonal": -0.013258684426546097,
+      "matched_path": 0.11883846670389175,
+      "mismatched_path": 0.07840088754892349
+    },
+    {
+      "song": "Enjoy_The_Silence",
+      "wrong_song": "Faith",
+      "matched_diagonal": 0.002868477487936616,
+      "mismatched_diagonal": -0.013420367613434792,
+      "matched_path": 0.08273900300264359,
+      "mismatched_path": 0.04385421797633171
+    },
+    {
+      "song": "Faith",
+      "wrong_song": "God_Only_Knows",
+      "matched_diagonal": 0.017886077985167503,
+      "mismatched_diagonal": -0.004329595249146223,
+      "matched_path": 0.07439899444580078,
+      "mismatched_path": 0.06241323798894882
+    },
+    {
+      "song": "God_Only_Knows",
+      "wrong_song": "Gold_Dust_Woman",
+      "matched_diagonal": 0.005261674989014864,
+      "mismatched_diagonal": -0.023983603343367577,
+      "matched_path": 0.16980744898319244,
+      "mismatched_path": 0.08243276923894882
+    },
+    {
+      "song": "Gold_Dust_Woman",
+      "wrong_song": "Grand_Illusion",
+      "matched_diagonal": 0.17005415260791779,
+      "mismatched_diagonal": 0.0005470949690788984,
+      "matched_path": 0.15723435580730438,
+      "mismatched_path": 0.06639935821294785
+    },
+    {
+      "song": "Grand_Illusion",
+      "wrong_song": "Happiness_is_a_Warm_Gun",
+      "matched_diagonal": 0.08005861192941666,
+      "mismatched_diagonal": 0.015988517552614212,
+      "matched_path": 0.1442544013261795,
+      "mismatched_path": 0.05665099620819092
+    },
+    {
+      "song": "Happiness_is_a_Warm_Gun",
+      "wrong_song": "Heart_Of_Gold",
+      "matched_diagonal": -0.0006242889794521034,
+      "mismatched_diagonal": 0.025140292942523956,
+      "matched_path": 0.06413136422634125,
+      "mismatched_path": 0.0723571926355362
+    },
+    {
+      "song": "Heart_Of_Gold",
+      "wrong_song": "Hush",
+      "matched_diagonal": -0.01018952950835228,
+      "mismatched_diagonal": 0.001514735515229404,
+      "matched_path": 0.07757437974214554,
+      "mismatched_path": 0.09183867275714874
+    },
+    {
+      "song": "Hush",
+      "wrong_song": "I_Can_t_Get_Next_To_You",
+      "matched_diagonal": -0.006868854630738497,
+      "mismatched_diagonal": 0.018629077821969986,
+      "matched_path": 0.07992080599069595,
+      "mismatched_path": 0.06339477747678757
+    },
+    {
+      "song": "I_Can_t_Get_Next_To_You",
+      "wrong_song": "I_Can_t_Get_No_Satisfaction",
+      "matched_diagonal": 0.007019870448857546,
+      "mismatched_diagonal": 0.009584047831594944,
+      "matched_path": 0.07544964551925659,
+      "mismatched_path": 0.06508668512105942
+    },
+    {
+      "song": "I_Can_t_Get_No_Satisfaction",
+      "wrong_song": "I_Don_t_Like_Mondays",
+      "matched_diagonal": -0.0011421183589845896,
+      "mismatched_diagonal": -0.02156432345509529,
+      "matched_path": 0.05727574601769447,
+      "mismatched_path": 0.06518902629613876
+    },
+    {
+      "song": "I_Don_t_Like_Mondays",
+      "wrong_song": "I_Don_t_Want_To_Miss_A_Thing",
+      "matched_diagonal": 0.038886286318302155,
+      "mismatched_diagonal": -0.001004051766358316,
+      "matched_path": 0.13293206691741943,
+      "mismatched_path": 0.08004053682088852
+    },
+    {
+      "song": "I_Don_t_Want_To_Miss_A_Thing",
+      "wrong_song": "I_Love_You",
+      "matched_diagonal": 0.01220667827874422,
+      "mismatched_diagonal": 0.04051535204052925,
+      "matched_path": 0.13260142505168915,
+      "mismatched_path": 0.1156570166349411
+    },
+    {
+      "song": "I_Love_You",
+      "wrong_song": "I_m_Losing_You",
+      "matched_diagonal": 0.04034389555454254,
+      "mismatched_diagonal": 0.03593141585588455,
+      "matched_path": 0.1510949283838272,
+      "mismatched_path": 0.08529973030090332
+    },
+    {
+      "song": "I_m_Losing_You",
+      "wrong_song": "I_m_Not_In_Love",
+      "matched_diagonal": 0.014383259229362011,
+      "mismatched_diagonal": 0.03663576766848564,
+      "matched_path": 0.07975776493549347,
+      "mismatched_path": 0.08436376601457596
+    },
+    {
+      "song": "I_m_Not_In_Love",
+      "wrong_song": "It_s_Tricky",
+      "matched_diagonal": 0.027222895994782448,
+      "mismatched_diagonal": 0.0016306799370795488,
+      "matched_path": 0.08821958303451538,
+      "mismatched_path": 0.06777012348175049
+    },
+    {
+      "song": "It_s_Tricky",
+      "wrong_song": "Lady",
+      "matched_diagonal": 0.004443040583282709,
+      "mismatched_diagonal": -0.02381090633571148,
+      "matched_path": 0.054835010319948196,
+      "mismatched_path": 0.06389981508255005
+    },
+    {
+      "song": "Lady",
+      "wrong_song": "Let_It_Be",
+      "matched_diagonal": 0.10030534118413925,
+      "mismatched_diagonal": -0.008916128426790237,
+      "matched_path": 0.22105620801448822,
+      "mismatched_path": 0.10362743586301804
+    },
+    {
+      "song": "Let_It_Be",
+      "wrong_song": "Little_Wing",
+      "matched_diagonal": 0.017584601417183876,
+      "mismatched_diagonal": -0.023522071540355682,
+      "matched_path": 0.12530700862407684,
+      "mismatched_path": 0.07086261361837387
+    },
+    {
+      "song": "Little_Wing",
+      "wrong_song": "Lodi",
+      "matched_diagonal": -0.034527961164712906,
+      "mismatched_diagonal": 0.00018677521438803524,
+      "matched_path": 0.08993805199861526,
+      "mismatched_path": 0.07394108176231384
+    },
+    {
+      "song": "Lodi",
+      "wrong_song": "Love_Hurts",
+      "matched_diagonal": 0.019331708550453186,
+      "mismatched_diagonal": -0.008035818114876747,
+      "matched_path": 0.10486111789941788,
+      "mismatched_path": 0.08557415753602982
+    },
+    {
+      "song": "Love_Hurts",
+      "wrong_song": "Maggie_s_Farm",
+      "matched_diagonal": -0.013029570691287518,
+      "mismatched_diagonal": 0.019873522222042084,
+      "matched_path": 0.09384510666131973,
+      "mismatched_path": 0.06306035816669464
+    },
+    {
+      "song": "Maggie_s_Farm",
+      "wrong_song": "More_Than_Words",
+      "matched_diagonal": -0.004380540456622839,
+      "mismatched_diagonal": 0.00436668423935771,
+      "matched_path": 0.0640927106142044,
+      "mismatched_path": 0.09120413661003113
+    },
+    {
+      "song": "More_Than_Words",
+      "wrong_song": "My_Generation",
+      "matched_diagonal": 0.24824345111846924,
+      "mismatched_diagonal": -0.010874450206756592,
+      "matched_path": 0.29518234729766846,
+      "mismatched_path": 0.10660027712583542
+    },
+    {
+      "song": "My_Generation",
+      "wrong_song": "My_Heart_Will_Go_On",
+      "matched_diagonal": -0.0016881749033927917,
+      "mismatched_diagonal": -0.011099460534751415,
+      "matched_path": 0.07616335153579712,
+      "mismatched_path": 0.06321581453084946
+    },
+    {
+      "song": "My_Heart_Will_Go_On",
+      "wrong_song": "Never_Let_Me_Down_Again",
+      "matched_diagonal": -0.015576129779219627,
+      "mismatched_diagonal": 0.013224981725215912,
+      "matched_path": 0.058106448501348495,
+      "mismatched_path": 0.06727312505245209
+    },
+    {
+      "song": "Never_Let_Me_Down_Again",
+      "wrong_song": "New_Age",
+      "matched_diagonal": -0.04758964478969574,
+      "mismatched_diagonal": 0.010292991064488888,
+      "matched_path": 0.0643794983625412,
+      "mismatched_path": 0.07869865745306015
+    },
+    {
+      "song": "New_Age",
+      "wrong_song": "Night_Time_Is_The_Right_Time",
+      "matched_diagonal": -0.006857028231024742,
+      "mismatched_diagonal": 0.02587764337658882,
+      "matched_path": 0.09862452745437622,
+      "mismatched_path": 0.08404432237148285
+    },
+    {
+      "song": "Night_Time_Is_The_Right_Time",
+      "wrong_song": "No_Woman_No_Cry",
+      "matched_diagonal": -0.009125260636210442,
+      "mismatched_diagonal": -0.009025697596371174,
+      "matched_path": 0.08106125146150589,
+      "mismatched_path": 0.07773321121931076
+    },
+    {
+      "song": "No_Woman_No_Cry",
+      "wrong_song": "Oh_Pretty_Woman",
+      "matched_diagonal": 0.009329847991466522,
+      "mismatched_diagonal": -0.025875603780150414,
+      "matched_path": 0.0836351290345192,
+      "mismatched_path": 0.07651675492525101
+    },
+    {
+      "song": "Oh_Pretty_Woman",
+      "wrong_song": "Ooby_Dooby",
+      "matched_diagonal": 0.019300071522593498,
+      "mismatched_diagonal": -0.00577503303065896,
+      "matched_path": 0.09709542989730835,
+      "mismatched_path": 0.07812687009572983
+    },
+    {
+      "song": "Ooby_Dooby",
+      "wrong_song": "Proud_Mary",
+      "matched_diagonal": 0.01901339739561081,
+      "mismatched_diagonal": 0.010181202553212643,
+      "matched_path": 0.08549905568361282,
+      "mismatched_path": 0.05817770957946777
+    },
+    {
+      "song": "Proud_Mary",
+      "wrong_song": "Purple_Rain",
+      "matched_diagonal": 0.013282513245940208,
+      "mismatched_diagonal": 0.009671110659837723,
+      "matched_path": 0.09467744827270508,
+      "mismatched_path": 0.061614248901605606
+    },
+    {
+      "song": "Purple_Rain",
+      "wrong_song": "Rattlesnakes",
+      "matched_diagonal": 0.08548782020807266,
+      "mismatched_diagonal": -0.005723736248910427,
+      "matched_path": 0.1252947896718979,
+      "mismatched_path": 0.1137467473745346
+    },
+    {
+      "song": "Rattlesnakes",
+      "wrong_song": "Real_Men",
+      "matched_diagonal": 0.030054373666644096,
+      "mismatched_diagonal": 0.001422571251168847,
+      "matched_path": 0.11553096771240234,
+      "mismatched_path": 0.07998108118772507
+    },
+    {
+      "song": "Real_Men",
+      "wrong_song": "Red_Red_Wine",
+      "matched_diagonal": 0.010357528924942017,
+      "mismatched_diagonal": -0.003650127910077572,
+      "matched_path": 0.12260471284389496,
+      "mismatched_path": 0.08093523979187012
+    },
+    {
+      "song": "Red_Red_Wine",
+      "wrong_song": "River_Deep_Mountain_High",
+      "matched_diagonal": 0.04681037738919258,
+      "mismatched_diagonal": -0.016599373891949654,
+      "matched_path": 0.08407657593488693,
+      "mismatched_path": 0.07726307958364487
+    },
+    {
+      "song": "River_Deep_Mountain_High",
+      "wrong_song": "September_Gurls",
+      "matched_diagonal": 0.04772233963012695,
+      "mismatched_diagonal": 0.026933012530207634,
+      "matched_path": 0.13993600010871887,
+      "mismatched_path": 0.08245830237865448
+    },
+    {
+      "song": "September_Gurls",
+      "wrong_song": "She_Came_In_Through_The_Bathroom_Window",
+      "matched_diagonal": 0.056441739201545715,
+      "mismatched_diagonal": -0.004362550564110279,
+      "matched_path": 0.19711975753307343,
+      "mismatched_path": 0.08946437388658524
+    },
+    {
+      "song": "She_Came_In_Through_The_Bathroom_Window",
+      "wrong_song": "Something_So_Right",
+      "matched_diagonal": -0.02358277142047882,
+      "mismatched_diagonal": 0.009508859366178513,
+      "matched_path": 0.07643891125917435,
+      "mismatched_path": 0.09856285899877548
+    },
+    {
+      "song": "Something_So_Right",
+      "wrong_song": "Stone_Cold_Crazy",
+      "matched_diagonal": 0.03646622598171234,
+      "mismatched_diagonal": -0.0021734684705734253,
+      "matched_path": 0.08837784826755524,
+      "mismatched_path": 0.07148456573486328
+    },
+    {
+      "song": "Stone_Cold_Crazy",
+      "wrong_song": "Straight_From_The_Heart",
+      "matched_diagonal": 0.010894816368818283,
+      "mismatched_diagonal": 0.026179099455475807,
+      "matched_path": 0.09758557379245758,
+      "mismatched_path": 0.07267206907272339
+    },
+    {
+      "song": "Straight_From_The_Heart",
+      "wrong_song": "Strange_Little_Girl",
+      "matched_diagonal": 0.031209850683808327,
+      "mismatched_diagonal": 0.014678520150482655,
+      "matched_path": 0.09648574143648148,
+      "mismatched_path": 0.08191721141338348
+    },
+    {
+      "song": "Strange_Little_Girl",
+      "wrong_song": "Street_Fighting_Man",
+      "matched_diagonal": -0.0016231777844950557,
+      "mismatched_diagonal": 0.023929543793201447,
+      "matched_path": 0.06417514383792877,
+      "mismatched_path": 0.08838480710983276
+    },
+    {
+      "song": "Street_Fighting_Man",
+      "wrong_song": "Summer_of_69",
+      "matched_diagonal": -0.03143097460269928,
+      "mismatched_diagonal": -0.008568055927753448,
+      "matched_path": 0.03307127207517624,
+      "mismatched_path": 0.055311210453510284
+    },
+    {
+      "song": "Summer_of_69",
+      "wrong_song": "Summertime_Blues",
+      "matched_diagonal": -0.03130374476313591,
+      "mismatched_diagonal": 0.0034304987639188766,
+      "matched_path": 0.090361088514328,
+      "mismatched_path": 0.0671302080154419
+    },
+    {
+      "song": "Summertime_Blues",
+      "wrong_song": "Take_Me_To_The_River",
+      "matched_diagonal": -0.008078858256340027,
+      "mismatched_diagonal": -0.0018886070465669036,
+      "matched_path": 0.08306806534528732,
+      "mismatched_path": 0.06939193606376648
+    },
+    {
+      "song": "Take_Me_To_The_River",
+      "wrong_song": "Take_On_Me",
+      "matched_diagonal": 0.048753004521131516,
+      "mismatched_diagonal": -0.013762133195996284,
+      "matched_path": 0.11992456763982773,
+      "mismatched_path": 0.06080622971057892
+    },
+    {
+      "song": "Take_On_Me",
+      "wrong_song": "The_Boxer",
+      "matched_diagonal": 0.0028914748691022396,
+      "mismatched_diagonal": -0.02185789868235588,
+      "matched_path": 0.07285920530557632,
+      "mismatched_path": 0.05979987978935242
+    },
+    {
+      "song": "The_Boxer",
+      "wrong_song": "Thin_Line_Between_Love_And_Hate",
+      "matched_diagonal": 0.033307675272226334,
+      "mismatched_diagonal": -0.0076744998805224895,
+      "matched_path": 0.11676041036844254,
+      "mismatched_path": 0.09132510423660278
+    },
+    {
+      "song": "Thin_Line_Between_Love_And_Hate",
+      "wrong_song": "Time",
+      "matched_diagonal": 0.0018772208131849766,
+      "mismatched_diagonal": -0.012614591047167778,
+      "matched_path": 0.09763836115598679,
+      "mismatched_path": 0.09299179911613464
+    },
+    {
+      "song": "Time",
+      "wrong_song": "Tomorrow_Never_Knows",
+      "matched_diagonal": 0.026461642235517502,
+      "mismatched_diagonal": 0.003636455861851573,
+      "matched_path": 0.0813327208161354,
+      "mismatched_path": 0.06937375664710999
+    },
+    {
+      "song": "Tomorrow_Never_Knows",
+      "wrong_song": "Toys_In_The_Attic",
+      "matched_diagonal": -0.028191670775413513,
+      "mismatched_diagonal": 0.011310352012515068,
+      "matched_path": 0.06660036742687225,
+      "mismatched_path": 0.08436010777950287
+    },
+    {
+      "song": "Toys_In_The_Attic",
+      "wrong_song": "Train_In_Vain",
+      "matched_diagonal": 0.0035429885610938072,
+      "mismatched_diagonal": -0.006493485067039728,
+      "matched_path": 0.06161760166287422,
+      "mismatched_path": 0.07322124391794205
+    },
+    {
+      "song": "Train_In_Vain",
+      "wrong_song": "Tush",
+      "matched_diagonal": 0.022689182311296463,
+      "mismatched_diagonal": -0.000499469053465873,
+      "matched_path": 0.08733855932950974,
+      "mismatched_path": 0.08044342696666718
+    },
+    {
+      "song": "Tush",
+      "wrong_song": "Waiting_In_Vain",
+      "matched_diagonal": 0.005859294440597296,
+      "mismatched_diagonal": -0.0031943952199071646,
+      "matched_path": 0.07167870551347733,
+      "mismatched_path": 0.0760364904999733
+    },
+    {
+      "song": "Waiting_In_Vain",
+      "wrong_song": "Walk_This_Way",
+      "matched_diagonal": 0.006019166670739651,
+      "mismatched_diagonal": 0.019571391865611076,
+      "matched_path": 0.06849239766597748,
+      "mismatched_path": 0.07253608852624893
+    },
+    {
+      "song": "Walk_This_Way",
+      "wrong_song": "Walking_After_Midnight",
+      "matched_diagonal": -0.01066205371171236,
+      "mismatched_diagonal": 0.019566893577575684,
+      "matched_path": 0.07165158540010452,
+      "mismatched_path": 0.08130063116550446
+    },
+    {
+      "song": "Walking_After_Midnight",
+      "wrong_song": "We_Can_Work_It_Out",
+      "matched_diagonal": -0.019849009811878204,
+      "mismatched_diagonal": -0.01125290710479021,
+      "matched_path": 0.09267598390579224,
+      "mismatched_path": 0.06382241100072861
+    },
+    {
+      "song": "We_Can_Work_It_Out",
+      "wrong_song": "What_s_Going_On",
+      "matched_diagonal": -0.018654871731996536,
+      "mismatched_diagonal": -0.021890409290790558,
+      "matched_path": 0.18444979190826416,
+      "mismatched_path": 0.07688125967979431
+    },
+    {
+      "song": "What_s_Going_On",
+      "wrong_song": "White_Room",
+      "matched_diagonal": 0.014422805048525333,
+      "mismatched_diagonal": 0.0030696250032633543,
+      "matched_path": 0.07926478236913681,
+      "mismatched_path": 0.07279879599809647
+    },
+    {
+      "song": "White_Room",
+      "wrong_song": "Wish_You_Were_Here",
+      "matched_diagonal": 0.02044130116701126,
+      "mismatched_diagonal": -0.0013226923765614629,
+      "matched_path": 0.06668146699666977,
+      "mismatched_path": 0.0675046294927597
+    },
+    {
+      "song": "Wish_You_Were_Here",
+      "wrong_song": "Yesterday",
+      "matched_diagonal": 0.126800999045372,
+      "mismatched_diagonal": -0.006686063017696142,
+      "matched_path": 0.19126850366592407,
+      "mismatched_path": 0.06763666123151779
+    },
+    {
+      "song": "Yesterday",
+      "wrong_song": "A_Whiter_Shade_Of_Pale",
+      "matched_diagonal": 0.01435008179396391,
+      "mismatched_diagonal": 0.04337774217128754,
+      "matched_path": 0.09500691294670105,
+      "mismatched_path": 0.11077145487070084
+    }
+  ]
+}

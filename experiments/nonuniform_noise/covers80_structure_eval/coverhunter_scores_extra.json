@@ -1,0 +1,656 @@
+{
+  "songs": 16,
+  "summary": {
+    "uniform_0.1": {
+      "sim_original": 0.7393500581383705,
+      "sim_real_cover": 0.7386902943253517,
+      "mean_rank": 45.5625,
+      "top_1": 0,
+      "top_5": 1,
+      "ssm_corr_source": 0.24170579481869936,
+      "ssm_corr_cover": 0.13347876188345253,
+      "gate_sum": 0.7000000476837158
+    },
+    "uniform_0.3": {
+      "sim_original": 0.7626587860286236,
+      "sim_real_cover": 0.7424381487071514,
+      "mean_rank": 38.5625,
+      "top_1": 1,
+      "top_5": 1,
+      "ssm_corr_source": 0.40007805125787854,
+      "ssm_corr_cover": 0.12903559301048517,
+      "gate_sum": 2.1000001430511475
+    },
+    "uniform_0.6": {
+      "sim_original": 0.8978491798043251,
+      "sim_real_cover": 0.7761658728122711,
+      "mean_rank": 4.0625,
+      "top_1": 14,
+      "top_5": 14,
+      "ssm_corr_source": 0.8058803416788578,
+      "ssm_corr_cover": 0.09628022207107279,
+      "gate_sum": 4.200000286102295
+    },
+    "vae_roundtrip": {
+      "sim_original": 0.936194121837616,
+      "sim_real_cover": 0.8044585771858692,
+      "mean_rank": 1.25,
+      "top_1": 14,
+      "top_5": 16,
+      "ssm_corr_source": 0.9999999888241291,
+      "ssm_corr_cover": 0.09067758353194222,
+      "gate_sum": 0.0
+    }
+  },
+  "structure_wins_on_sim_original": {},
+  "per_song": [
+    {
+      "song": "Take_On_Me",
+      "split": "validation",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7339817881584167,
+          "sim_real_cover": 0.6727259159088135,
+          "rank_among_80_originals": 19,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.2836267352104187,
+          "ssm_corr_cover": 0.04246699810028076
+        },
+        "uniform_0.3": {
+          "sim_original": 0.815356433391571,
+          "sim_real_cover": 0.7809157967567444,
+          "rank_among_80_originals": 22,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.5309516787528992,
+          "ssm_corr_cover": 0.02777901105582714
+        },
+        "uniform_0.6": {
+          "sim_original": 0.9046918153762817,
+          "sim_real_cover": 0.6932067275047302,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.8662472367286682,
+          "ssm_corr_cover": 0.009135388769209385
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9692268371582031,
+          "sim_real_cover": 0.7518455386161804,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0000001192092896,
+          "ssm_corr_cover": 0.012806589715182781
+        }
+      }
+    },
+    {
+      "song": "The_Boxer",
+      "split": "validation",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7324317693710327,
+          "sim_real_cover": 0.7257970571517944,
+          "rank_among_80_originals": 48,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.2712538540363312,
+          "ssm_corr_cover": 0.17113326489925385
+        },
+        "uniform_0.3": {
+          "sim_original": 0.6880799531936646,
+          "sim_real_cover": 0.659392237663269,
+          "rank_among_80_originals": 43,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.39423704147338867,
+          "ssm_corr_cover": 0.1702166050672531
+        },
+        "uniform_0.6": {
+          "sim_original": 0.9445557594299316,
+          "sim_real_cover": 0.8525428771972656,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.8443590998649597,
+          "ssm_corr_cover": 0.15147003531455994
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.964411199092865,
+          "sim_real_cover": 0.868617832660675,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 0.9999999403953552,
+          "ssm_corr_cover": 0.1323401927947998
+        }
+      }
+    },
+    {
+      "song": "Thin_Line_Between_Love_And_Hate",
+      "split": "validation",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7887916564941406,
+          "sim_real_cover": 0.6910357475280762,
+          "rank_among_80_originals": 3,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.5224161744117737,
+          "ssm_corr_cover": 0.1426898092031479
+        },
+        "uniform_0.3": {
+          "sim_original": 0.8285560011863708,
+          "sim_real_cover": 0.7471860647201538,
+          "rank_among_80_originals": 14,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.7238609790802002,
+          "ssm_corr_cover": 0.17238326370716095
+        },
+        "uniform_0.6": {
+          "sim_original": 0.8041539192199707,
+          "sim_real_cover": 0.6923538446426392,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.9051803350448608,
+          "ssm_corr_cover": 0.1537543088197708
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9122430086135864,
+          "sim_real_cover": 0.7535136342048645,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0,
+          "ssm_corr_cover": 0.1521776020526886
+        }
+      }
+    },
+    {
+      "song": "Time",
+      "split": "validation",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7361160516738892,
+          "sim_real_cover": 0.7387676239013672,
+          "rank_among_80_originals": 65,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.22824782133102417,
+          "ssm_corr_cover": 0.10321617126464844
+        },
+        "uniform_0.3": {
+          "sim_original": 0.7151069641113281,
+          "sim_real_cover": 0.7126742601394653,
+          "rank_among_80_originals": 19,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.38006043434143066,
+          "ssm_corr_cover": 0.1583336889743805
+        },
+        "uniform_0.6": {
+          "sim_original": 0.9584336280822754,
+          "sim_real_cover": 0.9182462692260742,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.8829301595687866,
+          "ssm_corr_cover": 0.2549339830875397
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9879416227340698,
+          "sim_real_cover": 0.9288866519927979,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0,
+          "ssm_corr_cover": 0.24737140536308289
+        }
+      }
+    },
+    {
+      "song": "Tomorrow_Never_Knows",
+      "split": "validation",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.722568154335022,
+          "sim_real_cover": 0.7271706461906433,
+          "rank_among_80_originals": 62,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.14795540273189545,
+          "ssm_corr_cover": 0.0827687531709671
+        },
+        "uniform_0.3": {
+          "sim_original": 0.763043999671936,
+          "sim_real_cover": 0.7757619619369507,
+          "rank_among_80_originals": 58,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.22957061231136322,
+          "ssm_corr_cover": 0.059649866074323654
+        },
+        "uniform_0.6": {
+          "sim_original": 0.8842557668685913,
+          "sim_real_cover": 0.7837246656417847,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.8342136144638062,
+          "ssm_corr_cover": 0.000893544580321759
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9552560448646545,
+          "sim_real_cover": 0.8667463064193726,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0,
+          "ssm_corr_cover": 0.00527561828494072
+        }
+      }
+    },
+    {
+      "song": "Toys_In_The_Attic",
+      "split": "validation",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7129154205322266,
+          "sim_real_cover": 0.6865191459655762,
+          "rank_among_80_originals": 77,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.2875976860523224,
+          "ssm_corr_cover": 0.029731016606092453
+        },
+        "uniform_0.3": {
+          "sim_original": 0.7255100011825562,
+          "sim_real_cover": 0.671087920665741,
+          "rank_among_80_originals": 72,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.35287004709243774,
+          "ssm_corr_cover": 0.026427248492836952
+        },
+        "uniform_0.6": {
+          "sim_original": 0.9464821219444275,
+          "sim_real_cover": 0.6873180866241455,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.724652886390686,
+          "ssm_corr_cover": -0.003918075002729893
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9526593685150146,
+          "sim_real_cover": 0.691544234752655,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0,
+          "ssm_corr_cover": 0.013290168717503548
+        }
+      }
+    },
+    {
+      "song": "Train_In_Vain",
+      "split": "validation",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7816066741943359,
+          "sim_real_cover": 0.7769913673400879,
+          "rank_among_80_originals": 20,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.40060481429100037,
+          "ssm_corr_cover": 0.141592875123024
+        },
+        "uniform_0.3": {
+          "sim_original": 0.8077133893966675,
+          "sim_real_cover": 0.7649267911911011,
+          "rank_among_80_originals": 6,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.6300018429756165,
+          "ssm_corr_cover": 0.15114396810531616
+        },
+        "uniform_0.6": {
+          "sim_original": 0.9630137085914612,
+          "sim_real_cover": 0.8063756227493286,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.8940689563751221,
+          "ssm_corr_cover": 0.11250419914722443
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9768412113189697,
+          "sim_real_cover": 0.8184449672698975,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 0.9999999403953552,
+          "ssm_corr_cover": 0.10936473309993744
+        }
+      }
+    },
+    {
+      "song": "Tush",
+      "split": "validation",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7442448735237122,
+          "sim_real_cover": 0.7928948402404785,
+          "rank_among_80_originals": 61,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.12645214796066284,
+          "ssm_corr_cover": 0.12283821403980255
+        },
+        "uniform_0.3": {
+          "sim_original": 0.7163530588150024,
+          "sim_real_cover": 0.7532973289489746,
+          "rank_among_80_originals": 61,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.12787778675556183,
+          "ssm_corr_cover": 0.11018244922161102
+        },
+        "uniform_0.6": {
+          "sim_original": 0.7321370840072632,
+          "sim_real_cover": 0.7278954982757568,
+          "rank_among_80_originals": 29,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.6353961825370789,
+          "ssm_corr_cover": 0.062181200832128525
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.8041029572486877,
+          "sim_real_cover": 0.7958889007568359,
+          "rank_among_80_originals": 4,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0,
+          "ssm_corr_cover": 0.05521581321954727
+        }
+      }
+    },
+    {
+      "song": "Waiting_In_Vain",
+      "split": "test",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7282750606536865,
+          "sim_real_cover": 0.7549439072608948,
+          "rank_among_80_originals": 27,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.23148535192012787,
+          "ssm_corr_cover": 0.12554839253425598
+        },
+        "uniform_0.3": {
+          "sim_original": 0.7491220831871033,
+          "sim_real_cover": 0.7562271952629089,
+          "rank_among_80_originals": 62,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.47680604457855225,
+          "ssm_corr_cover": 0.05729782208800316
+        },
+        "uniform_0.6": {
+          "sim_original": 0.9447530508041382,
+          "sim_real_cover": 0.8022064566612244,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.8469372391700745,
+          "ssm_corr_cover": 0.01688035950064659
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9706646203994751,
+          "sim_real_cover": 0.8424482345581055,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0,
+          "ssm_corr_cover": 0.02595767006278038
+        }
+      }
+    },
+    {
+      "song": "Walk_This_Way",
+      "split": "test",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.693440854549408,
+          "sim_real_cover": 0.6877550482749939,
+          "rank_among_80_originals": 64,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.1668032705783844,
+          "ssm_corr_cover": 0.22610679268836975
+        },
+        "uniform_0.3": {
+          "sim_original": 0.8080767393112183,
+          "sim_real_cover": 0.7898076772689819,
+          "rank_among_80_originals": 22,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.32625487446784973,
+          "ssm_corr_cover": 0.2406644970178604
+        },
+        "uniform_0.6": {
+          "sim_original": 0.9425019025802612,
+          "sim_real_cover": 0.8265820145606995,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.7061123251914978,
+          "ssm_corr_cover": 0.1503179669380188
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9763796329498291,
+          "sim_real_cover": 0.8411606550216675,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0,
+          "ssm_corr_cover": 0.11478133499622345
+        }
+      }
+    },
+    {
+      "song": "Walking_After_Midnight",
+      "split": "test",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.6377310752868652,
+          "sim_real_cover": 0.6664642095565796,
+          "rank_among_80_originals": 79,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.31317001581192017,
+          "ssm_corr_cover": 0.1419413536787033
+        },
+        "uniform_0.3": {
+          "sim_original": 0.6048391461372375,
+          "sim_real_cover": 0.6261583566665649,
+          "rank_among_80_originals": 80,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.30360907316207886,
+          "ssm_corr_cover": 0.13273055851459503
+        },
+        "uniform_0.6": {
+          "sim_original": 0.8892343044281006,
+          "sim_real_cover": 0.7219762802124023,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.7609578371047974,
+          "ssm_corr_cover": 0.1188788190484047
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.8947247266769409,
+          "sim_real_cover": 0.7404278516769409,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 0.9999998807907104,
+          "ssm_corr_cover": 0.11004400998353958
+        }
+      }
+    },
+    {
+      "song": "We_Can_Work_It_Out",
+      "split": "test",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7741313576698303,
+          "sim_real_cover": 0.7459229230880737,
+          "rank_among_80_originals": 26,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.20079447329044342,
+          "ssm_corr_cover": 0.12748278677463531
+        },
+        "uniform_0.3": {
+          "sim_original": 0.7860742211341858,
+          "sim_real_cover": 0.7686052322387695,
+          "rank_among_80_originals": 20,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.32995617389678955,
+          "ssm_corr_cover": 0.12259954959154129
+        },
+        "uniform_0.6": {
+          "sim_original": 0.9629652500152588,
+          "sim_real_cover": 0.9434787631034851,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.864059567451477,
+          "ssm_corr_cover": 0.07425855845212936
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9805269241333008,
+          "sim_real_cover": 0.9219909310340881,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0,
+          "ssm_corr_cover": 0.06430883705615997
+        }
+      }
+    },
+    {
+      "song": "What_s_Going_On",
+      "split": "test",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.8319361209869385,
+          "sim_real_cover": 0.8150807619094849,
+          "rank_among_80_originals": 21,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.23550426959991455,
+          "ssm_corr_cover": 0.15593716502189636
+        },
+        "uniform_0.3": {
+          "sim_original": 0.7772164344787598,
+          "sim_real_cover": 0.80130934715271,
+          "rank_among_80_originals": 36,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.4293208420276642,
+          "ssm_corr_cover": 0.15179520845413208
+        },
+        "uniform_0.6": {
+          "sim_original": 0.8847206830978394,
+          "sim_real_cover": 0.698847234249115,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.8165322542190552,
+          "ssm_corr_cover": 0.08531390875577927
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9267341494560242,
+          "sim_real_cover": 0.7361395955085754,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0,
+          "ssm_corr_cover": 0.07614210247993469
+        }
+      }
+    },
+    {
+      "song": "White_Room",
+      "split": "test",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7340636253356934,
+          "sim_real_cover": 0.8074536919593811,
+          "rank_among_80_originals": 69,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.08194361627101898,
+          "ssm_corr_cover": 0.10478801280260086
+        },
+        "uniform_0.3": {
+          "sim_original": 0.7409167289733887,
+          "sim_real_cover": 0.8088377118110657,
+          "rank_among_80_originals": 64,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.08546412736177444,
+          "ssm_corr_cover": 0.07645285874605179
+        },
+        "uniform_0.6": {
+          "sim_original": 0.7421785593032837,
+          "sim_real_cover": 0.78163081407547,
+          "rank_among_80_originals": 22,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.5232009887695312,
+          "ssm_corr_cover": 0.03928118199110031
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.8050262331962585,
+          "sim_real_cover": 0.8367618322372437,
+          "rank_among_80_originals": 2,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 1.0000001192092896,
+          "ssm_corr_cover": 0.027433672919869423
+        }
+      }
+    },
+    {
+      "song": "Wish_You_Were_Here",
+      "split": "test",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.7538814544677734,
+          "sim_real_cover": 0.7449688911437988,
+          "rank_among_80_originals": 35,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.23510518670082092,
+          "ssm_corr_cover": 0.23212411999702454
+        },
+        "uniform_0.3": {
+          "sim_original": 0.7656322717666626,
+          "sim_real_cover": 0.7644168138504028,
+          "rank_among_80_originals": 37,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.3541441559791565,
+          "ssm_corr_cover": 0.22188951075077057
+        },
+        "uniform_0.6": {
+          "sim_original": 0.8998006582260132,
+          "sim_real_cover": 0.7714666128158569,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.8612716197967529,
+          "ssm_corr_cover": 0.22865156829357147
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9534494280815125,
+          "sim_real_cover": 0.7878968715667725,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 0.9999999403953552,
+          "ssm_corr_cover": 0.23085014522075653
+        }
+      }
+    },
+    {
+      "song": "Yesterday",
+      "split": "test",
+      "arms": {
+        "uniform_0.1": {
+          "sim_original": 0.723484992980957,
+          "sim_real_cover": 0.7845529317855835,
+          "rank_among_80_originals": 53,
+          "gate_sum": 0.7000000476837158,
+          "ssm_corr_source": 0.13433189690113068,
+          "ssm_corr_cover": 0.18529446423053741
+        },
+        "uniform_0.3": {
+          "sim_original": 0.9109431505203247,
+          "sim_real_cover": 0.6984056830406189,
+          "rank_among_80_originals": 1,
+          "gate_sum": 2.1000001430511475,
+          "ssm_corr_source": 0.7262631058692932,
+          "ssm_corr_cover": 0.18502338230609894
+        },
+        "uniform_0.6": {
+          "sim_original": 0.961708664894104,
+          "sim_real_cover": 0.7108021974563599,
+          "rank_among_80_originals": 1,
+          "gate_sum": 4.200000286102295,
+          "ssm_corr_source": 0.9279651641845703,
+          "ssm_corr_cover": 0.08594660460948944
+        },
+        "vae_roundtrip": {
+          "sim_original": 0.9489179849624634,
+          "sim_real_cover": 0.6890231966972351,
+          "rank_among_80_originals": 1,
+          "gate_sum": 0.0,
+          "ssm_corr_source": 0.9999998807907104,
+          "ssm_corr_cover": 0.07348144054412842
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "uniform_validation_loss": 1.770775318145752,
+  "learned_validation_loss": 1.7618799209594727,
+  "relative_improvement": 0.005023447692728186,
+  "mask_mean": 0.07833332568407059,
+  "mean_channel_std": 0.02001390978693962,
+  "mean_temporal_std": 0.019309794530272484,
+  "validation_starts": [
+    500,
+    1125,
+    1750,
+    2375
+  ],
+  "curve": [
+    {
+      "step": 0,
+      "reconstruction": 1.3676340579986572,
+      "mean": 0.07833333313465118
+    },
+    {
+      "step": 1,
+      "reconstruction": 1.3277990818023682,
+      "mean": 0.07963768392801285
+    },
+    {
+      "step": 2,
+      "reconstruction": 1.609368085861206,
+      "mean": 0.08107037842273712
+    },
+    {
+      "step": 3,
+      "reconstruction": 1.4499963521957397,
+      "mean": 0.08314567804336548
+    },
+    {
+      "step": 4,
+      "reconstruction": 1.608746886253357,
+      "mean": 0.08519133180379868
+    },
+    {
+      "step": 5,
+      "reconstruction": 1.587106466293335,
+      "mean": 0.08752848207950592
+    },
+    {
+      "step": 6,
+      "reconstruction": 1.630265712738037,
+      "mean": 0.08962124586105347
+    },
+    {
+      "step": 7,
+      "reconstruction": 1.5684185028076172,
+      "mean": 0.09167914092540741
+    },
+    {
+      "step": 8,
+      "reconstruction": 1.4800987243652344,
+      "mean": 0.09341496229171753
+    },
+    {
+      "step": 9,
+      "reconstruction": 1.5518064498901367,
+      "mean": 0.0951579287648201
+    },
+    {
+      "step": 10,
+      "reconstruction": 1.5192404985427856,
+      "mean": 0.09675250202417374
+    },
+    {
+      "step": 11,
+      "reconstruction": 1.7636927366256714,
+      "mean": 0.09783241152763367
+    },
+    {
+      "step": 12,
+      "reconstruction": 1.8682271242141724,
+      "mean": 0.0987953394651413
+    },
+    {
+      "step": 13,
+      "reconstruction": 1.7422724962234497,
+      "mean": 0.10021579265594482
+    },
+    {
+      "step": 14,
+      "reconstruction": 1.6083186864852905,
+      "mean": 0.10152800381183624
+    },
+    {
+      "step": 15,
+      "reconstruction": 1.3344565629959106,
+      "mean": 0.10264862328767776
+    },
+    {
+      "step": 16,
+      "reconstruction": 1.6566365957260132,
+      "mean": 0.10351867973804474
+    },
+    {
+      "step": 17,
+      "reconstruction": 1.3995250463485718,
+      "mean": 0.1043078824877739
+    },
+    {
+      "step": 18,
+      "reconstruction": 1.4777711629867554,
+      "mean": 0.10531320422887802
+    },
+    {
+      "step": 19,
+      "reconstruction": 1.2421382665634155,
+      "mean": 0.1068035438656807
+    },
+    {
+      "step": 20,
+      "reconstruction": 1.236761212348938,
+      "mean": 0.10808723419904709
+    },
+    {
+      "step": 21,
+      "reconstruction": 1.3648585081100464,
+      "mean": 0.10937461256980896
+    },
+    {
+      "step": 22,
+      "reconstruction": 1.7619788646697998,
+      "mean": 0.1104126051068306
+    },
+    {
+      "step": 23,
+      "reconstruction": 1.614127516746521,
+      "mean": 0.11127936094999313
+    },
+    {
+      "step": 24,
+      "reconstruction": 1.627371907234192,
+      "mean": 0.11152245104312897
+    },
+    {
+      "step": 25,
+      "reconstruction": 1.4256130456924438,
+      "mean": 0.11134087294340134
+    },
+    {
+      "step": 26,
+      "reconstruction": 1.4248008728027344,
+      "mean": 0.11117662489414215
+    },
+    {
+      "step": 27,
+      "reconstruction": 1.4894304275512695,
+      "mean": 0.10974270850419998
+    },
+    {
+      "step": 28,
+      "reconstruction": 1.4064688682556152,
+      "mean": 0.10798802971839905
+    },
+    {
+      "step": 29,
+      "reconstruction": 1.464363694190979,
+      "mean": 0.1066761240363121
+    }
+  ],
+  "source": "/Users/kkszhang/project/毕设/experiments/cover_test_kit/sources/chinese_female_120s.wav",
+  "target": "/Users/kkszhang/project/毕设/experiments/cover_test_kit/04_corrected_covers/chinese_female_jazz.wav",
+  "target_role": "loss_only",
+  "steps": 30,
+  "budget": 0.078333333,
+  "objective": "eight_step_latent_reconstruction",
+  "retained_timestep": 0.375,
+  "parameters": 96112
+}

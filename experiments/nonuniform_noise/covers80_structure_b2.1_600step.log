@@ -1,0 +1,69 @@
+W1018 18:03:25.008000 96139 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+2026-10-18 18:03:25.548 | WARNING  | acestep.training.trainer:<module>:40 - bitsandbytes not installed. Using standard AdamW.
+2026-10-18 18:03:25.565 | INFO     | acestep.gpu_config:get_gpu_config:846 - macOS MPS detected (37.4 GB unified memory, tier=unlimited). Applying Apple Silicon optimizations: no compile, no quantization, mlx backend, no CPU offload.
+2026-10-18 18:03:25.567 | INFO     | acestep.core.generation.handler.init_service_loader:_load_main_model_from_checkpoint:174 - [initialize_service] Attempting to load model with attention implementation: sdpa
+2026-10-18 18:03:30.178 | INFO     | acestep.core.generation.handler.mlx_vae_init:_init_mlx_vae:75 - [MLX-VAE] Decode/encode compiled with mx.compile().
+2026-10-18 18:03:30.178 | INFO     | acestep.core.generation.handler.mlx_vae_init:_init_mlx_vae:85 - [MLX-VAE] Native MLX VAE initialized (dtype=mlx.core.float32, compiled=True).
+2026-10-18 18:03:51.058 | INFO     | __main__:main:139 - baselines: {'none': {'loss': 3.115438461303711, 'corr_src': 0.2561984546482563, 'corr_tgt': 0.10851978464052081, 'contrast': 2.960313357412815}, 'uniform': {'loss': 2.76952263712883, 'corr_src': 0.42117880284786224, 'corr_tgt': 0.10951451258733869, 'contrast': 2.600431874394417}}
+2026-10-18 18:03:53.717 | INFO     | __main__:main:161 - step=0 song=Heart_Of_Gold {'corr_src': 0.2282, 'corr_tgt': 0.0724, 'contrast': 7.3284, 'gate_sum': 2.1}
+2026-10-18 18:04:18.979 | INFO     | __main__:main:161 - step=10 song=Strange_Little_Girl {'corr_src': 0.3633, 'corr_tgt': 0.128, 'contrast': 5.2115, 'gate_sum': 2.0996}
+2026-10-18 18:04:44.563 | INFO     | __main__:main:161 - step=20 song=Abracadabra {'corr_src': 0.1648, 'corr_tgt': 0.0487, 'contrast': 6.8044, 'gate_sum': 2.1072}
+2026-10-18 18:05:09.891 | INFO     | __main__:main:161 - step=30 song=A_Whiter_Shade_Of_Pale {'corr_src': 0.5996, 'corr_tgt': 0.3283, 'contrast': 2.2641, 'gate_sum': 2.1024}
+2026-10-18 18:05:35.109 | INFO     | __main__:main:161 - step=40 song=My_Generation {'corr_src': 0.438, 'corr_tgt': 0.0725, 'contrast': 6.0095, 'gate_sum': 2.1104}
+2026-10-18 18:06:00.942 | INFO     | __main__:main:161 - step=50 song=More_Than_Words {'corr_src': 0.6534, 'corr_tgt': 0.3204, 'contrast': 1.3575, 'gate_sum': 2.0935}
+2026-10-18 18:06:27.298 | INFO     | __main__:main:161 - step=60 song=All_Tomorrow_s_Parties {'corr_src': 0.3738, 'corr_tgt': 0.1434, 'contrast': 4.6474, 'gate_sum': 2.0873}
+2026-10-18 18:06:53.649 | INFO     | __main__:main:161 - step=70 song=Summer_of_69 {'corr_src': 0.4744, 'corr_tgt': 0.2093, 'contrast': 3.9966, 'gate_sum': 2.0959}
+2026-10-18 18:07:19.786 | INFO     | __main__:main:161 - step=80 song=Purple_Rain {'corr_src': 0.6401, 'corr_tgt': 0.3953, 'contrast': 0.6509, 'gate_sum': 2.105}
+2026-10-18 18:07:45.544 | INFO     | __main__:main:161 - step=90 song=Little_Wing {'corr_src': 0.6649, 'corr_tgt': 0.0991, 'contrast': 5.9719, 'gate_sum': 2.1048}
+2026-10-18 18:08:11.222 | INFO     | __main__:main:161 - step=100 song=Gold_Dust_Woman {'corr_src': 0.2558, 'corr_tgt': 0.1186, 'contrast': 6.2306, 'gate_sum': 2.1257}
+2026-10-18 18:08:36.658 | INFO     | __main__:main:161 - step=110 song=It_s_Tricky {'corr_src': 0.5728, 'corr_tgt': 0.0426, 'contrast': 8.7282, 'gate_sum': 2.0763}
+2026-10-18 18:09:02.040 | INFO     | __main__:main:161 - step=120 song=Summertime_Blues {'corr_src': 0.4935, 'corr_tgt': 0.1325, 'contrast': 4.7095, 'gate_sum': 2.1025}
+2026-10-18 18:09:27.388 | INFO     | __main__:main:161 - step=130 song=Claudette {'corr_src': 0.4547, 'corr_tgt': 0.0896, 'contrast': 4.1382, 'gate_sum': 2.1038}
+2026-10-18 18:09:52.668 | INFO     | __main__:main:161 - step=140 song=Ooby_Dooby {'corr_src': 0.5865, 'corr_tgt': 0.1176, 'contrast': 5.6659, 'gate_sum': 2.1103}
+2026-10-18 18:10:17.850 | INFO     | __main__:main:161 - step=150 song=All_Tomorrow_s_Parties {'corr_src': 0.3734, 'corr_tgt': 0.1549, 'contrast': 3.8602, 'gate_sum': 2.1053}
+2026-10-18 18:10:43.014 | INFO     | __main__:main:161 - step=160 song=Something_So_Right {'corr_src': 0.4227, 'corr_tgt': 0.1478, 'contrast': 3.8472, 'gate_sum': 2.1075}
+2026-10-18 18:11:08.161 | INFO     | __main__:main:161 - step=170 song=Lady {'corr_src': 0.5779, 'corr_tgt': 0.1859, 'contrast': 3.8692, 'gate_sum': 2.1028}
+2026-10-18 18:11:33.254 | INFO     | __main__:main:161 - step=180 song=Stone_Cold_Crazy {'corr_src': 0.3534, 'corr_tgt': 0.1897, 'contrast': 4.0242, 'gate_sum': 2.0937}
+2026-10-18 18:11:58.350 | INFO     | __main__:main:161 - step=190 song=Rattlesnakes {'corr_src': 0.5875, 'corr_tgt': 0.2612, 'contrast': 2.6416, 'gate_sum': 2.0859}
+2026-10-18 18:12:23.384 | INFO     | __main__:main:161 - step=200 song=Cocaine {'corr_src': 0.4897, 'corr_tgt': 0.12, 'contrast': 4.0038, 'gate_sum': 2.1074}
+2026-10-18 18:12:48.437 | INFO     | __main__:main:161 - step=210 song=Maggie_s_Farm {'corr_src': 0.3969, 'corr_tgt': 0.0752, 'contrast': 5.5225, 'gate_sum': 2.1353}
+2026-10-18 18:13:13.490 | INFO     | __main__:main:161 - step=220 song=Ooby_Dooby {'corr_src': 0.5784, 'corr_tgt': 0.1312, 'contrast': 6.725, 'gate_sum': 2.0795}
+2026-10-18 18:13:38.470 | INFO     | __main__:main:161 - step=230 song=Let_It_Be {'corr_src': 0.549, 'corr_tgt': 0.2014, 'contrast': 3.919, 'gate_sum': 2.1013}
+2026-10-18 18:14:03.565 | INFO     | __main__:main:161 - step=240 song=Claudette {'corr_src': 0.5388, 'corr_tgt': 0.0463, 'contrast': 5.0698, 'gate_sum': 2.121}
+2026-10-18 18:14:28.481 | INFO     | __main__:main:161 - step=250 song=I_m_Losing_You {'corr_src': 0.2397, 'corr_tgt': 0.0625, 'contrast': 4.8282, 'gate_sum': 2.106}
+2026-10-18 18:14:53.396 | INFO     | __main__:main:161 - step=260 song=Gold_Dust_Woman {'corr_src': 0.4178, 'corr_tgt': 0.1734, 'contrast': 4.0305, 'gate_sum': 2.1078}
+2026-10-18 18:15:18.299 | INFO     | __main__:main:161 - step=270 song=River_Deep_Mountain_High {'corr_src': 0.6085, 'corr_tgt': 0.2978, 'contrast': 1.6838, 'gate_sum': 2.1059}
+2026-10-18 18:15:43.200 | INFO     | __main__:main:161 - step=280 song=Never_Let_Me_Down_Again {'corr_src': 0.4203, 'corr_tgt': 0.1492, 'contrast': 3.7659, 'gate_sum': 2.1003}
+2026-10-18 18:16:08.179 | INFO     | __main__:main:161 - step=290 song=I_Can_t_Get_No_Satisfaction {'corr_src': 0.5171, 'corr_tgt': 0.0181, 'contrast': 5.4552, 'gate_sum': 2.0995}
+2026-10-18 18:16:33.110 | INFO     | __main__:main:161 - step=300 song=Maggie_s_Farm {'corr_src': 0.4225, 'corr_tgt': 0.1132, 'contrast': 5.3391, 'gate_sum': 2.0956}
+2026-10-18 18:16:58.073 | INFO     | __main__:main:161 - step=310 song=Little_Wing {'corr_src': 0.7574, 'corr_tgt': 0.086, 'contrast': 5.4766, 'gate_sum': 2.1109}
+2026-10-18 18:17:23.009 | INFO     | __main__:main:161 - step=320 song=Stone_Cold_Crazy {'corr_src': 0.3354, 'corr_tgt': 0.3323, 'contrast': 4.839, 'gate_sum': 2.1078}
+2026-10-18 18:17:47.952 | INFO     | __main__:main:161 - step=330 song=Caroline_No {'corr_src': 0.7836, 'corr_tgt': 0.2096, 'contrast': 6.057, 'gate_sum': 2.1059}
+2026-10-18 18:18:13.000 | INFO     | __main__:main:161 - step=340 song=Ooby_Dooby {'corr_src': 0.5596, 'corr_tgt': 0.133, 'contrast': 5.1937, 'gate_sum': 2.107}
+2026-10-18 18:18:37.933 | INFO     | __main__:main:161 - step=350 song=My_Heart_Will_Go_On {'corr_src': 0.2611, 'corr_tgt': 0.0931, 'contrast': 5.4129, 'gate_sum': 2.1124}
+2026-10-18 18:19:02.925 | INFO     | __main__:main:161 - step=360 song=Lodi {'corr_src': 0.4373, 'corr_tgt': 0.0931, 'contrast': 5.0995, 'gate_sum': 2.0983}
+2026-10-18 18:19:27.905 | INFO     | __main__:main:161 - step=370 song=Addicted_To_Love {'corr_src': 0.0998, 'corr_tgt': 0.1393, 'contrast': 4.2997, 'gate_sum': 2.1084}
+2026-10-18 18:19:52.834 | INFO     | __main__:main:161 - step=380 song=Cocaine {'corr_src': 0.4566, 'corr_tgt': 0.0837, 'contrast': 4.3582, 'gate_sum': 2.1107}
+2026-10-18 18:20:17.779 | INFO     | __main__:main:161 - step=390 song=Hush {'corr_src': 0.3127, 'corr_tgt': 0.102, 'contrast': 4.7442, 'gate_sum': 2.0963}
+2026-10-18 18:20:42.731 | INFO     | __main__:main:161 - step=400 song=Something_So_Right {'corr_src': 0.4646, 'corr_tgt': 0.1415, 'contrast': 4.4479, 'gate_sum': 2.1103}
+2026-10-18 18:21:07.749 | INFO     | __main__:main:161 - step=410 song=It_s_Tricky {'corr_src': 0.5607, 'corr_tgt': 0.0471, 'contrast': 7.5699, 'gate_sum': 2.1012}
+2026-10-18 18:21:32.730 | INFO     | __main__:main:161 - step=420 song=Blue_Collar_Man {'corr_src': 0.5726, 'corr_tgt': 0.1768, 'contrast': 3.896, 'gate_sum': 2.1015}
+2026-10-18 18:21:57.690 | INFO     | __main__:main:161 - step=430 song=I_Don_t_Want_To_Miss_A_Thing {'corr_src': 0.5869, 'corr_tgt': 0.1592, 'contrast': 5.0111, 'gate_sum': 2.1046}
+2026-10-18 18:22:22.639 | INFO     | __main__:main:161 - step=440 song=Heart_Of_Gold {'corr_src': 0.6478, 'corr_tgt': 0.0248, 'contrast': 5.3292, 'gate_sum': 2.1094}
+2026-10-18 18:22:47.569 | INFO     | __main__:main:161 - step=450 song=She_Came_In_Through_The_Bathroom_Window {'corr_src': 0.3741, 'corr_tgt': 0.1033, 'contrast': 4.6996, 'gate_sum': 2.1008}
+2026-10-18 18:23:12.577 | INFO     | __main__:main:161 - step=460 song=Caroline_No {'corr_src': 0.8068, 'corr_tgt': 0.2016, 'contrast': 4.8795, 'gate_sum': 2.1084}
+2026-10-18 18:23:37.541 | INFO     | __main__:main:161 - step=470 song=More_Than_Words {'corr_src': 0.7444, 'corr_tgt': 0.3483, 'contrast': 0.9021, 'gate_sum': 2.1106}
+2026-10-18 18:24:02.474 | INFO     | __main__:main:161 - step=480 song=Street_Fighting_Man {'corr_src': 0.4355, 'corr_tgt': 0.0899, 'contrast': 3.1614, 'gate_sum': 2.1012}
+2026-10-18 18:24:27.423 | INFO     | __main__:main:161 - step=490 song=Summer_of_69 {'corr_src': 0.5379, 'corr_tgt': 0.1212, 'contrast': 4.6905, 'gate_sum': 2.1034}
+2026-10-18 18:24:52.394 | INFO     | __main__:main:161 - step=500 song=Red_Red_Wine {'corr_src': 0.7276, 'corr_tgt': 0.1705, 'contrast': 9.8262, 'gate_sum': 2.098}
+2026-10-18 18:25:17.437 | INFO     | __main__:main:161 - step=510 song=Real_Men {'corr_src': 0.5966, 'corr_tgt': 0.1951, 'contrast': 2.6118, 'gate_sum': 2.1046}
+2026-10-18 18:25:42.411 | INFO     | __main__:main:161 - step=520 song=America {'corr_src': 0.542, 'corr_tgt': 0.2641, 'contrast': 3.6842, 'gate_sum': 2.106}
+2026-10-18 18:26:07.388 | INFO     | __main__:main:161 - step=530 song=Hush {'corr_src': 0.2967, 'corr_tgt': 0.1577, 'contrast': 4.7224, 'gate_sum': 2.1028}
+2026-10-18 18:26:32.350 | INFO     | __main__:main:161 - step=540 song=More_Than_Words {'corr_src': 0.7463, 'corr_tgt': 0.3654, 'contrast': 0.5424, 'gate_sum': 2.1044}
+2026-10-18 18:26:57.285 | INFO     | __main__:main:161 - step=550 song=Stone_Cold_Crazy {'corr_src': 0.1764, 'corr_tgt': 0.117, 'contrast': 4.5975, 'gate_sum': 2.0964}
+2026-10-18 18:27:22.291 | INFO     | __main__:main:161 - step=560 song=Lodi {'corr_src': 0.5202, 'corr_tgt': 0.0306, 'contrast': 5.9831, 'gate_sum': 2.0999}
+2026-10-18 18:27:47.291 | INFO     | __main__:main:161 - step=570 song=River_Deep_Mountain_High {'corr_src': 0.5341, 'corr_tgt': 0.3245, 'contrast': 1.4003, 'gate_sum': 2.1001}
+2026-10-18 18:28:12.313 | INFO     | __main__:main:161 - step=580 song=Strange_Little_Girl {'corr_src': 0.5505, 'corr_tgt': 0.1492, 'contrast': 4.6441, 'gate_sum': 2.1075}
+2026-10-18 18:28:37.284 | INFO     | __main__:main:161 - step=590 song=Grand_Illusion {'corr_src': 0.3659, 'corr_tgt': 0.1157, 'contrast': 3.9317, 'gate_sum': 2.1087}
+2026-10-18 18:28:59.731 | INFO     | __main__:main:161 - step=599 song=Gold_Dust_Woman {'corr_src': 0.3249, 'corr_tgt': 0.1515, 'contrast': 4.3334, 'gate_sum': 2.1098}
+2026-10-18 18:29:10.218 | INFO     | __main__:main:178 - validation: {'none': {'loss': 3.115438461303711, 'corr_src': 0.2561984546482563, 'corr_tgt': 0.10851978464052081, 'contrast': 2.960313357412815}, 'uniform': {'loss': 2.76952263712883, 'corr_src': 0.42117880284786224, 'corr_tgt': 0.10951451258733869, 'contrast': 2.600431874394417}, 'learned': {'loss': 2.7483333200216293, 'corr_src': 0.5034647099673748, 'corr_tgt': 0.10203131777234375, 'contrast': 2.707658715546131}}

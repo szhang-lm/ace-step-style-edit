@@ -1,0 +1,321 @@
+{
+  "uniform_validation_loss": 2.4590957164764404,
+  "learned_validation_loss": 2.304145097732544,
+  "relative_improvement": 0.06301121900448847,
+  "mask_mean": 0.07833333313465118,
+  "mean_channel_std": 0.06005450710654259,
+  "mean_temporal_std": 0.006767130456864834,
+  "validation_starts": [
+    400
+  ],
+  "curve": [
+    {
+      "step": 0,
+      "reconstruction": 2.547001361846924,
+      "mean": 0.07833332568407059
+    },
+    {
+      "step": 1,
+      "reconstruction": 2.274986505508423,
+      "mean": 0.0790465772151947
+    },
+    {
+      "step": 2,
+      "reconstruction": 2.346727132797241,
+      "mean": 0.07981938123703003
+    },
+    {
+      "step": 3,
+      "reconstruction": 2.5125701427459717,
+      "mean": 0.08011392503976822
+    },
+    {
+      "step": 4,
+      "reconstruction": 2.284079074859619,
+      "mean": 0.08072245121002197
+    },
+    {
+      "step": 5,
+      "reconstruction": 2.5707199573516846,
+      "mean": 0.08110039681196213
+    },
+    {
+      "step": 6,
+      "reconstruction": 2.773329496383667,
+      "mean": 0.0818297490477562
+    },
+    {
+      "step": 7,
+      "reconstruction": 2.372598171234131,
+      "mean": 0.08227141946554184
+    },
+    {
+      "step": 8,
+      "reconstruction": 2.124668598175049,
+      "mean": 0.08280256390571594
+    },
+    {
+      "step": 9,
+      "reconstruction": 2.529224395751953,
+      "mean": 0.08345559984445572
+    },
+    {
+      "step": 10,
+      "reconstruction": 2.411590099334717,
+      "mean": 0.08426841348409653
+    },
+    {
+      "step": 11,
+      "reconstruction": 2.3955299854278564,
+      "mean": 0.08520713448524475
+    },
+    {
+      "step": 12,
+      "reconstruction": 2.2657458782196045,
+      "mean": 0.08623252063989639
+    },
+    {
+      "step": 13,
+      "reconstruction": 2.3644227981567383,
+      "mean": 0.08719434589147568
+    },
+    {
+      "step": 14,
+      "reconstruction": 2.322941780090332,
+      "mean": 0.08819879591464996
+    },
+    {
+      "step": 15,
+      "reconstruction": 2.6211323738098145,
+      "mean": 0.08913371711969376
+    },
+    {
+      "step": 16,
+      "reconstruction": 2.2161636352539062,
+      "mean": 0.09003643691539764
+    },
+    {
+      "step": 17,
+      "reconstruction": 2.3651270866394043,
+      "mean": 0.09098666906356812
+    },
+    {
+      "step": 18,
+      "reconstruction": 2.334855318069458,
+      "mean": 0.09185896068811417
+    },
+    {
+      "step": 19,
+      "reconstruction": 2.350670337677002,
+      "mean": 0.09264705330133438
+    },
+    {
+      "step": 20,
+      "reconstruction": 2.3411147594451904,
+      "mean": 0.09339342266321182
+    },
+    {
+      "step": 21,
+      "reconstruction": 2.332507610321045,
+      "mean": 0.0941050574183464
+    },
+    {
+      "step": 22,
+      "reconstruction": 2.370433807373047,
+      "mean": 0.09470270574092865
+    },
+    {
+      "step": 23,
+      "reconstruction": 2.3266093730926514,
+      "mean": 0.09530656784772873
+    },
+    {
+      "step": 24,
+      "reconstruction": 2.237973213195801,
+      "mean": 0.09601041674613953
+    },
+    {
+      "step": 25,
+      "reconstruction": 2.5036215782165527,
+      "mean": 0.09675310552120209
+    },
+    {
+      "step": 26,
+      "reconstruction": 2.413787603378296,
+      "mean": 0.09757557511329651
+    },
+    {
+      "step": 27,
+      "reconstruction": 2.4496655464172363,
+      "mean": 0.09825620800256729
+    },
+    {
+      "step": 28,
+      "reconstruction": 2.374141216278076,
+      "mean": 0.09883653372526169
+    },
+    {
+      "step": 29,
+      "reconstruction": 2.5264041423797607,
+      "mean": 0.09918974339962006
+    },
+    {
+      "step": 30,
+      "reconstruction": 2.3054893016815186,
+      "mean": 0.09961864352226257
+    },
+    {
+      "step": 31,
+      "reconstruction": 2.270780563354492,
+      "mean": 0.10008512437343597
+    },
+    {
+      "step": 32,
+      "reconstruction": 2.2906494140625,
+      "mean": 0.10050651431083679
+    },
+    {
+      "step": 33,
+      "reconstruction": 2.570103168487549,
+      "mean": 0.10092631727457047
+    },
+    {
+      "step": 34,
+      "reconstruction": 1.957172155380249,
+      "mean": 0.10091929882764816
+    },
+    {
+      "step": 35,
+      "reconstruction": 2.1000478267669678,
+      "mean": 0.10077760368585587
+    },
+    {
+      "step": 36,
+      "reconstruction": 2.2154629230499268,
+      "mean": 0.1003660261631012
+    },
+    {
+      "step": 37,
+      "reconstruction": 2.6203112602233887,
+      "mean": 0.09982526302337646
+    },
+    {
+      "step": 38,
+      "reconstruction": 2.4945931434631348,
+      "mean": 0.09929044544696808
+    },
+    {
+      "step": 39,
+      "reconstruction": 2.4545528888702393,
+      "mean": 0.09906934201717377
+    },
+    {
+      "step": 40,
+      "reconstruction": 2.4768588542938232,
+      "mean": 0.09906531125307083
+    },
+    {
+      "step": 41,
+      "reconstruction": 2.2628934383392334,
+      "mean": 0.09914432466030121
+    },
+    {
+      "step": 42,
+      "reconstruction": 2.394857406616211,
+      "mean": 0.0991450771689415
+    },
+    {
+      "step": 43,
+      "reconstruction": 2.4125845432281494,
+      "mean": 0.0993271991610527
+    },
+    {
+      "step": 44,
+      "reconstruction": 2.3375015258789062,
+      "mean": 0.09939009696245193
+    },
+    {
+      "step": 45,
+      "reconstruction": 2.355964183807373,
+      "mean": 0.09941396862268448
+    },
+    {
+      "step": 46,
+      "reconstruction": 2.3441765308380127,
+      "mean": 0.09950025379657745
+    },
+    {
+      "step": 47,
+      "reconstruction": 2.3073172569274902,
+      "mean": 0.09969920665025711
+    },
+    {
+      "step": 48,
+      "reconstruction": 2.104912519454956,
+      "mean": 0.09966964274644852
+    },
+    {
+      "step": 49,
+      "reconstruction": 2.1776387691497803,
+      "mean": 0.09950093179941177
+    },
+    {
+      "step": 50,
+      "reconstruction": 2.1582205295562744,
+      "mean": 0.09914735704660416
+    },
+    {
+      "step": 51,
+      "reconstruction": 2.097656726837158,
+      "mean": 0.09899387508630753
+    },
+    {
+      "step": 52,
+      "reconstruction": 2.1196560859680176,
+      "mean": 0.09888238459825516
+    },
+    {
+      "step": 53,
+      "reconstruction": 2.676143169403076,
+      "mean": 0.09860151261091232
+    },
+    {
+      "step": 54,
+      "reconstruction": 2.1789894104003906,
+      "mean": 0.09819018840789795
+    },
+    {
+      "step": 55,
+      "reconstruction": 2.2940728664398193,
+      "mean": 0.09767547249794006
+    },
+    {
+      "step": 56,
+      "reconstruction": 2.34271502494812,
+      "mean": 0.097774438560009
+    },
+    {
+      "step": 57,
+      "reconstruction": 2.314682960510254,
+      "mean": 0.09790485352277756
+    },
+    {
+      "step": 58,
+      "reconstruction": 2.446094274520874,
+      "mean": 0.09795207530260086
+    },
+    {
+      "step": 59,
+      "reconstruction": 2.3585317134857178,
+      "mean": 0.09851804375648499
+    }
+  ],
+  "source": "experiments/data/covers80_probe/faith/source.wav",
+  "target": "experiments/data/covers80_probe/faith/cover.wav",
+  "target_role": "loss_only",
+  "steps": 60,
+  "budget": 0.078333333,
+  "objective": "eight_step_latent_reconstruction",
+  "retained_timestep": 0.375,
+  "parameters": 96112
+}

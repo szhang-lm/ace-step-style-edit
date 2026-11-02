@@ -1,0 +1,802 @@
+[
+  {
+    "song": "Take_On_Me",
+    "split": "validation",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Take_On_Me/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.23007851839065552,
+        "ssm_corr_cover": 0.039010073989629745
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Take_On_Me/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.44264060258865356,
+        "ssm_corr_cover": 0.007572726346552372
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Take_On_Me/jazz/structure_controller.wav",
+        "gate_sum": 2.1122384071350098,
+        "ssm_corr_source": 0.4803771376609802,
+        "ssm_corr_cover": 0.011312762275338173
+      }
+    }
+  },
+  {
+    "song": "Take_On_Me",
+    "split": "validation",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Take_On_Me/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.2347472608089447,
+        "ssm_corr_cover": 0.052096690982580185
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Take_On_Me/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.4696044325828552,
+        "ssm_corr_cover": 0.049815643578767776
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Take_On_Me/rock/structure_controller.wav",
+        "gate_sum": 2.1123945713043213,
+        "ssm_corr_source": 0.5445612072944641,
+        "ssm_corr_cover": 0.04074789956212044
+      }
+    }
+  },
+  {
+    "song": "The_Boxer",
+    "split": "validation",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/The_Boxer/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.267815500497818,
+        "ssm_corr_cover": 0.18403996527194977
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/The_Boxer/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.36498576402664185,
+        "ssm_corr_cover": 0.14065757393836975
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/The_Boxer/jazz/structure_controller.wav",
+        "gate_sum": 2.1122307777404785,
+        "ssm_corr_source": 0.38667091727256775,
+        "ssm_corr_cover": 0.1226746216416359
+      }
+    }
+  },
+  {
+    "song": "The_Boxer",
+    "split": "validation",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/The_Boxer/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.24992570281028748,
+        "ssm_corr_cover": 0.18172886967658997
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/The_Boxer/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.3852185010910034,
+        "ssm_corr_cover": 0.1659735143184662
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/The_Boxer/rock/structure_controller.wav",
+        "gate_sum": 2.1123430728912354,
+        "ssm_corr_source": 0.3942563533782959,
+        "ssm_corr_cover": 0.16396436095237732
+      }
+    }
+  },
+  {
+    "song": "Thin_Line_Between_Love_And_Hate",
+    "split": "validation",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Thin_Line_Between_Love_And_Hate/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.3801097273826599,
+        "ssm_corr_cover": 0.12361311912536621
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Thin_Line_Between_Love_And_Hate/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.6818048357963562,
+        "ssm_corr_cover": 0.1454143524169922
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Thin_Line_Between_Love_And_Hate/jazz/structure_controller.wav",
+        "gate_sum": 2.1122689247131348,
+        "ssm_corr_source": 0.7265660166740417,
+        "ssm_corr_cover": 0.13022278249263763
+      }
+    }
+  },
+  {
+    "song": "Thin_Line_Between_Love_And_Hate",
+    "split": "validation",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Thin_Line_Between_Love_And_Hate/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.311149924993515,
+        "ssm_corr_cover": 0.17575603723526
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Thin_Line_Between_Love_And_Hate/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.6957370042800903,
+        "ssm_corr_cover": 0.1707320213317871
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Thin_Line_Between_Love_And_Hate/rock/structure_controller.wav",
+        "gate_sum": 2.112440586090088,
+        "ssm_corr_source": 0.7522708773612976,
+        "ssm_corr_cover": 0.14679846167564392
+      }
+    }
+  },
+  {
+    "song": "Time",
+    "split": "validation",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Time/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.2160077542066574,
+        "ssm_corr_cover": 0.1499052792787552
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Time/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.45779702067375183,
+        "ssm_corr_cover": 0.23737883567810059
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Time/jazz/structure_controller.wav",
+        "gate_sum": 2.1121983528137207,
+        "ssm_corr_source": 0.6302476525306702,
+        "ssm_corr_cover": 0.23951297998428345
+      }
+    }
+  },
+  {
+    "song": "Time",
+    "split": "validation",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Time/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.16234169900417328,
+        "ssm_corr_cover": 0.1673738807439804
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Time/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.4289085865020752,
+        "ssm_corr_cover": 0.215490460395813
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Time/rock/structure_controller.wav",
+        "gate_sum": 2.1123337745666504,
+        "ssm_corr_source": 0.615473747253418,
+        "ssm_corr_cover": 0.21528753638267517
+      }
+    }
+  },
+  {
+    "song": "Tomorrow_Never_Knows",
+    "split": "validation",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tomorrow_Never_Knows/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.14266270399093628,
+        "ssm_corr_cover": 0.08529772609472275
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tomorrow_Never_Knows/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.30637770891189575,
+        "ssm_corr_cover": 0.051877833902835846
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tomorrow_Never_Knows/jazz/structure_controller.wav",
+        "gate_sum": 2.1122796535491943,
+        "ssm_corr_source": 0.37635430693626404,
+        "ssm_corr_cover": 0.03082185611128807
+      }
+    }
+  },
+  {
+    "song": "Tomorrow_Never_Knows",
+    "split": "validation",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tomorrow_Never_Knows/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.14274777472019196,
+        "ssm_corr_cover": 0.06507095694541931
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tomorrow_Never_Knows/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.3175947368144989,
+        "ssm_corr_cover": 0.04961569234728813
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tomorrow_Never_Knows/rock/structure_controller.wav",
+        "gate_sum": 2.1124517917633057,
+        "ssm_corr_source": 0.39865922927856445,
+        "ssm_corr_cover": 0.04275427758693695
+      }
+    }
+  },
+  {
+    "song": "Toys_In_The_Attic",
+    "split": "validation",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Toys_In_The_Attic/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.26401886343955994,
+        "ssm_corr_cover": 0.04944637417793274
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Toys_In_The_Attic/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.38602569699287415,
+        "ssm_corr_cover": 0.000646502070594579
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Toys_In_The_Attic/jazz/structure_controller.wav",
+        "gate_sum": 2.1122188568115234,
+        "ssm_corr_source": 0.412786066532135,
+        "ssm_corr_cover": -0.0084945447742939
+      }
+    }
+  },
+  {
+    "song": "Toys_In_The_Attic",
+    "split": "validation",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Toys_In_The_Attic/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.15178309381008148,
+        "ssm_corr_cover": 0.05840228125452995
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Toys_In_The_Attic/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.17741195857524872,
+        "ssm_corr_cover": 0.06787461042404175
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Toys_In_The_Attic/rock/structure_controller.wav",
+        "gate_sum": 2.112384796142578,
+        "ssm_corr_source": 0.4130965769290924,
+        "ssm_corr_cover": -0.005405156873166561
+      }
+    }
+  },
+  {
+    "song": "Train_In_Vain",
+    "split": "validation",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Train_In_Vain/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.24894008040428162,
+        "ssm_corr_cover": 0.11598846316337585
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Train_In_Vain/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.6050359606742859,
+        "ssm_corr_cover": 0.17022772133350372
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Train_In_Vain/jazz/structure_controller.wav",
+        "gate_sum": 2.112229824066162,
+        "ssm_corr_source": 0.6401447653770447,
+        "ssm_corr_cover": 0.14805686473846436
+      }
+    }
+  },
+  {
+    "song": "Train_In_Vain",
+    "split": "validation",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Train_In_Vain/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.26564109325408936,
+        "ssm_corr_cover": 0.1579672247171402
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Train_In_Vain/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.5193736553192139,
+        "ssm_corr_cover": 0.18252326548099518
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Train_In_Vain/rock/structure_controller.wav",
+        "gate_sum": 2.1123998165130615,
+        "ssm_corr_source": 0.6410350799560547,
+        "ssm_corr_cover": 0.14955846965312958
+      }
+    }
+  },
+  {
+    "song": "Tush",
+    "split": "validation",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tush/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.12407077848911285,
+        "ssm_corr_cover": 0.11800050735473633
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tush/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.1018800362944603,
+        "ssm_corr_cover": 0.054860156029462814
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tush/jazz/structure_controller.wav",
+        "gate_sum": 2.112230062484741,
+        "ssm_corr_source": 0.21745027601718903,
+        "ssm_corr_cover": 0.06361626833677292
+      }
+    }
+  },
+  {
+    "song": "Tush",
+    "split": "validation",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tush/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.12472613155841827,
+        "ssm_corr_cover": 0.11929359287023544
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tush/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.11669468879699707,
+        "ssm_corr_cover": 0.06967969983816147
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Tush/rock/structure_controller.wav",
+        "gate_sum": 2.1123709678649902,
+        "ssm_corr_source": 0.251310795545578,
+        "ssm_corr_cover": 0.053932640701532364
+      }
+    }
+  },
+  {
+    "song": "Waiting_In_Vain",
+    "split": "test",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Waiting_In_Vain/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.27307870984077454,
+        "ssm_corr_cover": 0.11628025025129318
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Waiting_In_Vain/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.4694792628288269,
+        "ssm_corr_cover": 0.03844781219959259
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Waiting_In_Vain/jazz/structure_controller.wav",
+        "gate_sum": 2.112318515777588,
+        "ssm_corr_source": 0.5842520594596863,
+        "ssm_corr_cover": 0.06575527787208557
+      }
+    }
+  },
+  {
+    "song": "Waiting_In_Vain",
+    "split": "test",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Waiting_In_Vain/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.2913704812526703,
+        "ssm_corr_cover": 0.08824998885393143
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Waiting_In_Vain/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.5157614350318909,
+        "ssm_corr_cover": 0.052646346390247345
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Waiting_In_Vain/rock/structure_controller.wav",
+        "gate_sum": 2.112466335296631,
+        "ssm_corr_source": 0.5897390842437744,
+        "ssm_corr_cover": 0.06791657954454422
+      }
+    }
+  },
+  {
+    "song": "Walk_This_Way",
+    "split": "test",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walk_This_Way/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.22097282111644745,
+        "ssm_corr_cover": 0.2323666363954544
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walk_This_Way/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.3154200315475464,
+        "ssm_corr_cover": 0.22500748932361603
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walk_This_Way/jazz/structure_controller.wav",
+        "gate_sum": 2.1122727394104004,
+        "ssm_corr_source": 0.39544740319252014,
+        "ssm_corr_cover": 0.1930072158575058
+      }
+    }
+  },
+  {
+    "song": "Walk_This_Way",
+    "split": "test",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walk_This_Way/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.14207498729228973,
+        "ssm_corr_cover": 0.1872992366552353
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walk_This_Way/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.324266254901886,
+        "ssm_corr_cover": 0.2436331957578659
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walk_This_Way/rock/structure_controller.wav",
+        "gate_sum": 2.1124277114868164,
+        "ssm_corr_source": 0.4106428325176239,
+        "ssm_corr_cover": 0.1980125904083252
+      }
+    }
+  },
+  {
+    "song": "Walking_After_Midnight",
+    "split": "test",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walking_After_Midnight/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.22159773111343384,
+        "ssm_corr_cover": 0.07108641415834427
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walking_After_Midnight/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.3008396327495575,
+        "ssm_corr_cover": 0.0950523391366005
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walking_After_Midnight/jazz/structure_controller.wav",
+        "gate_sum": 2.1123061180114746,
+        "ssm_corr_source": 0.32211965322494507,
+        "ssm_corr_cover": 0.11647929251194
+      }
+    }
+  },
+  {
+    "song": "Walking_After_Midnight",
+    "split": "test",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walking_After_Midnight/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.29370084404945374,
+        "ssm_corr_cover": 0.11880365759134293
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walking_After_Midnight/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.37413424253463745,
+        "ssm_corr_cover": 0.12365417927503586
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Walking_After_Midnight/rock/structure_controller.wav",
+        "gate_sum": 2.1124863624572754,
+        "ssm_corr_source": 0.38347649574279785,
+        "ssm_corr_cover": 0.10676223039627075
+      }
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "split": "test",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/We_Can_Work_It_Out/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.1692037731409073,
+        "ssm_corr_cover": 0.07804509997367859
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/We_Can_Work_It_Out/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.3496987521648407,
+        "ssm_corr_cover": 0.12849748134613037
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/We_Can_Work_It_Out/jazz/structure_controller.wav",
+        "gate_sum": 2.1121485233306885,
+        "ssm_corr_source": 0.5268134474754333,
+        "ssm_corr_cover": 0.11715666949748993
+      }
+    }
+  },
+  {
+    "song": "We_Can_Work_It_Out",
+    "split": "test",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/We_Can_Work_It_Out/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.15023444592952728,
+        "ssm_corr_cover": 0.12889398634433746
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/We_Can_Work_It_Out/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.32352373003959656,
+        "ssm_corr_cover": 0.12403731048107147
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/We_Can_Work_It_Out/rock/structure_controller.wav",
+        "gate_sum": 2.1122636795043945,
+        "ssm_corr_source": 0.5637805461883545,
+        "ssm_corr_cover": 0.11464706063270569
+      }
+    }
+  },
+  {
+    "song": "What_s_Going_On",
+    "split": "test",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/What_s_Going_On/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.1885652095079422,
+        "ssm_corr_cover": 0.13813544809818268
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/What_s_Going_On/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.3760950267314911,
+        "ssm_corr_cover": 0.14226117730140686
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/What_s_Going_On/jazz/structure_controller.wav",
+        "gate_sum": 2.1123039722442627,
+        "ssm_corr_source": 0.5076691508293152,
+        "ssm_corr_cover": 0.10661369562149048
+      }
+    }
+  },
+  {
+    "song": "What_s_Going_On",
+    "split": "test",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/What_s_Going_On/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.2040751427412033,
+        "ssm_corr_cover": 0.157197967171669
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/What_s_Going_On/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.34809377789497375,
+        "ssm_corr_cover": 0.12943412363529205
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/What_s_Going_On/rock/structure_controller.wav",
+        "gate_sum": 2.1124284267425537,
+        "ssm_corr_source": 0.5306215286254883,
+        "ssm_corr_cover": 0.0955716073513031
+      }
+    }
+  },
+  {
+    "song": "White_Room",
+    "split": "test",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/White_Room/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.04647548124194145,
+        "ssm_corr_cover": 0.11097384989261627
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/White_Room/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.09539447724819183,
+        "ssm_corr_cover": 0.07152833044528961
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/White_Room/jazz/structure_controller.wav",
+        "gate_sum": 2.1122794151306152,
+        "ssm_corr_source": 0.2026800811290741,
+        "ssm_corr_cover": 0.07178636640310287
+      }
+    }
+  },
+  {
+    "song": "White_Room",
+    "split": "test",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/White_Room/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.030692974105477333,
+        "ssm_corr_cover": 0.12459239363670349
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/White_Room/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.07883300632238388,
+        "ssm_corr_cover": 0.08205358684062958
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/White_Room/rock/structure_controller.wav",
+        "gate_sum": 2.1124777793884277,
+        "ssm_corr_source": 0.20475661754608154,
+        "ssm_corr_cover": 0.06663105636835098
+      }
+    }
+  },
+  {
+    "song": "Wish_You_Were_Here",
+    "split": "test",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Wish_You_Were_Here/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.2445056438446045,
+        "ssm_corr_cover": 0.2577234208583832
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Wish_You_Were_Here/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.36144042015075684,
+        "ssm_corr_cover": 0.2743334174156189
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Wish_You_Were_Here/jazz/structure_controller.wav",
+        "gate_sum": 2.1122994422912598,
+        "ssm_corr_source": 0.43644198775291443,
+        "ssm_corr_cover": 0.28902021050453186
+      }
+    }
+  },
+  {
+    "song": "Wish_You_Were_Here",
+    "split": "test",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Wish_You_Were_Here/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.19232046604156494,
+        "ssm_corr_cover": 0.2491513341665268
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Wish_You_Were_Here/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.34371381998062134,
+        "ssm_corr_cover": 0.26182791590690613
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Wish_You_Were_Here/rock/structure_controller.wav",
+        "gate_sum": 2.1124954223632812,
+        "ssm_corr_source": 0.4247432351112366,
+        "ssm_corr_cover": 0.2306482344865799
+      }
+    }
+  },
+  {
+    "song": "Yesterday",
+    "split": "test",
+    "genre": "jazz",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Yesterday/jazz/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.21220974624156952,
+        "ssm_corr_cover": 0.21279694139957428
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Yesterday/jazz/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.6905019283294678,
+        "ssm_corr_cover": 0.16763797402381897
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Yesterday/jazz/structure_controller.wav",
+        "gate_sum": 2.1122827529907227,
+        "ssm_corr_source": 0.7150261998176575,
+        "ssm_corr_cover": 0.13312052190303802
+      }
+    }
+  },
+  {
+    "song": "Yesterday",
+    "split": "test",
+    "genre": "rock",
+    "arms": {
+      "none": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Yesterday/rock/none.wav",
+        "gate_sum": 0.0,
+        "ssm_corr_source": 0.0682142898440361,
+        "ssm_corr_cover": 0.16209177672863007
+      },
+      "uniform": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Yesterday/rock/uniform.wav",
+        "gate_sum": 2.1000001430511475,
+        "ssm_corr_source": 0.5970948338508606,
+        "ssm_corr_cover": 0.25073814392089844
+      },
+      "structure_controller": {
+        "wav": "../experiments/nonuniform_noise/covers80_genre_eval/Yesterday/rock/structure_controller.wav",
+        "gate_sum": 2.1124331951141357,
+        "ssm_corr_source": 0.7107780575752258,
+        "ssm_corr_cover": 0.160505473613739
+      }
+    }
+  }
+]

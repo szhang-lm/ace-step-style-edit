@@ -1,0 +1,17 @@
+{
+  "validation_mae": 0.3198627531528473,
+  "validation_correlation": 0.39637312293052673,
+  "raw_mean": 0.31501126289367676,
+  "parameters": 57952,
+  "mask_shape": [
+    3000,
+    64
+  ],
+  "learned_mean": 0.0783333033323288,
+  "mean_channel_std": 0.02994716912508011,
+  "mean_temporal_std": 0.14460958540439606,
+  "budget": 0.078333333,
+  "temporal_prior": "/Users/kkszhang/project/毕设/experiments/nonuniform_noise/learned_allocator_stem/learned_mask_3000.npy",
+  "max_frame_budget_error": 1.7881393432617188e-07,
+  "steps": 400
+}

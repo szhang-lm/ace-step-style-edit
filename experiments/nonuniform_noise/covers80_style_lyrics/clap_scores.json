@@ -1,0 +1,690 @@
+{
+  "Take_On_Me": {
+    "original_vs_cover": 0.6866812705993652,
+    "none": {
+      "to_cover": 0.29229411482810974,
+      "to_original": 0.5223789811134338,
+      "style_shift": -0.2300848662853241
+    },
+    "uniform": {
+      "to_cover": 0.48904627561569214,
+      "to_original": 0.7579336166381836,
+      "style_shift": -0.26888734102249146
+    },
+    "mse_controller": {
+      "to_cover": 0.26256442070007324,
+      "to_original": 0.525669515132904,
+      "style_shift": -0.2631050944328308
+    },
+    "structure_controller": {
+      "to_cover": 0.5182182788848877,
+      "to_original": 0.7608495354652405,
+      "style_shift": -0.24263125658035278
+    },
+    "uniform_0.1": {
+      "to_cover": 0.311807245016098,
+      "to_original": 0.5693874359130859,
+      "style_shift": -0.2575801908969879
+    },
+    "uniform_0.3": {
+      "to_cover": 0.41707873344421387,
+      "to_original": 0.6599512100219727,
+      "style_shift": -0.2428724765777588
+    },
+    "uniform_0.6": {
+      "to_cover": 0.5443015098571777,
+      "to_original": 0.8113048076629639,
+      "style_shift": -0.26700329780578613
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.6322981119155884,
+      "to_original": 0.8793910145759583,
+      "style_shift": -0.24709290266036987
+    }
+  },
+  "The_Boxer": {
+    "original_vs_cover": 0.9016788005828857,
+    "none": {
+      "to_cover": 0.2885807752609253,
+      "to_original": 0.37463611364364624,
+      "style_shift": -0.08605533838272095
+    },
+    "uniform": {
+      "to_cover": 0.6061842441558838,
+      "to_original": 0.6966205835342407,
+      "style_shift": -0.09043633937835693
+    },
+    "mse_controller": {
+      "to_cover": 0.24186933040618896,
+      "to_original": 0.28255516290664673,
+      "style_shift": -0.040685832500457764
+    },
+    "structure_controller": {
+      "to_cover": 0.5915461778640747,
+      "to_original": 0.7177790403366089,
+      "style_shift": -0.12623286247253418
+    },
+    "uniform_0.1": {
+      "to_cover": 0.58894282579422,
+      "to_original": 0.638608455657959,
+      "style_shift": -0.049665629863739014
+    },
+    "uniform_0.3": {
+      "to_cover": 0.6155979633331299,
+      "to_original": 0.7213857173919678,
+      "style_shift": -0.10578775405883789
+    },
+    "uniform_0.6": {
+      "to_cover": 0.8292210102081299,
+      "to_original": 0.9145196080207825,
+      "style_shift": -0.08529859781265259
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.8809940814971924,
+      "to_original": 0.9728987812995911,
+      "style_shift": -0.09190469980239868
+    }
+  },
+  "Thin_Line_Between_Love_And_Hate": {
+    "original_vs_cover": 0.688109278678894,
+    "none": {
+      "to_cover": 0.5764081478118896,
+      "to_original": 0.5645816326141357,
+      "style_shift": 0.011826515197753906
+    },
+    "uniform": {
+      "to_cover": 0.6485127210617065,
+      "to_original": 0.7311497330665588,
+      "style_shift": -0.0826370120048523
+    },
+    "mse_controller": {
+      "to_cover": 0.6427680253982544,
+      "to_original": 0.5724828839302063,
+      "style_shift": 0.0702851414680481
+    },
+    "structure_controller": {
+      "to_cover": 0.7134969830513,
+      "to_original": 0.769132673740387,
+      "style_shift": -0.055635690689086914
+    },
+    "uniform_0.1": {
+      "to_cover": 0.6258822083473206,
+      "to_original": 0.5557547807693481,
+      "style_shift": 0.07012742757797241
+    },
+    "uniform_0.3": {
+      "to_cover": 0.7235516905784607,
+      "to_original": 0.7291615009307861,
+      "style_shift": -0.0056098103523254395
+    },
+    "uniform_0.6": {
+      "to_cover": 0.8001423478126526,
+      "to_original": 0.8817646503448486,
+      "style_shift": -0.08162230253219604
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.799741268157959,
+      "to_original": 0.9232461452484131,
+      "style_shift": -0.1235048770904541
+    }
+  },
+  "Time": {
+    "original_vs_cover": 0.8043522238731384,
+    "none": {
+      "to_cover": 0.6229634284973145,
+      "to_original": 0.5414936542510986,
+      "style_shift": 0.08146977424621582
+    },
+    "uniform": {
+      "to_cover": 0.601883590221405,
+      "to_original": 0.562942624092102,
+      "style_shift": 0.03894096612930298
+    },
+    "mse_controller": {
+      "to_cover": 0.4006543755531311,
+      "to_original": 0.3740013837814331,
+      "style_shift": 0.026652991771697998
+    },
+    "structure_controller": {
+      "to_cover": 0.6927257776260376,
+      "to_original": 0.6580236554145813,
+      "style_shift": 0.0347021222114563
+    },
+    "uniform_0.1": {
+      "to_cover": 0.5079848766326904,
+      "to_original": 0.46443843841552734,
+      "style_shift": 0.043546438217163086
+    },
+    "uniform_0.3": {
+      "to_cover": 0.6889697313308716,
+      "to_original": 0.7363123297691345,
+      "style_shift": -0.04734259843826294
+    },
+    "uniform_0.6": {
+      "to_cover": 0.769088864326477,
+      "to_original": 0.8719515204429626,
+      "style_shift": -0.1028626561164856
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.8354674577713013,
+      "to_original": 0.9281109571456909,
+      "style_shift": -0.09264349937438965
+    }
+  },
+  "Tomorrow_Never_Knows": {
+    "original_vs_cover": 0.7922449707984924,
+    "none": {
+      "to_cover": 0.457038015127182,
+      "to_original": 0.237043559551239,
+      "style_shift": 0.219994455575943
+    },
+    "uniform": {
+      "to_cover": 0.5388479828834534,
+      "to_original": 0.39027130603790283,
+      "style_shift": 0.14857667684555054
+    },
+    "mse_controller": {
+      "to_cover": 0.5327094793319702,
+      "to_original": 0.3800446689128876,
+      "style_shift": 0.15266481041908264
+    },
+    "structure_controller": {
+      "to_cover": 0.6829351782798767,
+      "to_original": 0.5950045585632324,
+      "style_shift": 0.08793061971664429
+    },
+    "uniform_0.1": {
+      "to_cover": 0.6233397126197815,
+      "to_original": 0.4242636561393738,
+      "style_shift": 0.19907605648040771
+    },
+    "uniform_0.3": {
+      "to_cover": 0.5730526447296143,
+      "to_original": 0.4483070373535156,
+      "style_shift": 0.12474560737609863
+    },
+    "uniform_0.6": {
+      "to_cover": 0.6813740134239197,
+      "to_original": 0.7820837497711182,
+      "style_shift": -0.10070973634719849
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.785739541053772,
+      "to_original": 0.9398726224899292,
+      "style_shift": -0.15413308143615723
+    }
+  },
+  "Toys_In_The_Attic": {
+    "original_vs_cover": 0.7096284627914429,
+    "none": {
+      "to_cover": 0.061532966792583466,
+      "to_original": 0.18091833591461182,
+      "style_shift": -0.11938536912202835
+    },
+    "uniform": {
+      "to_cover": 0.4033491015434265,
+      "to_original": 0.4444168210029602,
+      "style_shift": -0.04106771945953369
+    },
+    "mse_controller": {
+      "to_cover": 0.11862491816282272,
+      "to_original": 0.27358534932136536,
+      "style_shift": -0.15496042370796204
+    },
+    "structure_controller": {
+      "to_cover": 0.49482911825180054,
+      "to_original": 0.5130877494812012,
+      "style_shift": -0.018258631229400635
+    },
+    "uniform_0.1": {
+      "to_cover": 0.24675771594047546,
+      "to_original": 0.34839820861816406,
+      "style_shift": -0.1016404926776886
+    },
+    "uniform_0.3": {
+      "to_cover": 0.43966251611709595,
+      "to_original": 0.45824134349823,
+      "style_shift": -0.018578827381134033
+    },
+    "uniform_0.6": {
+      "to_cover": 0.6205578446388245,
+      "to_original": 0.9046832323074341,
+      "style_shift": -0.2841253876686096
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.8026843070983887,
+      "to_original": 0.9151062965393066,
+      "style_shift": -0.11242198944091797
+    }
+  },
+  "Train_In_Vain": {
+    "original_vs_cover": 0.7563972473144531,
+    "none": {
+      "to_cover": 0.47679221630096436,
+      "to_original": 0.6835843324661255,
+      "style_shift": -0.20679211616516113
+    },
+    "uniform": {
+      "to_cover": 0.5693778991699219,
+      "to_original": 0.8142522573471069,
+      "style_shift": -0.24487435817718506
+    },
+    "mse_controller": {
+      "to_cover": 0.5916664600372314,
+      "to_original": 0.7685937881469727,
+      "style_shift": -0.1769273281097412
+    },
+    "structure_controller": {
+      "to_cover": 0.5689608454704285,
+      "to_original": 0.7968570590019226,
+      "style_shift": -0.22789621353149414
+    },
+    "uniform_0.1": {
+      "to_cover": 0.5692844390869141,
+      "to_original": 0.7808067798614502,
+      "style_shift": -0.21152234077453613
+    },
+    "uniform_0.3": {
+      "to_cover": 0.5421619415283203,
+      "to_original": 0.8077366352081299,
+      "style_shift": -0.26557469367980957
+    },
+    "uniform_0.6": {
+      "to_cover": 0.6168445944786072,
+      "to_original": 0.8663068413734436,
+      "style_shift": -0.24946224689483643
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.7514376044273376,
+      "to_original": 0.9550151824951172,
+      "style_shift": -0.20357757806777954
+    }
+  },
+  "Tush": {
+    "original_vs_cover": 0.850836992263794,
+    "none": {
+      "to_cover": 0.24458618462085724,
+      "to_original": 0.23915839195251465,
+      "style_shift": 0.00542779266834259
+    },
+    "uniform": {
+      "to_cover": 0.4499434530735016,
+      "to_original": 0.5299110412597656,
+      "style_shift": -0.07996758818626404
+    },
+    "mse_controller": {
+      "to_cover": 0.25626564025878906,
+      "to_original": 0.2521294355392456,
+      "style_shift": 0.004136204719543457
+    },
+    "structure_controller": {
+      "to_cover": 0.534855306148529,
+      "to_original": 0.6839495897293091,
+      "style_shift": -0.14909428358078003
+    },
+    "uniform_0.1": {
+      "to_cover": 0.25396209955215454,
+      "to_original": 0.2736596167087555,
+      "style_shift": -0.019697517156600952
+    },
+    "uniform_0.3": {
+      "to_cover": 0.5534122586250305,
+      "to_original": 0.6325069665908813,
+      "style_shift": -0.07909470796585083
+    },
+    "uniform_0.6": {
+      "to_cover": 0.7378768920898438,
+      "to_original": 0.8760730028152466,
+      "style_shift": -0.13819611072540283
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.9041996598243713,
+      "to_original": 0.8791468143463135,
+      "style_shift": 0.02505284547805786
+    }
+  },
+  "Waiting_In_Vain": {
+    "original_vs_cover": 0.8128255009651184,
+    "none": {
+      "to_cover": 0.6017062664031982,
+      "to_original": 0.596644401550293,
+      "style_shift": 0.0050618648529052734
+    },
+    "uniform": {
+      "to_cover": 0.675693690776825,
+      "to_original": 0.6913094520568848,
+      "style_shift": -0.015615761280059814
+    },
+    "mse_controller": {
+      "to_cover": 0.667392373085022,
+      "to_original": 0.6451300382614136,
+      "style_shift": 0.0222623348236084
+    },
+    "structure_controller": {
+      "to_cover": 0.6920582056045532,
+      "to_original": 0.6820526123046875,
+      "style_shift": 0.010005593299865723
+    },
+    "uniform_0.1": {
+      "to_cover": 0.6775716543197632,
+      "to_original": 0.6827338337898254,
+      "style_shift": -0.005162179470062256
+    },
+    "uniform_0.3": {
+      "to_cover": 0.6622020602226257,
+      "to_original": 0.686475932598114,
+      "style_shift": -0.02427387237548828
+    },
+    "uniform_0.6": {
+      "to_cover": 0.764959990978241,
+      "to_original": 0.8174968361854553,
+      "style_shift": -0.052536845207214355
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.8490983247756958,
+      "to_original": 0.9175236225128174,
+      "style_shift": -0.06842529773712158
+    }
+  },
+  "Walk_This_Way": {
+    "original_vs_cover": 0.7940717935562134,
+    "none": {
+      "to_cover": 0.5771255493164062,
+      "to_original": 0.3878105878829956,
+      "style_shift": 0.18931496143341064
+    },
+    "uniform": {
+      "to_cover": 0.783471941947937,
+      "to_original": 0.8584823608398438,
+      "style_shift": -0.07501041889190674
+    },
+    "mse_controller": {
+      "to_cover": 0.661111056804657,
+      "to_original": 0.4928191602230072,
+      "style_shift": 0.16829189658164978
+    },
+    "structure_controller": {
+      "to_cover": 0.8030413389205933,
+      "to_original": 0.8584514260292053,
+      "style_shift": -0.05541008710861206
+    },
+    "uniform_0.1": {
+      "to_cover": 0.6208139657974243,
+      "to_original": 0.4870545268058777,
+      "style_shift": 0.13375943899154663
+    },
+    "uniform_0.3": {
+      "to_cover": 0.6899281740188599,
+      "to_original": 0.745048999786377,
+      "style_shift": -0.05512082576751709
+    },
+    "uniform_0.6": {
+      "to_cover": 0.8061097264289856,
+      "to_original": 0.9355075359344482,
+      "style_shift": -0.12939780950546265
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.8990829586982727,
+      "to_original": 0.8728559017181396,
+      "style_shift": 0.026227056980133057
+    }
+  },
+  "Walking_After_Midnight": {
+    "original_vs_cover": 0.7576559782028198,
+    "none": {
+      "to_cover": 0.33892837166786194,
+      "to_original": 0.26678624749183655,
+      "style_shift": 0.07214212417602539
+    },
+    "uniform": {
+      "to_cover": 0.5310604572296143,
+      "to_original": 0.45754632353782654,
+      "style_shift": 0.07351413369178772
+    },
+    "mse_controller": {
+      "to_cover": 0.3872166872024536,
+      "to_original": 0.30811643600463867,
+      "style_shift": 0.07910025119781494
+    },
+    "structure_controller": {
+      "to_cover": 0.5695840716362,
+      "to_original": 0.5163938403129578,
+      "style_shift": 0.05319023132324219
+    },
+    "uniform_0.1": {
+      "to_cover": 0.41967910528182983,
+      "to_original": 0.37921372056007385,
+      "style_shift": 0.04046538472175598
+    },
+    "uniform_0.3": {
+      "to_cover": 0.5499448776245117,
+      "to_original": 0.45366716384887695,
+      "style_shift": 0.09627771377563477
+    },
+    "uniform_0.6": {
+      "to_cover": 0.892944872379303,
+      "to_original": 0.7877712249755859,
+      "style_shift": 0.10517364740371704
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.8808575868606567,
+      "to_original": 0.9164171814918518,
+      "style_shift": -0.03555959463119507
+    }
+  },
+  "We_Can_Work_It_Out": {
+    "original_vs_cover": 0.9035910367965698,
+    "none": {
+      "to_cover": 0.4808863699436188,
+      "to_original": 0.5692667365074158,
+      "style_shift": -0.088380366563797
+    },
+    "uniform": {
+      "to_cover": 0.6538844108581543,
+      "to_original": 0.8028686046600342,
+      "style_shift": -0.14898419380187988
+    },
+    "mse_controller": {
+      "to_cover": 0.36626726388931274,
+      "to_original": 0.4887336194515228,
+      "style_shift": -0.12246635556221008
+    },
+    "structure_controller": {
+      "to_cover": 0.666588306427002,
+      "to_original": 0.8101369142532349,
+      "style_shift": -0.1435486078262329
+    },
+    "uniform_0.1": {
+      "to_cover": 0.5592972040176392,
+      "to_original": 0.6452575922012329,
+      "style_shift": -0.08596038818359375
+    },
+    "uniform_0.3": {
+      "to_cover": 0.6144617795944214,
+      "to_original": 0.7577407360076904,
+      "style_shift": -0.14327895641326904
+    },
+    "uniform_0.6": {
+      "to_cover": 0.8139383792877197,
+      "to_original": 0.9022617340087891,
+      "style_shift": -0.08832335472106934
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.914031982421875,
+      "to_original": 0.9556469917297363,
+      "style_shift": -0.04161500930786133
+    }
+  },
+  "What_s_Going_On": {
+    "original_vs_cover": 0.6337710618972778,
+    "none": {
+      "to_cover": 0.20428681373596191,
+      "to_original": 0.5898826718330383,
+      "style_shift": -0.3855958580970764
+    },
+    "uniform": {
+      "to_cover": 0.320345014333725,
+      "to_original": 0.697224497795105,
+      "style_shift": -0.37687948346138
+    },
+    "mse_controller": {
+      "to_cover": 0.23998931050300598,
+      "to_original": 0.6567378044128418,
+      "style_shift": -0.4167484939098358
+    },
+    "structure_controller": {
+      "to_cover": 0.42186784744262695,
+      "to_original": 0.7983452081680298,
+      "style_shift": -0.37647736072540283
+    },
+    "uniform_0.1": {
+      "to_cover": 0.3426972031593323,
+      "to_original": 0.6867959499359131,
+      "style_shift": -0.3440987467765808
+    },
+    "uniform_0.3": {
+      "to_cover": 0.2826539874076843,
+      "to_original": 0.6468059420585632,
+      "style_shift": -0.3641519546508789
+    },
+    "uniform_0.6": {
+      "to_cover": 0.42728275060653687,
+      "to_original": 0.8652493357658386,
+      "style_shift": -0.43796658515930176
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.6330454349517822,
+      "to_original": 0.9467182159423828,
+      "style_shift": -0.3136727809906006
+    }
+  },
+  "White_Room": {
+    "original_vs_cover": 0.8749653697013855,
+    "none": {
+      "to_cover": 0.03825826197862625,
+      "to_original": 0.03458027541637421,
+      "style_shift": 0.0036779865622520447
+    },
+    "uniform": {
+      "to_cover": 0.4600366950035095,
+      "to_original": 0.42801207304000854,
+      "style_shift": 0.03202462196350098
+    },
+    "mse_controller": {
+      "to_cover": 0.174422025680542,
+      "to_original": 0.16647830605506897,
+      "style_shift": 0.007943719625473022
+    },
+    "structure_controller": {
+      "to_cover": 0.6001453399658203,
+      "to_original": 0.5668512582778931,
+      "style_shift": 0.033294081687927246
+    },
+    "uniform_0.1": {
+      "to_cover": 0.22766728699207306,
+      "to_original": 0.22342200577259064,
+      "style_shift": 0.004245281219482422
+    },
+    "uniform_0.3": {
+      "to_cover": 0.5609182119369507,
+      "to_original": 0.5372519493103027,
+      "style_shift": 0.02366626262664795
+    },
+    "uniform_0.6": {
+      "to_cover": 0.8048820495605469,
+      "to_original": 0.8271429538726807,
+      "style_shift": -0.02226090431213379
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.9074463844299316,
+      "to_original": 0.9249722957611084,
+      "style_shift": -0.017525911331176758
+    }
+  },
+  "Wish_You_Were_Here": {
+    "original_vs_cover": 0.8675897121429443,
+    "none": {
+      "to_cover": 0.2706216275691986,
+      "to_original": 0.4202359914779663,
+      "style_shift": -0.1496143639087677
+    },
+    "uniform": {
+      "to_cover": 0.6001672744750977,
+      "to_original": 0.728047788143158,
+      "style_shift": -0.1278805136680603
+    },
+    "mse_controller": {
+      "to_cover": 0.2748359143733978,
+      "to_original": 0.3557535409927368,
+      "style_shift": -0.08091762661933899
+    },
+    "structure_controller": {
+      "to_cover": 0.6612836122512817,
+      "to_original": 0.7534385919570923,
+      "style_shift": -0.09215497970581055
+    },
+    "uniform_0.1": {
+      "to_cover": 0.2830668091773987,
+      "to_original": 0.4115246534347534,
+      "style_shift": -0.12845784425735474
+    },
+    "uniform_0.3": {
+      "to_cover": 0.6057345867156982,
+      "to_original": 0.722641110420227,
+      "style_shift": -0.11690652370452881
+    },
+    "uniform_0.6": {
+      "to_cover": 0.858832836151123,
+      "to_original": 0.93629390001297,
+      "style_shift": -0.07746106386184692
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.877962052822113,
+      "to_original": 0.9590507745742798,
+      "style_shift": -0.08108872175216675
+    }
+  },
+  "Yesterday": {
+    "original_vs_cover": 0.8494491577148438,
+    "none": {
+      "to_cover": 0.3968902826309204,
+      "to_original": 0.33324068784713745,
+      "style_shift": 0.06364959478378296
+    },
+    "uniform": {
+      "to_cover": 0.7046023607254028,
+      "to_original": 0.7679756283760071,
+      "style_shift": -0.06337326765060425
+    },
+    "mse_controller": {
+      "to_cover": 0.5989688038825989,
+      "to_original": 0.5815792083740234,
+      "style_shift": 0.01738959550857544
+    },
+    "structure_controller": {
+      "to_cover": 0.7236307859420776,
+      "to_original": 0.7471928596496582,
+      "style_shift": -0.023562073707580566
+    },
+    "uniform_0.1": {
+      "to_cover": 0.6333751678466797,
+      "to_original": 0.66843581199646,
+      "style_shift": -0.03506064414978027
+    },
+    "uniform_0.3": {
+      "to_cover": 0.694460391998291,
+      "to_original": 0.7667537927627563,
+      "style_shift": -0.07229340076446533
+    },
+    "uniform_0.6": {
+      "to_cover": 0.8242840766906738,
+      "to_original": 0.8929567933082581,
+      "style_shift": -0.06867271661758423
+    },
+    "vae_roundtrip": {
+      "to_cover": 0.8409364223480225,
+      "to_original": 0.9065858125686646,
+      "style_shift": -0.06564939022064209
+    }
+  }
+}
