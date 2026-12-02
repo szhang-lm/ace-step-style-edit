@@ -55,3 +55,9 @@ datasets/
 .pptx-build/
 # Controller checkpoints (15 MB each); retrain in ~30 min from the scripts.
 experiments/**/*.pt
+
+# Local Suno pilot batches and returned data stay outside source control.
+/suno_batch_*/
+/local_suno_data/batches/
+/local_suno_data/exports/
+/local_suno_data/*.zip

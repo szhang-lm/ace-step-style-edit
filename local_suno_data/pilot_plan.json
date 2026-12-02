@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "provider": "Suno_manual_local",
+  "purpose": "development_pilot",
+  "lyrics_origin": "original_text_written_for_this_project",
+  "jobs": [
+    {
+      "job_id": "01_a_source",
+      "label": "原版（歌曲A）",
+      "song_id": "original_probe_a",
+      "style_id": "folk_pop",
+      "operation": "generate",
+      "parent_job": null,
+      "lyrics": "[Verse]\n窗边的雨轻轻落下\n路灯照着回家的花\n我把今天写进晚霞\n等一阵风带走牵挂\n[Chorus]\n让这首歌陪你走啊\n穿过街角走到我家",
+      "style_prompt": "Gentle contemporary folk-pop, clear Mandarin lead vocal, acoustic guitar, steady moderate tempo. Sing the supplied lyrics exactly."
+    },
+    {
+      "job_id": "02_a_jazz",
+      "label": "爵士版（歌曲A）",
+      "song_id": "original_probe_a",
+      "style_id": "jazz",
+      "operation": "cover",
+      "parent_job": "01_a_source",
+      "lyrics": "[Verse]\n窗边的雨轻轻落下\n路灯照着回家的花\n我把今天写进晚霞\n等一阵风带走牵挂\n[Chorus]\n让这首歌陪你走啊\n穿过街角走到我家",
+      "style_prompt": "Small-combo swing jazz with acoustic piano, upright bass, brushed drums, warm restrained vocals. Preserve the source melody, lyric order and song structure; change the arrangement and groove."
+    },
+    {
+      "job_id": "03_a_rock",
+      "label": "摇滚版（歌曲A）",
+      "song_id": "original_probe_a",
+      "style_id": "rock",
+      "operation": "cover",
+      "parent_job": "01_a_source",
+      "lyrics": "[Verse]\n窗边的雨轻轻落下\n路灯照着回家的花\n我把今天写进晚霞\n等一阵风带走牵挂\n[Chorus]\n让这首歌陪你走啊\n穿过街角走到我家",
+      "style_prompt": "Moderate-tempo classic rock with electric rhythm guitar, bass and a driving live drum kit. Preserve the source melody, lyric order and song structure; change the arrangement and groove."
+    },
+    {
+      "job_id": "04_b_source",
+      "label": "原版（歌曲B）",
+      "song_id": "original_probe_b",
+      "style_id": "folk_pop",
+      "operation": "generate",
+      "parent_job": null,
+      "lyrics": "[Verse]\n清晨的风吹过山岗\n背起行囊走向远方\n脚下的路慢慢变长\n心里的光依然明亮\n[Chorus]\n让这首歌陪我出发\n越过河流看见春花",
+      "style_prompt": "Gentle contemporary folk-pop, clear Mandarin lead vocal, acoustic guitar, steady moderate tempo. Sing the supplied lyrics exactly."
+    },
+    {
+      "job_id": "05_b_jazz",
+      "label": "爵士版（歌曲B）",
+      "song_id": "original_probe_b",
+      "style_id": "jazz",
+      "operation": "cover",
+      "parent_job": "04_b_source",
+      "lyrics": "[Verse]\n清晨的风吹过山岗\n背起行囊走向远方\n脚下的路慢慢变长\n心里的光依然明亮\n[Chorus]\n让这首歌陪我出发\n越过河流看见春花",
+      "style_prompt": "Small-combo swing jazz with acoustic piano, upright bass, brushed drums, warm restrained vocals. Preserve the source melody, lyric order and song structure; change the arrangement and groove."
+    },
+    {
+      "job_id": "06_b_rock",
+      "label": "摇滚版（歌曲B）",
+      "song_id": "original_probe_b",
+      "style_id": "rock",
+      "operation": "cover",
+      "parent_job": "04_b_source",
+      "lyrics": "[Verse]\n清晨的风吹过山岗\n背起行囊走向远方\n脚下的路慢慢变长\n心里的光依然明亮\n[Chorus]\n让这首歌陪我出发\n越过河流看见春花",
+      "style_prompt": "Moderate-tempo classic rock with electric rhythm guitar, bass and a driving live drum kit. Preserve the source melody, lyric order and song structure; change the arrangement and groove."
+    }
+  ],
+  "candidate_pairs": [
+    {
+      "source_job": "01_a_source",
+      "target_job": "02_a_jazz",
+      "reference_job": "05_b_jazz",
+      "style_id": "jazz"
+    },
+    {
+      "source_job": "04_b_source",
+      "target_job": "05_b_jazz",
+      "reference_job": "02_a_jazz",
+      "style_id": "jazz"
+    },
+    {
+      "source_job": "01_a_source",
+      "target_job": "03_a_rock",
+      "reference_job": "06_b_rock",
+      "style_id": "rock"
+    },
+    {
+      "source_job": "04_b_source",
+      "target_job": "06_b_rock",
+      "reference_job": "03_a_rock",
+      "style_id": "rock"
+    }
+  ],
+  "training_eligible": false,
+  "network_requests_performed_by_tool": 0
+}

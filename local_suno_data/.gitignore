@@ -1,0 +1,5 @@
+batches/
+exports/
+suno_batch_*/
+*.zip
+__pycache__/
