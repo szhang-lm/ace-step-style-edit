@@ -1,0 +1,60 @@
+{
+  "pool": {
+    "songs": 1262,
+    "metadata_hours": 63.328533321759345,
+    "genres": {
+      "jazz": {
+        "songs": 112,
+        "hours": 5.660955555555554
+      },
+      "rock": {
+        "songs": 1150,
+        "hours": 57.667577766203785
+      }
+    },
+    "splits": {
+      "train": 1027,
+      "test": 125,
+      "validation": 110
+    },
+    "split_genres": {
+      "train:rock": 936,
+      "test:rock": 115,
+      "test:jazz": 10,
+      "train:jazz": 91,
+      "validation:rock": 99,
+      "validation:jazz": 11
+    },
+    "creators": 986,
+    "training_ready": 0
+  },
+  "pilot": {
+    "songs": 192,
+    "metadata_hours": 9.659877777777774,
+    "genres": {
+      "jazz": {
+        "songs": 96,
+        "hours": 4.8647333333333345
+      },
+      "rock": {
+        "songs": 96,
+        "hours": 4.7951444444444435
+      }
+    },
+    "splits": {
+      "train": 151,
+      "validation": 22,
+      "test": 19
+    },
+    "split_genres": {
+      "train:jazz": 77,
+      "train:rock": 74,
+      "validation:jazz": 11,
+      "validation:rock": 11,
+      "test:rock": 11,
+      "test:jazz": 8
+    },
+    "creators": 174,
+    "training_ready": 0
+  }
+}

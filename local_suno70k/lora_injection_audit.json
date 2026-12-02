@@ -1,0 +1,45 @@
+[
+  {
+    "variant": "attention",
+    "total_params": 1580963904,
+    "trainable_params": 5505024,
+    "trainable_ratio": 0.0034820681143141394,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "injected_modules": 192,
+    "self_attention_modules": 96,
+    "cross_attention_modules": 96,
+    "mlp_modules": 0,
+    "non_lora_trainable": [],
+    "verification": "decoder-only meta-device structural check; no numerical forward or training"
+  },
+  {
+    "variant": "attention_mlp",
+    "total_params": 1585682496,
+    "trainable_params": 10223616,
+    "trainable_ratio": 0.0064474546611883645,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "injected_modules": 264,
+    "self_attention_modules": 96,
+    "cross_attention_modules": 96,
+    "mlp_modules": 72,
+    "non_lora_trainable": [],
+    "verification": "decoder-only meta-device structural check; no numerical forward or training"
+  }
+]

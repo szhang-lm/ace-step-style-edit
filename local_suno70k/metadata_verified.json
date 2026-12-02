@@ -1,0 +1,20 @@
+{
+  "revision": "a3899e7add50f5c189d9fc8cd8e96b90160cd30f",
+  "files": [
+    {
+      "file": "README.md",
+      "size": 1586,
+      "sha256": "55672eb23a52dbf4f63334a7f75f2452ba94d6e75b1eac46c0555926acd92197"
+    },
+    {
+      "file": "qwen2_caption_postprocess.json",
+      "size": 18417399,
+      "sha256": "5d1dceff2cd2e4cb9ca7792bd6035ce90aaf1daba0e8acec6ad73312d217ee30"
+    },
+    {
+      "file": "suno70k_metadata.jsonl",
+      "size": 147125288,
+      "sha256": "0aed5e6cc394fe43fb0f04535e140c9676eb69cb0f12169d654ab16846437de3"
+    }
+  ]
+}

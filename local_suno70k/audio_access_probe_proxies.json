@@ -1,0 +1,30 @@
+[
+  {
+    "proxy": "venus",
+    "id": "0003a7b2-df49-4309-8a44-5401c5d2cfd6.mp3",
+    "error": "URLError",
+    "code": null,
+    "reason": "Tunnel connection failed: 403 Forbidden"
+  },
+  {
+    "proxy": "venus",
+    "id": "005642ab-1118-4389-9f02-2de18c144c78.mp3",
+    "error": "URLError",
+    "code": null,
+    "reason": "Tunnel connection failed: 403 Forbidden"
+  },
+  {
+    "proxy": "star",
+    "id": "0003a7b2-df49-4309-8a44-5401c5d2cfd6.mp3",
+    "error": "HTTPError",
+    "code": 403,
+    "reason": "Forbidden"
+  },
+  {
+    "proxy": "star",
+    "id": "005642ab-1118-4389-9f02-2de18c144c78.mp3",
+    "error": "HTTPError",
+    "code": 403,
+    "reason": "Forbidden"
+  }
+]
