@@ -1,0 +1,4 @@
+acquired/
+__pycache__/
+*.partial
+*.zip

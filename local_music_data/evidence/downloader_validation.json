@@ -1,0 +1,11 @@
+{
+  "observed_date": "2026-12-03",
+  "existing_transfer_tests_passed": 8,
+  "full_file_default_and_failure_summary_checks": "passed",
+  "filename_url_escaping_check": "passed",
+  "partial_mode_never_reports_full_snapshot": "passed",
+  "live_smoke_requested_files": 3,
+  "live_smoke_verified_files": 3,
+  "live_smoke_full_snapshot_complete": false,
+  "environment": "Linux Python 3.11+; Windows/macOS not executed"
+}

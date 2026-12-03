@@ -1,0 +1,2377 @@
+{
+  "dataset": "jamendolyrics/jamendolyrics",
+  "revision": "de188c963fd4539bc769b3feb83582e5a9595e36",
+  "observed_date": "2026-12-03",
+  "file_count": 493,
+  "total_bytes": 414669128,
+  "license_from_card": null,
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "size": 2461
+    },
+    {
+      "rfilename": ".gitignore",
+      "size": 10
+    },
+    {
+      "rfilename": "JamendoLyrics.csv",
+      "size": 12775
+    },
+    {
+      "rfilename": "LICENSE",
+      "size": 1337
+    },
+    {
+      "rfilename": "README.md",
+      "size": 7593
+    },
+    {
+      "rfilename": "annotations/lines/10._Disparan_-_criatura.csv",
+      "size": 2115
+    },
+    {
+      "rfilename": "annotations/lines/1_Freak_-_Automatisch_Gekommen.csv",
+      "size": 3657
+    },
+    {
+      "rfilename": "annotations/lines/Avercage_-_Embers.csv",
+      "size": 2198
+    },
+    {
+      "rfilename": "annotations/lines/Baila_-_Alfonso_Lugo.csv",
+      "size": 2450
+    },
+    {
+      "rfilename": "annotations/lines/Besando_Sapos_-_Dream_Tabu.csv",
+      "size": 2907
+    },
+    {
+      "rfilename": "annotations/lines/Bitte_beweg_dich_nicht_-_Bukto.csv",
+      "size": 2973
+    },
+    {
+      "rfilename": "annotations/lines/Burn_Out_Man_-_Abendblau.csv",
+      "size": 3048
+    },
+    {
+      "rfilename": "annotations/lines/CHRISTMAS_AVEC_TOI_-_imfreshyourepretty.csv",
+      "size": 2877
+    },
+    {
+      "rfilename": "annotations/lines/CLUB_DESTINO__-_Pensando_en_ti_-_CLUB_DESTINO.csv",
+      "size": 2004
+    },
+    {
+      "rfilename": "annotations/lines/Cafe_Jenseitz_Bebelstraße_-_kangaroo.musique.csv",
+      "size": 970
+    },
+    {
+      "rfilename": "annotations/lines/Capotes_à_un_Franc_-_elmanu.csv",
+      "size": 2056
+    },
+    {
+      "rfilename": "annotations/lines/Caralibro_-_Vagos_Permanentes.csv",
+      "size": 1776
+    },
+    {
+      "rfilename": "annotations/lines/Color_Out_-_Falling_Star.csv",
+      "size": 2140
+    },
+    {
+      "rfilename": "annotations/lines/Confession_-_Quesabe.csv",
+      "size": 3008
+    },
+    {
+      "rfilename": "annotations/lines/Cortez_-_Feel__Stripped_.csv",
+      "size": 2782
+    },
+    {
+      "rfilename": "annotations/lines/Culture_&_Co._-_cool.cavemen.csv",
+      "size": 1351
+    },
+    {
+      "rfilename": "annotations/lines/DON_VALDES_-_Tu_sais_Man.csv",
+      "size": 4217
+    },
+    {
+      "rfilename": "annotations/lines/Da_wurdest_du_geboren_-_Alice_Tlustos_.csv",
+      "size": 1545
+    },
+    {
+      "rfilename": "annotations/lines/Der_Baum_-_Dienstag_is_Damensauna_(2).csv",
+      "size": 2502
+    },
+    {
+      "rfilename": "annotations/lines/Der_Musiker_-_d-music.csv",
+      "size": 4528
+    },
+    {
+      "rfilename": "annotations/lines/Die_Revolution_gehört_Dir!_-_partysahnen.csv",
+      "size": 1690
+    },
+    {
+      "rfilename": "annotations/lines/Diosa_de_la_noche_-_Brunela_Crochenci.csv",
+      "size": 1831
+    },
+    {
+      "rfilename": "annotations/lines/Drei_Nüsse_-_patrouille.csv",
+      "size": 4345
+    },
+    {
+      "rfilename": "annotations/lines/En_liberté_-_tom.leyak.csv",
+      "size": 2722
+    },
+    {
+      "rfilename": "annotations/lines/Esencia_-_NandoMalo_.csv",
+      "size": 3113
+    },
+    {
+      "rfilename": "annotations/lines/Explosive_Ear_Candy_-_Like_The_Sun.csv",
+      "size": 2595
+    },
+    {
+      "rfilename": "annotations/lines/Fantasma_-_Los_Rombos.csv",
+      "size": 899
+    },
+    {
+      "rfilename": "annotations/lines/Freifliegen_-_durch.dick.und.duenn.csv",
+      "size": 1621
+    },
+    {
+      "rfilename": "annotations/lines/Fußabdrücke_-_Andreas_Jachmann.csv",
+      "size": 1523
+    },
+    {
+      "rfilename": "annotations/lines/Guayeteo_-_JhoyKing.csv",
+      "size": 3145
+    },
+    {
+      "rfilename": "annotations/lines/HILA_-_Give_Me_the_Same.csv",
+      "size": 3164
+    },
+    {
+      "rfilename": "annotations/lines/Háblame_-_(Talk_to_me)_-_Brunela_Crochenci.csv",
+      "size": 1464
+    },
+    {
+      "rfilename": "annotations/lines/Ich_kann_dich_nicht_vergessen_-_Wingenbach_Frank.csv",
+      "size": 2171
+    },
+    {
+      "rfilename": "annotations/lines/Intentando_Destacar_-_Sundayers_.csv",
+      "size": 2001
+    },
+    {
+      "rfilename": "annotations/lines/Intro_[Pulsschlag]_-_Zeugen_der_Leere_(2).csv",
+      "size": 825
+    },
+    {
+      "rfilename": "annotations/lines/JASON_MILLER_-_CROWD_PLEASER.csv",
+      "size": 4979
+    },
+    {
+      "rfilename": "annotations/lines/Keine_Lust_-_Jonny_M.csv",
+      "size": 6180
+    },
+    {
+      "rfilename": "annotations/lines/Kinematic_-_Peyote.csv",
+      "size": 1126
+    },
+    {
+      "rfilename": "annotations/lines/LUNABLIND_-_Vision__Radio_Edit_.csv",
+      "size": 2892
+    },
+    {
+      "rfilename": "annotations/lines/La_rumba_del_coronavirus_-_Rich_Don_Jeri.csv",
+      "size": 3486
+    },
+    {
+      "rfilename": "annotations/lines/Le_musée_d'air_contemporain_-_KPTN.csv",
+      "size": 2747
+    },
+    {
+      "rfilename": "annotations/lines/Le_royaume_des_glous_glous_-_Raoul_de_QSM.csv",
+      "size": 1844
+    },
+    {
+      "rfilename": "annotations/lines/Les_files_d'attente_-_Law'.csv",
+      "size": 2908
+    },
+    {
+      "rfilename": "annotations/lines/Libre_by_CybeR_AttaCK_-_CyberAttacK.csv",
+      "size": 3631
+    },
+    {
+      "rfilename": "annotations/lines/Lower_Loveday_-_Is_It_Right_.csv",
+      "size": 1863
+    },
+    {
+      "rfilename": "annotations/lines/Mes_Larmes_-_kobzx2z.csv",
+      "size": 3843
+    },
+    {
+      "rfilename": "annotations/lines/Moon_I_Mean_-_Wrong_Concept.csv",
+      "size": 2556
+    },
+    {
+      "rfilename": "annotations/lines/Musik_-_Heiko.csv",
+      "size": 2336
+    },
+    {
+      "rfilename": "annotations/lines/Mère_nature_-_Law'.csv",
+      "size": 2289
+    },
+    {
+      "rfilename": "annotations/lines/POIGNEE_DE_MAIN_-_Cabbac.csv",
+      "size": 1747
+    },
+    {
+      "rfilename": "annotations/lines/Palabras_-_Javier_Gomez_Bello.csv",
+      "size": 1813
+    },
+    {
+      "rfilename": "annotations/lines/Pas_que_tes_pas_-_AZUL.csv",
+      "size": 2282
+    },
+    {
+      "rfilename": "annotations/lines/Pluie_d'entre_deux_saisons_-_Midnight_Prefou.csv",
+      "size": 1581
+    },
+    {
+      "rfilename": "annotations/lines/Pure_Mids_-_The_Leader.csv",
+      "size": 1088
+    },
+    {
+      "rfilename": "annotations/lines/Quentin_Hannappe_-_Keep_On.csv",
+      "size": 1678
+    },
+    {
+      "rfilename": "annotations/lines/Quiero_y_Puedo_-_Nacidos_de_la_Tierra.csv",
+      "size": 5232
+    },
+    {
+      "rfilename": "annotations/lines/Ridgway_-_Fire_Inside.csv",
+      "size": 2794
+    },
+    {
+      "rfilename": "annotations/lines/Rxbyn_-_Bad_Side.csv",
+      "size": 3951
+    },
+    {
+      "rfilename": "annotations/lines/SHANEY_23_feat._G1NA_G._x_In_den_Strassen_-_Shaney_23.csv",
+      "size": 4630
+    },
+    {
+      "rfilename": "annotations/lines/Schnodderdodder_-_Abendblau.csv",
+      "size": 2923
+    },
+    {
+      "rfilename": "annotations/lines/Sehnsucht-Unplugged_-_REH-TORTE.csv",
+      "size": 1526
+    },
+    {
+      "rfilename": "annotations/lines/Sin_miedo_-_Living_Camboya.csv",
+      "size": 1705
+    },
+    {
+      "rfilename": "annotations/lines/Slingshot_Miracle_-_Whistler.csv",
+      "size": 1784
+    },
+    {
+      "rfilename": "annotations/lines/Songwriterz_-_Back_In_Time.csv",
+      "size": 2535
+    },
+    {
+      "rfilename": "annotations/lines/Séculaire_feat._Nÿme_-_saru.csv",
+      "size": 3179
+    },
+    {
+      "rfilename": "annotations/lines/Te_Recuerdo_-_Wilson_Way.csv",
+      "size": 3573
+    },
+    {
+      "rfilename": "annotations/lines/The.madpix.project_-_One_Way_Street.csv",
+      "size": 1776
+    },
+    {
+      "rfilename": "annotations/lines/The_Rinn_-_Voices__2017_Version_.csv",
+      "size": 2525
+    },
+    {
+      "rfilename": "annotations/lines/Tom_Orlando_-_The_One__feat._Tina_G_.csv",
+      "size": 4402
+    },
+    {
+      "rfilename": "annotations/lines/Une_Vie_De_Roi_-_david.csv",
+      "size": 2974
+    },
+    {
+      "rfilename": "annotations/lines/Vente_-_Fafarulo_Calabaza.csv",
+      "size": 5225
+    },
+    {
+      "rfilename": "annotations/lines/Veränderung_-_doromusis.csv",
+      "size": 2144
+    },
+    {
+      "rfilename": "annotations/lines/Wordsmith_-_The_Statement.csv",
+      "size": 3712
+    },
+    {
+      "rfilename": "annotations/lines/Yuanan_-_Miedo_-_Yuanan.csv",
+      "size": 2307
+    },
+    {
+      "rfilename": "annotations/lines/de_bonne_humeur_-_Le_Nez_Tordu.csv",
+      "size": 2518
+    },
+    {
+      "rfilename": "annotations/lines/dich_gehen_zu_sehn._-_Wingenbach_Frank.csv",
+      "size": 1488
+    },
+    {
+      "rfilename": "annotations/lines/l'abandon_-_flo.csv",
+      "size": 2957
+    },
+    {
+      "rfilename": "annotations/lines/te_amo_-_fabios_la_nueva_expresion_de_la_cancion.csv",
+      "size": 1674
+    },
+    {
+      "rfilename": "annotations/lines/¡Óyeme_tiburón!_-_Corrientes.csv",
+      "size": 2443
+    },
+    {
+      "rfilename": "annotations/words/10._Disparan_-_criatura.csv",
+      "size": 6312
+    },
+    {
+      "rfilename": "annotations/words/1_Freak_-_Automatisch_Gekommen.csv",
+      "size": 11891
+    },
+    {
+      "rfilename": "annotations/words/Avercage_-_Embers.csv",
+      "size": 6616
+    },
+    {
+      "rfilename": "annotations/words/Baila_-_Alfonso_Lugo.csv",
+      "size": 8979
+    },
+    {
+      "rfilename": "annotations/words/Besando_Sapos_-_Dream_Tabu.csv",
+      "size": 7663
+    },
+    {
+      "rfilename": "annotations/words/Bitte_beweg_dich_nicht_-_Bukto.csv",
+      "size": 11282
+    },
+    {
+      "rfilename": "annotations/words/Burn_Out_Man_-_Abendblau.csv",
+      "size": 10613
+    },
+    {
+      "rfilename": "annotations/words/CHRISTMAS_AVEC_TOI_-_imfreshyourepretty.csv",
+      "size": 11193
+    },
+    {
+      "rfilename": "annotations/words/CLUB_DESTINO__-_Pensando_en_ti_-_CLUB_DESTINO.csv",
+      "size": 6727
+    },
+    {
+      "rfilename": "annotations/words/Cafe_Jenseitz_Bebelstraße_-_kangaroo.musique.csv",
+      "size": 3000
+    },
+    {
+      "rfilename": "annotations/words/Capotes_à_un_Franc_-_elmanu.csv",
+      "size": 7854
+    },
+    {
+      "rfilename": "annotations/words/Caralibro_-_Vagos_Permanentes.csv",
+      "size": 6839
+    },
+    {
+      "rfilename": "annotations/words/Color_Out_-_Falling_Star.csv",
+      "size": 7656
+    },
+    {
+      "rfilename": "annotations/words/Confession_-_Quesabe.csv",
+      "size": 10600
+    },
+    {
+      "rfilename": "annotations/words/Cortez_-_Feel__Stripped_.csv",
+      "size": 11996
+    },
+    {
+      "rfilename": "annotations/words/Culture_&_Co._-_cool.cavemen.csv",
+      "size": 4302
+    },
+    {
+      "rfilename": "annotations/words/DON_VALDES_-_Tu_sais_Man.csv",
+      "size": 16082
+    },
+    {
+      "rfilename": "annotations/words/Da_wurdest_du_geboren_-_Alice_Tlustos_.csv",
+      "size": 4771
+    },
+    {
+      "rfilename": "annotations/words/Der_Baum_-_Dienstag_is_Damensauna_(2).csv",
+      "size": 7209
+    },
+    {
+      "rfilename": "annotations/words/Der_Musiker_-_d-music.csv",
+      "size": 11877
+    },
+    {
+      "rfilename": "annotations/words/Die_Revolution_gehört_Dir!_-_partysahnen.csv",
+      "size": 5012
+    },
+    {
+      "rfilename": "annotations/words/Diosa_de_la_noche_-_Brunela_Crochenci.csv",
+      "size": 6458
+    },
+    {
+      "rfilename": "annotations/words/Drei_Nüsse_-_patrouille.csv",
+      "size": 16560
+    },
+    {
+      "rfilename": "annotations/words/En_liberté_-_tom.leyak.csv",
+      "size": 8680
+    },
+    {
+      "rfilename": "annotations/words/Esencia_-_NandoMalo_.csv",
+      "size": 10823
+    },
+    {
+      "rfilename": "annotations/words/Explosive_Ear_Candy_-_Like_The_Sun.csv",
+      "size": 8976
+    },
+    {
+      "rfilename": "annotations/words/Fantasma_-_Los_Rombos.csv",
+      "size": 2852
+    },
+    {
+      "rfilename": "annotations/words/Freifliegen_-_durch.dick.und.duenn.csv",
+      "size": 4435
+    },
+    {
+      "rfilename": "annotations/words/Fußabdrücke_-_Andreas_Jachmann.csv",
+      "size": 5027
+    },
+    {
+      "rfilename": "annotations/words/Guayeteo_-_JhoyKing.csv",
+      "size": 10827
+    },
+    {
+      "rfilename": "annotations/words/HILA_-_Give_Me_the_Same.csv",
+      "size": 11032
+    },
+    {
+      "rfilename": "annotations/words/Háblame_-_(Talk_to_me)_-_Brunela_Crochenci.csv",
+      "size": 3604
+    },
+    {
+      "rfilename": "annotations/words/Ich_kann_dich_nicht_vergessen_-_Wingenbach_Frank.csv",
+      "size": 6542
+    },
+    {
+      "rfilename": "annotations/words/Intentando_Destacar_-_Sundayers_.csv",
+      "size": 7218
+    },
+    {
+      "rfilename": "annotations/words/Intro_[Pulsschlag]_-_Zeugen_der_Leere_(2).csv",
+      "size": 2636
+    },
+    {
+      "rfilename": "annotations/words/JASON_MILLER_-_CROWD_PLEASER.csv",
+      "size": 17793
+    },
+    {
+      "rfilename": "annotations/words/Keine_Lust_-_Jonny_M.csv",
+      "size": 17406
+    },
+    {
+      "rfilename": "annotations/words/Kinematic_-_Peyote.csv",
+      "size": 4844
+    },
+    {
+      "rfilename": "annotations/words/LUNABLIND_-_Vision__Radio_Edit_.csv",
+      "size": 9905
+    },
+    {
+      "rfilename": "annotations/words/La_rumba_del_coronavirus_-_Rich_Don_Jeri.csv",
+      "size": 7546
+    },
+    {
+      "rfilename": "annotations/words/Le_musée_d'air_contemporain_-_KPTN.csv",
+      "size": 8357
+    },
+    {
+      "rfilename": "annotations/words/Le_royaume_des_glous_glous_-_Raoul_de_QSM.csv",
+      "size": 6366
+    },
+    {
+      "rfilename": "annotations/words/Les_files_d'attente_-_Law'.csv",
+      "size": 10273
+    },
+    {
+      "rfilename": "annotations/words/Libre_by_CybeR_AttaCK_-_CyberAttacK.csv",
+      "size": 12642
+    },
+    {
+      "rfilename": "annotations/words/Lower_Loveday_-_Is_It_Right_.csv",
+      "size": 7134
+    },
+    {
+      "rfilename": "annotations/words/Mes_Larmes_-_kobzx2z.csv",
+      "size": 12268
+    },
+    {
+      "rfilename": "annotations/words/Moon_I_Mean_-_Wrong_Concept.csv",
+      "size": 9251
+    },
+    {
+      "rfilename": "annotations/words/Musik_-_Heiko.csv",
+      "size": 7732
+    },
+    {
+      "rfilename": "annotations/words/Mère_nature_-_Law'.csv",
+      "size": 8181
+    },
+    {
+      "rfilename": "annotations/words/POIGNEE_DE_MAIN_-_Cabbac.csv",
+      "size": 4786
+    },
+    {
+      "rfilename": "annotations/words/Palabras_-_Javier_Gomez_Bello.csv",
+      "size": 6818
+    },
+    {
+      "rfilename": "annotations/words/Pas_que_tes_pas_-_AZUL.csv",
+      "size": 8511
+    },
+    {
+      "rfilename": "annotations/words/Pluie_d'entre_deux_saisons_-_Midnight_Prefou.csv",
+      "size": 4424
+    },
+    {
+      "rfilename": "annotations/words/Pure_Mids_-_The_Leader.csv",
+      "size": 3970
+    },
+    {
+      "rfilename": "annotations/words/Quentin_Hannappe_-_Keep_On.csv",
+      "size": 5939
+    },
+    {
+      "rfilename": "annotations/words/Quiero_y_Puedo_-_Nacidos_de_la_Tierra.csv",
+      "size": 20581
+    },
+    {
+      "rfilename": "annotations/words/Ridgway_-_Fire_Inside.csv",
+      "size": 10431
+    },
+    {
+      "rfilename": "annotations/words/Rxbyn_-_Bad_Side.csv",
+      "size": 15116
+    },
+    {
+      "rfilename": "annotations/words/SHANEY_23_feat._G1NA_G._x_In_den_Strassen_-_Shaney_23.csv",
+      "size": 14488
+    },
+    {
+      "rfilename": "annotations/words/Schnodderdodder_-_Abendblau.csv",
+      "size": 9381
+    },
+    {
+      "rfilename": "annotations/words/Sehnsucht-Unplugged_-_REH-TORTE.csv",
+      "size": 4865
+    },
+    {
+      "rfilename": "annotations/words/Sin_miedo_-_Living_Camboya.csv",
+      "size": 5485
+    },
+    {
+      "rfilename": "annotations/words/Slingshot_Miracle_-_Whistler.csv",
+      "size": 5538
+    },
+    {
+      "rfilename": "annotations/words/Songwriterz_-_Back_In_Time.csv",
+      "size": 8123
+    },
+    {
+      "rfilename": "annotations/words/Séculaire_feat._Nÿme_-_saru.csv",
+      "size": 10849
+    },
+    {
+      "rfilename": "annotations/words/Te_Recuerdo_-_Wilson_Way.csv",
+      "size": 14579
+    },
+    {
+      "rfilename": "annotations/words/The.madpix.project_-_One_Way_Street.csv",
+      "size": 6218
+    },
+    {
+      "rfilename": "annotations/words/The_Rinn_-_Voices__2017_Version_.csv",
+      "size": 7151
+    },
+    {
+      "rfilename": "annotations/words/Tom_Orlando_-_The_One__feat._Tina_G_.csv",
+      "size": 16838
+    },
+    {
+      "rfilename": "annotations/words/Une_Vie_De_Roi_-_david.csv",
+      "size": 10028
+    },
+    {
+      "rfilename": "annotations/words/Vente_-_Fafarulo_Calabaza.csv",
+      "size": 16701
+    },
+    {
+      "rfilename": "annotations/words/Veränderung_-_doromusis.csv",
+      "size": 6743
+    },
+    {
+      "rfilename": "annotations/words/Wordsmith_-_The_Statement.csv",
+      "size": 19216
+    },
+    {
+      "rfilename": "annotations/words/Yuanan_-_Miedo_-_Yuanan.csv",
+      "size": 8482
+    },
+    {
+      "rfilename": "annotations/words/de_bonne_humeur_-_Le_Nez_Tordu.csv",
+      "size": 8493
+    },
+    {
+      "rfilename": "annotations/words/dich_gehen_zu_sehn._-_Wingenbach_Frank.csv",
+      "size": 5805
+    },
+    {
+      "rfilename": "annotations/words/l'abandon_-_flo.csv",
+      "size": 10913
+    },
+    {
+      "rfilename": "annotations/words/te_amo_-_fabios_la_nueva_expresion_de_la_cancion.csv",
+      "size": 5515
+    },
+    {
+      "rfilename": "annotations/words/¡Óyeme_tiburón!_-_Corrientes.csv",
+      "size": 6895
+    },
+    {
+      "rfilename": "create_hf_dataset.py",
+      "size": 5642
+    },
+    {
+      "rfilename": "generate_lines.py",
+      "size": 2131
+    },
+    {
+      "rfilename": "lyrics/10._Disparan_-_criatura.txt",
+      "size": 1016
+    },
+    {
+      "rfilename": "lyrics/10._Disparan_-_criatura.words.txt",
+      "size": 1009
+    },
+    {
+      "rfilename": "lyrics/1_Freak_-_Automatisch_Gekommen.txt",
+      "size": 2030
+    },
+    {
+      "rfilename": "lyrics/1_Freak_-_Automatisch_Gekommen.words.txt",
+      "size": 2020
+    },
+    {
+      "rfilename": "lyrics/Avercage_-_Embers.txt",
+      "size": 985
+    },
+    {
+      "rfilename": "lyrics/Avercage_-_Embers.words.txt",
+      "size": 976
+    },
+    {
+      "rfilename": "lyrics/Baila_-_Alfonso_Lugo.txt",
+      "size": 1461
+    },
+    {
+      "rfilename": "lyrics/Baila_-_Alfonso_Lugo.words.txt",
+      "size": 1453
+    },
+    {
+      "rfilename": "lyrics/Besando_Sapos_-_Dream_Tabu.txt",
+      "size": 1168
+    },
+    {
+      "rfilename": "lyrics/Besando_Sapos_-_Dream_Tabu.words.txt",
+      "size": 1157
+    },
+    {
+      "rfilename": "lyrics/Bitte_beweg_dich_nicht_-_Bukto.txt",
+      "size": 1924
+    },
+    {
+      "rfilename": "lyrics/Bitte_beweg_dich_nicht_-_Bukto.words.txt",
+      "size": 1918
+    },
+    {
+      "rfilename": "lyrics/Burn_Out_Man_-_Abendblau.txt",
+      "size": 1811
+    },
+    {
+      "rfilename": "lyrics/Burn_Out_Man_-_Abendblau.words.txt",
+      "size": 1799
+    },
+    {
+      "rfilename": "lyrics/CHRISTMAS_AVEC_TOI_-_imfreshyourepretty.txt",
+      "size": 1773
+    },
+    {
+      "rfilename": "lyrics/CHRISTMAS_AVEC_TOI_-_imfreshyourepretty.words.txt",
+      "size": 1765
+    },
+    {
+      "rfilename": "lyrics/CLUB_DESTINO__-_Pensando_en_ti_-_CLUB_DESTINO.txt",
+      "size": 1018
+    },
+    {
+      "rfilename": "lyrics/CLUB_DESTINO__-_Pensando_en_ti_-_CLUB_DESTINO.words.txt",
+      "size": 1007
+    },
+    {
+      "rfilename": "lyrics/Cafe_Jenseitz_Bebelstraße_-_kangaroo.musique.txt",
+      "size": 492
+    },
+    {
+      "rfilename": "lyrics/Cafe_Jenseitz_Bebelstraße_-_kangaroo.musique.words.txt",
+      "size": 489
+    },
+    {
+      "rfilename": "lyrics/Capotes_à_un_Franc_-_elmanu.txt",
+      "size": 1330
+    },
+    {
+      "rfilename": "lyrics/Capotes_à_un_Franc_-_elmanu.words.txt",
+      "size": 1325
+    },
+    {
+      "rfilename": "lyrics/Caralibro_-_Vagos_Permanentes.txt",
+      "size": 1043
+    },
+    {
+      "rfilename": "lyrics/Caralibro_-_Vagos_Permanentes.words.txt",
+      "size": 1043
+    },
+    {
+      "rfilename": "lyrics/Color_Out_-_Falling_Star.txt",
+      "size": 1086
+    },
+    {
+      "rfilename": "lyrics/Color_Out_-_Falling_Star.words.txt",
+      "size": 1081
+    },
+    {
+      "rfilename": "lyrics/Confession_-_Quesabe.txt",
+      "size": 1885
+    },
+    {
+      "rfilename": "lyrics/Confession_-_Quesabe.words.txt",
+      "size": 1874
+    },
+    {
+      "rfilename": "lyrics/Cortez_-_Feel__Stripped_.txt",
+      "size": 1577
+    },
+    {
+      "rfilename": "lyrics/Cortez_-_Feel__Stripped_.words.txt",
+      "size": 1569
+    },
+    {
+      "rfilename": "lyrics/Culture_&_Co._-_cool.cavemen.txt",
+      "size": 665
+    },
+    {
+      "rfilename": "lyrics/Culture_&_Co._-_cool.cavemen.words.txt",
+      "size": 660
+    },
+    {
+      "rfilename": "lyrics/DON_VALDES_-_Tu_sais_Man.txt",
+      "size": 2602
+    },
+    {
+      "rfilename": "lyrics/DON_VALDES_-_Tu_sais_Man.words.txt",
+      "size": 2590
+    },
+    {
+      "rfilename": "lyrics/Da_wurdest_du_geboren_-_Alice_Tlustos_.txt",
+      "size": 875
+    },
+    {
+      "rfilename": "lyrics/Da_wurdest_du_geboren_-_Alice_Tlustos_.words.txt",
+      "size": 870
+    },
+    {
+      "rfilename": "lyrics/Der_Baum_-_Dienstag_is_Damensauna_(2).txt",
+      "size": 1265
+    },
+    {
+      "rfilename": "lyrics/Der_Baum_-_Dienstag_is_Damensauna_(2).words.txt",
+      "size": 1254
+    },
+    {
+      "rfilename": "lyrics/Der_Musiker_-_d-music.txt",
+      "size": 1979
+    },
+    {
+      "rfilename": "lyrics/Der_Musiker_-_d-music.words.txt",
+      "size": 1968
+    },
+    {
+      "rfilename": "lyrics/Die_Revolution_gehört_Dir!_-_partysahnen.txt",
+      "size": 931
+    },
+    {
+      "rfilename": "lyrics/Die_Revolution_gehört_Dir!_-_partysahnen.words.txt",
+      "size": 925
+    },
+    {
+      "rfilename": "lyrics/Diosa_de_la_noche_-_Brunela_Crochenci.txt",
+      "size": 1030
+    },
+    {
+      "rfilename": "lyrics/Diosa_de_la_noche_-_Brunela_Crochenci.words.txt",
+      "size": 1024
+    },
+    {
+      "rfilename": "lyrics/Drei_Nüsse_-_patrouille.txt",
+      "size": 2809
+    },
+    {
+      "rfilename": "lyrics/Drei_Nüsse_-_patrouille.words.txt",
+      "size": 2802
+    },
+    {
+      "rfilename": "lyrics/En_liberté_-_tom.leyak.txt",
+      "size": 1560
+    },
+    {
+      "rfilename": "lyrics/En_liberté_-_tom.leyak.words.txt",
+      "size": 1556
+    },
+    {
+      "rfilename": "lyrics/Esencia_-_NandoMalo_.txt",
+      "size": 1702
+    },
+    {
+      "rfilename": "lyrics/Esencia_-_NandoMalo_.words.txt",
+      "size": 1696
+    },
+    {
+      "rfilename": "lyrics/Explosive_Ear_Candy_-_Like_The_Sun.txt",
+      "size": 1299
+    },
+    {
+      "rfilename": "lyrics/Explosive_Ear_Candy_-_Like_The_Sun.words.txt",
+      "size": 1291
+    },
+    {
+      "rfilename": "lyrics/Fantasma_-_Los_Rombos.txt",
+      "size": 423
+    },
+    {
+      "rfilename": "lyrics/Fantasma_-_Los_Rombos.words.txt",
+      "size": 419
+    },
+    {
+      "rfilename": "lyrics/Freifliegen_-_durch.dick.und.duenn.txt",
+      "size": 757
+    },
+    {
+      "rfilename": "lyrics/Freifliegen_-_durch.dick.und.duenn.words.txt",
+      "size": 751
+    },
+    {
+      "rfilename": "lyrics/Fußabdrücke_-_Andreas_Jachmann.txt",
+      "size": 898
+    },
+    {
+      "rfilename": "lyrics/Fußabdrücke_-_Andreas_Jachmann.words.txt",
+      "size": 894
+    },
+    {
+      "rfilename": "lyrics/Guayeteo_-_JhoyKing.txt",
+      "size": 1739
+    },
+    {
+      "rfilename": "lyrics/Guayeteo_-_JhoyKing.words.txt",
+      "size": 1737
+    },
+    {
+      "rfilename": "lyrics/HILA_-_Give_Me_the_Same.txt",
+      "size": 1523
+    },
+    {
+      "rfilename": "lyrics/HILA_-_Give_Me_the_Same.words.txt",
+      "size": 1523
+    },
+    {
+      "rfilename": "lyrics/Háblame_-_(Talk_to_me)_-_Brunela_Crochenci.txt",
+      "size": 578
+    },
+    {
+      "rfilename": "lyrics/Háblame_-_(Talk_to_me)_-_Brunela_Crochenci.words.txt",
+      "size": 570
+    },
+    {
+      "rfilename": "lyrics/Ich_kann_dich_nicht_vergessen_-_Wingenbach_Frank.txt",
+      "size": 1064
+    },
+    {
+      "rfilename": "lyrics/Ich_kann_dich_nicht_vergessen_-_Wingenbach_Frank.words.txt",
+      "size": 1058
+    },
+    {
+      "rfilename": "lyrics/Intentando_Destacar_-_Sundayers_.txt",
+      "size": 1168
+    },
+    {
+      "rfilename": "lyrics/Intentando_Destacar_-_Sundayers_.words.txt",
+      "size": 1160
+    },
+    {
+      "rfilename": "lyrics/Intro_[Pulsschlag]_-_Zeugen_der_Leere_(2).txt",
+      "size": 477
+    },
+    {
+      "rfilename": "lyrics/Intro_[Pulsschlag]_-_Zeugen_der_Leere_(2).words.txt",
+      "size": 476
+    },
+    {
+      "rfilename": "lyrics/JASON_MILLER_-_CROWD_PLEASER.txt",
+      "size": 2668
+    },
+    {
+      "rfilename": "lyrics/JASON_MILLER_-_CROWD_PLEASER.words.txt",
+      "size": 2659
+    },
+    {
+      "rfilename": "lyrics/Keine_Lust_-_Jonny_M.txt",
+      "size": 2891
+    },
+    {
+      "rfilename": "lyrics/Keine_Lust_-_Jonny_M.words.txt",
+      "size": 2871
+    },
+    {
+      "rfilename": "lyrics/Kinematic_-_Peyote.txt",
+      "size": 714
+    },
+    {
+      "rfilename": "lyrics/Kinematic_-_Peyote.words.txt",
+      "size": 711
+    },
+    {
+      "rfilename": "lyrics/LUNABLIND_-_Vision__Radio_Edit_.txt",
+      "size": 1379
+    },
+    {
+      "rfilename": "lyrics/LUNABLIND_-_Vision__Radio_Edit_.words.txt",
+      "size": 1372
+    },
+    {
+      "rfilename": "lyrics/La_rumba_del_coronavirus_-_Rich_Don_Jeri.txt",
+      "size": 1468
+    },
+    {
+      "rfilename": "lyrics/La_rumba_del_coronavirus_-_Rich_Don_Jeri.words.txt",
+      "size": 1456
+    },
+    {
+      "rfilename": "lyrics/Le_musée_d'air_contemporain_-_KPTN.txt",
+      "size": 1436
+    },
+    {
+      "rfilename": "lyrics/Le_musée_d'air_contemporain_-_KPTN.words.txt",
+      "size": 1429
+    },
+    {
+      "rfilename": "lyrics/Le_royaume_des_glous_glous_-_Raoul_de_QSM.txt",
+      "size": 1185
+    },
+    {
+      "rfilename": "lyrics/Le_royaume_des_glous_glous_-_Raoul_de_QSM.words.txt",
+      "size": 1180
+    },
+    {
+      "rfilename": "lyrics/Les_files_d'attente_-_Law'.txt",
+      "size": 1623
+    },
+    {
+      "rfilename": "lyrics/Les_files_d'attente_-_Law'.words.txt",
+      "size": 1611
+    },
+    {
+      "rfilename": "lyrics/Libre_by_CybeR_AttaCK_-_CyberAttacK.txt",
+      "size": 2321
+    },
+    {
+      "rfilename": "lyrics/Libre_by_CybeR_AttaCK_-_CyberAttacK.words.txt",
+      "size": 2306
+    },
+    {
+      "rfilename": "lyrics/Lower_Loveday_-_Is_It_Right_.txt",
+      "size": 1117
+    },
+    {
+      "rfilename": "lyrics/Lower_Loveday_-_Is_It_Right_.words.txt",
+      "size": 1110
+    },
+    {
+      "rfilename": "lyrics/Mes_Larmes_-_kobzx2z.txt",
+      "size": 2140
+    },
+    {
+      "rfilename": "lyrics/Mes_Larmes_-_kobzx2z.words.txt",
+      "size": 2132
+    },
+    {
+      "rfilename": "lyrics/Moon_I_Mean_-_Wrong_Concept.txt",
+      "size": 1329
+    },
+    {
+      "rfilename": "lyrics/Moon_I_Mean_-_Wrong_Concept.words.txt",
+      "size": 1323
+    },
+    {
+      "rfilename": "lyrics/Musik_-_Heiko.txt",
+      "size": 1330
+    },
+    {
+      "rfilename": "lyrics/Musik_-_Heiko.words.txt",
+      "size": 1325
+    },
+    {
+      "rfilename": "lyrics/Mère_nature_-_Law'.txt",
+      "size": 1299
+    },
+    {
+      "rfilename": "lyrics/Mère_nature_-_Law'.words.txt",
+      "size": 1290
+    },
+    {
+      "rfilename": "lyrics/POIGNEE_DE_MAIN_-_Cabbac.txt",
+      "size": 912
+    },
+    {
+      "rfilename": "lyrics/POIGNEE_DE_MAIN_-_Cabbac.words.txt",
+      "size": 908
+    },
+    {
+      "rfilename": "lyrics/Palabras_-_Javier_Gomez_Bello.txt",
+      "size": 1139
+    },
+    {
+      "rfilename": "lyrics/Palabras_-_Javier_Gomez_Bello.words.txt",
+      "size": 1134
+    },
+    {
+      "rfilename": "lyrics/Pas_que_tes_pas_-_AZUL.txt",
+      "size": 1428
+    },
+    {
+      "rfilename": "lyrics/Pas_que_tes_pas_-_AZUL.words.txt",
+      "size": 1424
+    },
+    {
+      "rfilename": "lyrics/Pluie_d'entre_deux_saisons_-_Midnight_Prefou.txt",
+      "size": 711
+    },
+    {
+      "rfilename": "lyrics/Pluie_d'entre_deux_saisons_-_Midnight_Prefou.words.txt",
+      "size": 703
+    },
+    {
+      "rfilename": "lyrics/Pure_Mids_-_The_Leader.txt",
+      "size": 486
+    },
+    {
+      "rfilename": "lyrics/Pure_Mids_-_The_Leader.words.txt",
+      "size": 481
+    },
+    {
+      "rfilename": "lyrics/Quentin_Hannappe_-_Keep_On.txt",
+      "size": 910
+    },
+    {
+      "rfilename": "lyrics/Quentin_Hannappe_-_Keep_On.words.txt",
+      "size": 904
+    },
+    {
+      "rfilename": "lyrics/Quiero_y_Puedo_-_Nacidos_de_la_Tierra.txt",
+      "size": 3239
+    },
+    {
+      "rfilename": "lyrics/Quiero_y_Puedo_-_Nacidos_de_la_Tierra.words.txt",
+      "size": 3232
+    },
+    {
+      "rfilename": "lyrics/Ridgway_-_Fire_Inside.txt",
+      "size": 1408
+    },
+    {
+      "rfilename": "lyrics/Ridgway_-_Fire_Inside.words.txt",
+      "size": 1346
+    },
+    {
+      "rfilename": "lyrics/Rxbyn_-_Bad_Side.txt",
+      "size": 1908
+    },
+    {
+      "rfilename": "lyrics/Rxbyn_-_Bad_Side.words.txt",
+      "size": 1902
+    },
+    {
+      "rfilename": "lyrics/SHANEY_23_feat._G1NA_G._x_In_den_Strassen_-_Shaney_23.txt",
+      "size": 2685
+    },
+    {
+      "rfilename": "lyrics/SHANEY_23_feat._G1NA_G._x_In_den_Strassen_-_Shaney_23.words.txt",
+      "size": 2680
+    },
+    {
+      "rfilename": "lyrics/Schnodderdodder_-_Abendblau.txt",
+      "size": 1748
+    },
+    {
+      "rfilename": "lyrics/Schnodderdodder_-_Abendblau.words.txt",
+      "size": 1741
+    },
+    {
+      "rfilename": "lyrics/Sehnsucht-Unplugged_-_REH-TORTE.txt",
+      "size": 827
+    },
+    {
+      "rfilename": "lyrics/Sehnsucht-Unplugged_-_REH-TORTE.words.txt",
+      "size": 821
+    },
+    {
+      "rfilename": "lyrics/Sin_miedo_-_Living_Camboya.txt",
+      "size": 943
+    },
+    {
+      "rfilename": "lyrics/Sin_miedo_-_Living_Camboya.words.txt",
+      "size": 935
+    },
+    {
+      "rfilename": "lyrics/Slingshot_Miracle_-_Whistler.txt",
+      "size": 899
+    },
+    {
+      "rfilename": "lyrics/Slingshot_Miracle_-_Whistler.words.txt",
+      "size": 894
+    },
+    {
+      "rfilename": "lyrics/Songwriterz_-_Back_In_Time.txt",
+      "size": 1221
+    },
+    {
+      "rfilename": "lyrics/Songwriterz_-_Back_In_Time.words.txt",
+      "size": 1215
+    },
+    {
+      "rfilename": "lyrics/Séculaire_feat._Nÿme_-_saru.txt",
+      "size": 2112
+    },
+    {
+      "rfilename": "lyrics/Séculaire_feat._Nÿme_-_saru.words.txt",
+      "size": 2107
+    },
+    {
+      "rfilename": "lyrics/Te_Recuerdo_-_Wilson_Way.txt",
+      "size": 2182
+    },
+    {
+      "rfilename": "lyrics/Te_Recuerdo_-_Wilson_Way.words.txt",
+      "size": 2171
+    },
+    {
+      "rfilename": "lyrics/The.madpix.project_-_One_Way_Street.txt",
+      "size": 920
+    },
+    {
+      "rfilename": "lyrics/The.madpix.project_-_One_Way_Street.words.txt",
+      "size": 912
+    },
+    {
+      "rfilename": "lyrics/The_Rinn_-_Voices__2017_Version_.txt",
+      "size": 1180
+    },
+    {
+      "rfilename": "lyrics/The_Rinn_-_Voices__2017_Version_.words.txt",
+      "size": 1173
+    },
+    {
+      "rfilename": "lyrics/Tom_Orlando_-_The_One__feat._Tina_G_.txt",
+      "size": 2365
+    },
+    {
+      "rfilename": "lyrics/Tom_Orlando_-_The_One__feat._Tina_G_.words.txt",
+      "size": 2355
+    },
+    {
+      "rfilename": "lyrics/Une_Vie_De_Roi_-_david.txt",
+      "size": 1767
+    },
+    {
+      "rfilename": "lyrics/Une_Vie_De_Roi_-_david.words.txt",
+      "size": 1748
+    },
+    {
+      "rfilename": "lyrics/Vente_-_Fafarulo_Calabaza.txt",
+      "size": 2498
+    },
+    {
+      "rfilename": "lyrics/Vente_-_Fafarulo_Calabaza.words.txt",
+      "size": 2475
+    },
+    {
+      "rfilename": "lyrics/Veränderung_-_doromusis.txt",
+      "size": 1185
+    },
+    {
+      "rfilename": "lyrics/Veränderung_-_doromusis.words.txt",
+      "size": 1176
+    },
+    {
+      "rfilename": "lyrics/Wordsmith_-_The_Statement.txt",
+      "size": 2803
+    },
+    {
+      "rfilename": "lyrics/Wordsmith_-_The_Statement.words.txt",
+      "size": 2797
+    },
+    {
+      "rfilename": "lyrics/Yuanan_-_Miedo_-_Yuanan.txt",
+      "size": 1401
+    },
+    {
+      "rfilename": "lyrics/Yuanan_-_Miedo_-_Yuanan.words.txt",
+      "size": 1401
+    },
+    {
+      "rfilename": "lyrics/de_bonne_humeur_-_Le_Nez_Tordu.txt",
+      "size": 1435
+    },
+    {
+      "rfilename": "lyrics/de_bonne_humeur_-_Le_Nez_Tordu.words.txt",
+      "size": 1429
+    },
+    {
+      "rfilename": "lyrics/dich_gehen_zu_sehn._-_Wingenbach_Frank.txt",
+      "size": 873
+    },
+    {
+      "rfilename": "lyrics/dich_gehen_zu_sehn._-_Wingenbach_Frank.words.txt",
+      "size": 867
+    },
+    {
+      "rfilename": "lyrics/l'abandon_-_flo.txt",
+      "size": 1784
+    },
+    {
+      "rfilename": "lyrics/l'abandon_-_flo.words.txt",
+      "size": 1774
+    },
+    {
+      "rfilename": "lyrics/te_amo_-_fabios_la_nueva_expresion_de_la_cancion.txt",
+      "size": 886
+    },
+    {
+      "rfilename": "lyrics/te_amo_-_fabios_la_nueva_expresion_de_la_cancion.words.txt",
+      "size": 879
+    },
+    {
+      "rfilename": "lyrics/¡Óyeme_tiburón!_-_Corrientes.txt",
+      "size": 1004
+    },
+    {
+      "rfilename": "lyrics/¡Óyeme_tiburón!_-_Corrientes.words.txt",
+      "size": 985
+    },
+    {
+      "rfilename": "metadata.jsonl",
+      "size": 2093216
+    },
+    {
+      "rfilename": "mp3/10._Disparan_-_criatura.mp3",
+      "size": 45
+    },
+    {
+      "rfilename": "mp3/1_Freak_-_Automatisch_Gekommen.mp3",
+      "size": 52
+    },
+    {
+      "rfilename": "mp3/Avercage_-_Embers.mp3",
+      "size": 39
+    },
+    {
+      "rfilename": "mp3/Baila_-_Alfonso_Lugo.mp3",
+      "size": 42
+    },
+    {
+      "rfilename": "mp3/Besando_Sapos_-_Dream_Tabu.mp3",
+      "size": 48
+    },
+    {
+      "rfilename": "mp3/Bitte_beweg_dich_nicht_-_Bukto.mp3",
+      "size": 52
+    },
+    {
+      "rfilename": "mp3/Burn_Out_Man_-_Abendblau.mp3",
+      "size": 46
+    },
+    {
+      "rfilename": "mp3/CHRISTMAS_AVEC_TOI_-_imfreshyourepretty.mp3",
+      "size": 61
+    },
+    {
+      "rfilename": "mp3/CLUB_DESTINO__-_Pensando_en_ti_-_CLUB_DESTINO.mp3",
+      "size": 67
+    },
+    {
+      "rfilename": "mp3/Cafe_Jenseitz_Bebelstraße_-_kangaroo.musique.mp3",
+      "size": 67
+    },
+    {
+      "rfilename": "mp3/Capotes_à_un_Franc_-_elmanu.mp3",
+      "size": 50
+    },
+    {
+      "rfilename": "mp3/Caralibro_-_Vagos_Permanentes.mp3",
+      "size": 51
+    },
+    {
+      "rfilename": "mp3/Color_Out_-_Falling_Star.mp3",
+      "size": 46
+    },
+    {
+      "rfilename": "mp3/Confession_-_Quesabe.mp3",
+      "size": 42
+    },
+    {
+      "rfilename": "mp3/Cortez_-_Feel__Stripped_.mp3",
+      "size": 46
+    },
+    {
+      "rfilename": "mp3/Culture_&_Co._-_cool.cavemen.mp3",
+      "size": 50
+    },
+    {
+      "rfilename": "mp3/DON_VALDES_-_Tu_sais_Man.mp3",
+      "size": 46
+    },
+    {
+      "rfilename": "mp3/Da_wurdest_du_geboren_-_Alice_Tlustos_.mp3",
+      "size": 60
+    },
+    {
+      "rfilename": "mp3/Der_Baum_-_Dienstag_is_Damensauna_(2).mp3",
+      "size": 59
+    },
+    {
+      "rfilename": "mp3/Der_Musiker_-_d-music.mp3",
+      "size": 43
+    },
+    {
+      "rfilename": "mp3/Die_Revolution_gehört_Dir!_-_partysahnen.mp3",
+      "size": 63
+    },
+    {
+      "rfilename": "mp3/Diosa_de_la_noche_-_Brunela_Crochenci.mp3",
+      "size": 59
+    },
+    {
+      "rfilename": "mp3/Drei_Nüsse_-_patrouille.mp3",
+      "size": 46
+    },
+    {
+      "rfilename": "mp3/En_liberté_-_tom.leyak.mp3",
+      "size": 45
+    },
+    {
+      "rfilename": "mp3/Esencia_-_NandoMalo_.mp3",
+      "size": 42
+    },
+    {
+      "rfilename": "mp3/Explosive_Ear_Candy_-_Like_The_Sun.mp3",
+      "size": 56
+    },
+    {
+      "rfilename": "mp3/Fantasma_-_Los_Rombos.mp3",
+      "size": 43
+    },
+    {
+      "rfilename": "mp3/Freifliegen_-_durch.dick.und.duenn.mp3",
+      "size": 56
+    },
+    {
+      "rfilename": "mp3/Fußabdrücke_-_Andreas_Jachmann.mp3",
+      "size": 54
+    },
+    {
+      "rfilename": "mp3/Guayeteo_-_JhoyKing.mp3",
+      "size": 41
+    },
+    {
+      "rfilename": "mp3/HILA_-_Give_Me_the_Same.mp3",
+      "size": 45
+    },
+    {
+      "rfilename": "mp3/Háblame_-_(Talk_to_me)_-_Brunela_Crochenci.mp3",
+      "size": 65
+    },
+    {
+      "rfilename": "mp3/Ich_kann_dich_nicht_vergessen_-_Wingenbach_Frank.mp3",
+      "size": 70
+    },
+    {
+      "rfilename": "mp3/Intentando_Destacar_-_Sundayers_.mp3",
+      "size": 54
+    },
+    {
+      "rfilename": "mp3/Intro_[Pulsschlag]_-_Zeugen_der_Leere_(2).mp3",
+      "size": 63
+    },
+    {
+      "rfilename": "mp3/JASON_MILLER_-_CROWD_PLEASER.mp3",
+      "size": 50
+    },
+    {
+      "rfilename": "mp3/Keine_Lust_-_Jonny_M.mp3",
+      "size": 42
+    },
+    {
+      "rfilename": "mp3/Kinematic_-_Peyote.mp3",
+      "size": 40
+    },
+    {
+      "rfilename": "mp3/LUNABLIND_-_Vision__Radio_Edit_.mp3",
+      "size": 53
+    },
+    {
+      "rfilename": "mp3/La_rumba_del_coronavirus_-_Rich_Don_Jeri.mp3",
+      "size": 62
+    },
+    {
+      "rfilename": "mp3/Le_musée_d'air_contemporain_-_KPTN.mp3",
+      "size": 57
+    },
+    {
+      "rfilename": "mp3/Le_royaume_des_glous_glous_-_Raoul_de_QSM.mp3",
+      "size": 63
+    },
+    {
+      "rfilename": "mp3/Les_files_d'attente_-_Law'.mp3",
+      "size": 48
+    },
+    {
+      "rfilename": "mp3/Libre_by_CybeR_AttaCK_-_CyberAttacK.mp3",
+      "size": 57
+    },
+    {
+      "rfilename": "mp3/Lower_Loveday_-_Is_It_Right_.mp3",
+      "size": 50
+    },
+    {
+      "rfilename": "mp3/Mes_Larmes_-_kobzx2z.mp3",
+      "size": 42
+    },
+    {
+      "rfilename": "mp3/Moon_I_Mean_-_Wrong_Concept.mp3",
+      "size": 49
+    },
+    {
+      "rfilename": "mp3/Musik_-_Heiko.mp3",
+      "size": 35
+    },
+    {
+      "rfilename": "mp3/Mère_nature_-_Law'.mp3",
+      "size": 41
+    },
+    {
+      "rfilename": "mp3/POIGNEE_DE_MAIN_-_Cabbac.mp3",
+      "size": 46
+    },
+    {
+      "rfilename": "mp3/Palabras_-_Javier_Gomez_Bello.mp3",
+      "size": 51
+    },
+    {
+      "rfilename": "mp3/Pas_que_tes_pas_-_AZUL.mp3",
+      "size": 44
+    },
+    {
+      "rfilename": "mp3/Pluie_d'entre_deux_saisons_-_Midnight_Prefou.mp3",
+      "size": 66
+    },
+    {
+      "rfilename": "mp3/Pure_Mids_-_The_Leader.mp3",
+      "size": 44
+    },
+    {
+      "rfilename": "mp3/Quentin_Hannappe_-_Keep_On.mp3",
+      "size": 48
+    },
+    {
+      "rfilename": "mp3/Quiero_y_Puedo_-_Nacidos_de_la_Tierra.mp3",
+      "size": 59
+    },
+    {
+      "rfilename": "mp3/Ridgway_-_Fire_Inside.mp3",
+      "size": 43
+    },
+    {
+      "rfilename": "mp3/Rxbyn_-_Bad_Side.mp3",
+      "size": 38
+    },
+    {
+      "rfilename": "mp3/SHANEY_23_feat._G1NA_G._x_In_den_Strassen_-_Shaney_23.mp3",
+      "size": 75
+    },
+    {
+      "rfilename": "mp3/Schnodderdodder_-_Abendblau.mp3",
+      "size": 49
+    },
+    {
+      "rfilename": "mp3/Sehnsucht-Unplugged_-_REH-TORTE.mp3",
+      "size": 53
+    },
+    {
+      "rfilename": "mp3/Sin_miedo_-_Living_Camboya.mp3",
+      "size": 48
+    },
+    {
+      "rfilename": "mp3/Slingshot_Miracle_-_Whistler.mp3",
+      "size": 50
+    },
+    {
+      "rfilename": "mp3/Songwriterz_-_Back_In_Time.mp3",
+      "size": 48
+    },
+    {
+      "rfilename": "mp3/Séculaire_feat._Nÿme_-_saru.mp3",
+      "size": 51
+    },
+    {
+      "rfilename": "mp3/Te_Recuerdo_-_Wilson_Way.mp3",
+      "size": 46
+    },
+    {
+      "rfilename": "mp3/The.madpix.project_-_One_Way_Street.mp3",
+      "size": 57
+    },
+    {
+      "rfilename": "mp3/The_Rinn_-_Voices__2017_Version_.mp3",
+      "size": 54
+    },
+    {
+      "rfilename": "mp3/Tom_Orlando_-_The_One__feat._Tina_G_.mp3",
+      "size": 58
+    },
+    {
+      "rfilename": "mp3/Une_Vie_De_Roi_-_david.mp3",
+      "size": 44
+    },
+    {
+      "rfilename": "mp3/Vente_-_Fafarulo_Calabaza.mp3",
+      "size": 47
+    },
+    {
+      "rfilename": "mp3/Veränderung_-_doromusis.mp3",
+      "size": 46
+    },
+    {
+      "rfilename": "mp3/Wordsmith_-_The_Statement.mp3",
+      "size": 47
+    },
+    {
+      "rfilename": "mp3/Yuanan_-_Miedo_-_Yuanan.mp3",
+      "size": 45
+    },
+    {
+      "rfilename": "mp3/de_bonne_humeur_-_Le_Nez_Tordu.mp3",
+      "size": 52
+    },
+    {
+      "rfilename": "mp3/dich_gehen_zu_sehn._-_Wingenbach_Frank.mp3",
+      "size": 60
+    },
+    {
+      "rfilename": "mp3/l'abandon_-_flo.mp3",
+      "size": 37
+    },
+    {
+      "rfilename": "mp3/te_amo_-_fabios_la_nueva_expresion_de_la_cancion.mp3",
+      "size": 70
+    },
+    {
+      "rfilename": "mp3/¡Óyeme_tiburón!_-_Corrientes.mp3",
+      "size": 53
+    },
+    {
+      "rfilename": "plots/genre_distribution.pdf",
+      "size": 17321
+    },
+    {
+      "rfilename": "plots/plot_genre_overview.py",
+      "size": 891
+    },
+    {
+      "rfilename": "requirements.txt",
+      "size": 81
+    },
+    {
+      "rfilename": "subsets/de/metadata.jsonl",
+      "size": 511070
+    },
+    {
+      "rfilename": "subsets/de/mp3/1_Freak_-_Automatisch_Gekommen.mp3",
+      "size": 4430336,
+      "lfs": {
+        "sha256": "824329ad684061e7e61f59adbcad01275c7b91338fca360e869efe87b7d0ddff",
+        "size": 4430336,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Bitte_beweg_dich_nicht_-_Bukto.mp3",
+      "size": 6569472,
+      "lfs": {
+        "sha256": "555c5d8707daf3816f06d09c674fde0d9a43f26183bec066b0eb3f16202d92b6",
+        "size": 6569472,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Burn_Out_Man_-_Abendblau.mp3",
+      "size": 5742123,
+      "lfs": {
+        "sha256": "13cc00ff910c701d49bff733d0849b22df78d76d9ffbf5a51c8dce9310152b5b",
+        "size": 5742123,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Cafe_Jenseitz_Bebelstraße_-_kangaroo.musique.mp3",
+      "size": 6185624,
+      "lfs": {
+        "sha256": "352d3724e8be8d4c2566490f19ab58844f81e179a160bddd0cc40528d9d3b897",
+        "size": 6185624,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Da_wurdest_du_geboren_-_Alice_Tlustos_.mp3",
+      "size": 5006011,
+      "lfs": {
+        "sha256": "edb3e072616e2569b6692dc6d667ff2c18111748e62fd6bc87b037f011976a33",
+        "size": 5006011,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Der_Baum_-_Dienstag_is_Damensauna_(2).mp3",
+      "size": 4234240,
+      "lfs": {
+        "sha256": "697203ff70ffa54972ffe2b592065543fb7c6b694dfee772fe033ab3ed58db3c",
+        "size": 4234240,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Der_Musiker_-_d-music.mp3",
+      "size": 6653470,
+      "lfs": {
+        "sha256": "69e8f481e22d8366ed8282784995ea82bd6512fb8a60b5ed4a6397d9cc79ff1b",
+        "size": 6653470,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Die_Revolution_gehört_Dir!_-_partysahnen.mp3",
+      "size": 4249133,
+      "lfs": {
+        "sha256": "aa537951fe01de596c8378aa498504bf1f927f68138c4911f53b2c3a8c62bfa2",
+        "size": 4249133,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Drei_Nüsse_-_patrouille.mp3",
+      "size": 6388347,
+      "lfs": {
+        "sha256": "4fa225cad8a4a35078c4532751453160890346804ca125bc4b2efd0206627c09",
+        "size": 6388347,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Freifliegen_-_durch.dick.und.duenn.mp3",
+      "size": 6141339,
+      "lfs": {
+        "sha256": "19e039e1fa78e0c6c7934bb5e43d011db05a04a63e3c0dae0d2c952664b0fafb",
+        "size": 6141339,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Fußabdrücke_-_Andreas_Jachmann.mp3",
+      "size": 5830656,
+      "lfs": {
+        "sha256": "a5f9007c2d5e2667747ae9d4daef6db741ac023acc84e75852f6a7f51ea6fa51",
+        "size": 5830656,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Ich_kann_dich_nicht_vergessen_-_Wingenbach_Frank.mp3",
+      "size": 6401536,
+      "lfs": {
+        "sha256": "c79c9036bee5d2d73cd14bfad1d44d236fb21b390bbd554a0cc249b9a3b91335",
+        "size": 6401536,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Intro_[Pulsschlag]_-_Zeugen_der_Leere_(2).mp3",
+      "size": 4581376,
+      "lfs": {
+        "sha256": "b4e6d17953606345eb757ab9f7c5c6fff7fc96054c20776ca573a536209ac5eb",
+        "size": 4581376,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Keine_Lust_-_Jonny_M.mp3",
+      "size": 5662720,
+      "lfs": {
+        "sha256": "a85956eab43ce002b2fc228471a6147eb400201c329eea076ef6df411582a92d",
+        "size": 5662720,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Musik_-_Heiko.mp3",
+      "size": 5829632,
+      "lfs": {
+        "sha256": "1a7ae375ade5e7b37148d6194dc773ab0b0d20688f8e2ba4617a2398d75f517a",
+        "size": 5829632,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/SHANEY_23_feat._G1NA_G._x_In_den_Strassen_-_Shaney_23.mp3",
+      "size": 4794880,
+      "lfs": {
+        "sha256": "11490d4859d8c424150f72a2ede788ddb274a149be601316c6caf1c4829c0b69",
+        "size": 4794880,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Schnodderdodder_-_Abendblau.mp3",
+      "size": 4635523,
+      "lfs": {
+        "sha256": "c54ee2bd1a8013f846b4c37744a37ce3113ff096520edf515d3a0334eaa75700",
+        "size": 4635523,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Sehnsucht-Unplugged_-_REH-TORTE.mp3",
+      "size": 6187426,
+      "lfs": {
+        "sha256": "e8c224641699e442c76ca2a625e88ff2ee75c3427afabe80eb9dd25b211938af",
+        "size": 6187426,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/Veränderung_-_doromusis.mp3",
+      "size": 3868515,
+      "lfs": {
+        "sha256": "a45298397ce789a9c6cdcc19974630abd75d96a097dc91026526e369696efbd3",
+        "size": 3868515,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/de/mp3/dich_gehen_zu_sehn._-_Wingenbach_Frank.mp3",
+      "size": 4539821,
+      "lfs": {
+        "sha256": "fa0f2a61aa10869a350022fac28e385347ec83bc65052fff401358d903b2efd8",
+        "size": 4539821,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/metadata.jsonl",
+      "size": 539767
+    },
+    {
+      "rfilename": "subsets/en/mp3/Avercage_-_Embers.mp3",
+      "size": 5747200,
+      "lfs": {
+        "sha256": "82da58ddd265f00cc8c6cb137574a48e9512623814f74bdfdaded30a51ffe4eb",
+        "size": 5747200,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Color_Out_-_Falling_Star.mp3",
+      "size": 5631488,
+      "lfs": {
+        "sha256": "329370ace77af31c2f4174a25c2c1125c869cf087e8c0c51c982ddef04028321",
+        "size": 5631488,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Cortez_-_Feel__Stripped_.mp3",
+      "size": 5947904,
+      "lfs": {
+        "sha256": "beefa48e4520bb290e739faa7c0a91e4e7296fb239577966b2129934ccf86b31",
+        "size": 5947904,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Explosive_Ear_Candy_-_Like_The_Sun.mp3",
+      "size": 4631552,
+      "lfs": {
+        "sha256": "2172a564b8a695d566435344da37c18e37bae5da3a7ac6f5c9347288dfaa22f6",
+        "size": 4631552,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/HILA_-_Give_Me_the_Same.mp3",
+      "size": 5521408,
+      "lfs": {
+        "sha256": "ebef56766822631b51bada37e403ddcf9ef08d9a902e74b5ec635f7589537c1c",
+        "size": 5521408,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/JASON_MILLER_-_CROWD_PLEASER.mp3",
+      "size": 4212755,
+      "lfs": {
+        "sha256": "dcb3a02dd11827dab6d94da5f20091321288038cd533c7e25f0a0c6b353a9ad5",
+        "size": 4212755,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Kinematic_-_Peyote.mp3",
+      "size": 4614656,
+      "lfs": {
+        "sha256": "9a675e89bb3b4882a38c0571475eff6917db4bc1d96ec19e3e910995741ffe99",
+        "size": 4614656,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/LUNABLIND_-_Vision__Radio_Edit_.mp3",
+      "size": 5052009,
+      "lfs": {
+        "sha256": "bbf602cca363f7055e36ab254b97b754518a680596b0d8502d1a2d11308423a2",
+        "size": 5052009,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Lower_Loveday_-_Is_It_Right_.mp3",
+      "size": 4521984,
+      "lfs": {
+        "sha256": "84e344829620711e39f9c189f15671f7ffd184946cf03e269c23c6061c05e1eb",
+        "size": 4521984,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Moon_I_Mean_-_Wrong_Concept.mp3",
+      "size": 5272637,
+      "lfs": {
+        "sha256": "fcd934d27f95c573d2e7d448d627ade1ade4b15667693b99b7e34b455332c9ac",
+        "size": 5272637,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Pure_Mids_-_The_Leader.mp3",
+      "size": 5866496,
+      "lfs": {
+        "sha256": "8a9a09fe45f8ed9dc55432722190d7a2cad21f869c14f141b507f98aa204cae9",
+        "size": 5866496,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Quentin_Hannappe_-_Keep_On.mp3",
+      "size": 4340736,
+      "lfs": {
+        "sha256": "80281dbb9a9c311222fa3da80f0765bff8efee46758ba3ab5238b487a16b28af",
+        "size": 4340736,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Ridgway_-_Fire_Inside.mp3",
+      "size": 7192576,
+      "lfs": {
+        "sha256": "9d51450a081eb62b1d5149ff5199eb5912ba258e51709a459914da121b3dab3e",
+        "size": 7192576,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Rxbyn_-_Bad_Side.mp3",
+      "size": 5672448,
+      "lfs": {
+        "sha256": "24090af9ca4886bb0551f7c1896c249af3311cce1c585092054ed5c428834d44",
+        "size": 5672448,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Slingshot_Miracle_-_Whistler.mp3",
+      "size": 5757299,
+      "lfs": {
+        "sha256": "ba61876b9680783d6cb75614835645e62918ff162688fc5bbd1d1075f41809b7",
+        "size": 5757299,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Songwriterz_-_Back_In_Time.mp3",
+      "size": 4776960,
+      "lfs": {
+        "sha256": "bcfeb4d28b618b7b25c2567b0465dee01b3bd4d2e4034dcacdb88804162d3f87",
+        "size": 4776960,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/The.madpix.project_-_One_Way_Street.mp3",
+      "size": 4257792,
+      "lfs": {
+        "sha256": "380d1f7721374359c300f992f35f2aa44f9c68552d351a4671426accc77779d9",
+        "size": 4257792,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/The_Rinn_-_Voices__2017_Version_.mp3",
+      "size": 5936640,
+      "lfs": {
+        "sha256": "5c1db42eb4d71604d7f5f668a876193103596e1fe64a069ece0d0eea031750d8",
+        "size": 5936640,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Tom_Orlando_-_The_One__feat._Tina_G_.mp3",
+      "size": 5675008,
+      "lfs": {
+        "sha256": "b5bbad56cf1f40dc36556b1f6bfa414a6c5fba6bd48058486c7600c25fb01a7d",
+        "size": 5675008,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/en/mp3/Wordsmith_-_The_Statement.mp3",
+      "size": 4473856,
+      "lfs": {
+        "sha256": "c7da05309e6eb613601b427a019cd54d157df7ce93bea0924bdef906b5d99cee",
+        "size": 4473856,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/metadata.jsonl",
+      "size": 510769
+    },
+    {
+      "rfilename": "subsets/es/mp3/10._Disparan_-_criatura.mp3",
+      "size": 4460544,
+      "lfs": {
+        "sha256": "21e4f3285d87dbaaae69bfb5f9d896f002fcefa772d53114ce60e5221f23d7f6",
+        "size": 4460544,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Baila_-_Alfonso_Lugo.mp3",
+      "size": 5093376,
+      "lfs": {
+        "sha256": "f930b938ed2f2107d7b281695c3c74d3d6b71d1a3cc5e8512ec240bfeba882c4",
+        "size": 5093376,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Besando_Sapos_-_Dream_Tabu.mp3",
+      "size": 5709312,
+      "lfs": {
+        "sha256": "73f6159e08b8de4f74f82dcc5d94f9ad9752ca63607c05a537a7250aae15a47f",
+        "size": 5709312,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/CLUB_DESTINO__-_Pensando_en_ti_-_CLUB_DESTINO.mp3",
+      "size": 5533662,
+      "lfs": {
+        "sha256": "7be40080e5655d63eaa8ab987f1e1be358575ff33678452ceafbebfa49159cb0",
+        "size": 5533662,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Caralibro_-_Vagos_Permanentes.mp3",
+      "size": 7708596,
+      "lfs": {
+        "sha256": "d84e5f9628ba0cb8eba7d50889ad7cab48cd182f37b257890b0cd888fef9706b",
+        "size": 7708596,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Diosa_de_la_noche_-_Brunela_Crochenci.mp3",
+      "size": 5191168,
+      "lfs": {
+        "sha256": "5e7b8a5ba50dc4fe8be21867f1de46cb553283dca32eaa7ee929cd9e9d3c5dbd",
+        "size": 5191168,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Esencia_-_NandoMalo_.mp3",
+      "size": 6230528,
+      "lfs": {
+        "sha256": "a479f9a089b64057ee48488154b22b349fd557bc8b4afa2dff27b3ca03caedc8",
+        "size": 6230528,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Fantasma_-_Los_Rombos.mp3",
+      "size": 3689472,
+      "lfs": {
+        "sha256": "75449de3760a1c888280e824be8b8d3499b947f28ad7716dbfa45328dbaafe39",
+        "size": 3689472,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Guayeteo_-_JhoyKing.mp3",
+      "size": 3816491,
+      "lfs": {
+        "sha256": "a01ffeaafa6f87bb7dca73555464904e159af01bc3b32b5d2bf4a336918b37f6",
+        "size": 3816491,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Háblame_-_(Talk_to_me)_-_Brunela_Crochenci.mp3",
+      "size": 4953088,
+      "lfs": {
+        "sha256": "c33415df30eb837df7847141ffa3a47bb82a82f26641ece17d81cc29a6bfe316",
+        "size": 4953088,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Intentando_Destacar_-_Sundayers_.mp3",
+      "size": 6055663,
+      "lfs": {
+        "sha256": "f5c165c6c74d0220a066f8f1b4f6919171ffd1f5a903ff6a86fb01f186276534",
+        "size": 6055663,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/La_rumba_del_coronavirus_-_Rich_Don_Jeri.mp3",
+      "size": 4611072,
+      "lfs": {
+        "sha256": "4a3edfa87e8ca94ec7da7492ef092281c40aef768e68edc97a2780e1bae26f06",
+        "size": 4611072,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Palabras_-_Javier_Gomez_Bello.mp3",
+      "size": 5695488,
+      "lfs": {
+        "sha256": "169b1b85a676395c096fcbfb7df4fc4f36789f0732ae26183cc2a0621dee7932",
+        "size": 5695488,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Quiero_y_Puedo_-_Nacidos_de_la_Tierra.mp3",
+      "size": 6298112,
+      "lfs": {
+        "sha256": "44f834a48e760492b38c44bc268868bb24e3fa0bf25528701aff998c3e42d340",
+        "size": 6298112,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Sin_miedo_-_Living_Camboya.mp3",
+      "size": 5713920,
+      "lfs": {
+        "sha256": "72d59c711b8555e784b43befbc0d84f1fe47e41e1fcf6c63b42fa616d0a64a8c",
+        "size": 5713920,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Te_Recuerdo_-_Wilson_Way.mp3",
+      "size": 4286464,
+      "lfs": {
+        "sha256": "eb49f46d9a72091c1bdd441a6597dd8e0271aa18fb7b629964cdecf83689e0f3",
+        "size": 4286464,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Vente_-_Fafarulo_Calabaza.mp3",
+      "size": 7358976,
+      "lfs": {
+        "sha256": "ec843252c517b2f36444eaacebf583e563ddb327484aa2a01293a56a7d639d14",
+        "size": 7358976,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/Yuanan_-_Miedo_-_Yuanan.mp3",
+      "size": 4041776,
+      "lfs": {
+        "sha256": "d51f9a38586fb6256fd6c88e68580ffe256c2b27a375796efbbc60bf15419034",
+        "size": 4041776,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/te_amo_-_fabios_la_nueva_expresion_de_la_cancion.mp3",
+      "size": 3946659,
+      "lfs": {
+        "sha256": "b63f0211ff46f2558aaf0b04cb847946e07dca4270653cd80d9fc99813e14d77",
+        "size": 3946659,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/es/mp3/¡Óyeme_tiburón!_-_Corrientes.mp3",
+      "size": 4600065,
+      "lfs": {
+        "sha256": "58393736cb801bbbba83e2c9f8c2d61a6dd6ece73aea3c465cb022f92fb2a88c",
+        "size": 4600065,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/metadata.jsonl",
+      "size": 530583
+    },
+    {
+      "rfilename": "subsets/fr/mp3/CHRISTMAS_AVEC_TOI_-_imfreshyourepretty.mp3",
+      "size": 6289920,
+      "lfs": {
+        "sha256": "618f9ce69e7703e5f0574c754f20b9899f602afd5792d832876d12b995d96fa7",
+        "size": 6289920,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Capotes_à_un_Franc_-_elmanu.mp3",
+      "size": 4299282,
+      "lfs": {
+        "sha256": "ca14856fd172175a2eac1da60e4ae0ef1dca60cdc4a831aabe9b3d3c68d467bc",
+        "size": 4299282,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Confession_-_Quesabe.mp3",
+      "size": 3629568,
+      "lfs": {
+        "sha256": "e883d967a43cc57d4800405c60903c79b0c5116462a01113f0863b93da99108d",
+        "size": 3629568,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Culture_&_Co._-_cool.cavemen.mp3",
+      "size": 5802369,
+      "lfs": {
+        "sha256": "3c4381da93a7931a52ed2a0703edbd15cbb27d3e2c4c55a292578668e4ac6452",
+        "size": 5802369,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/DON_VALDES_-_Tu_sais_Man.mp3",
+      "size": 5060045,
+      "lfs": {
+        "sha256": "3a883da5c11807286351b0f75e45101512fba3a2bbb83ce7e71482c5cfbd77d3",
+        "size": 5060045,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/En_liberté_-_tom.leyak.mp3",
+      "size": 4777758,
+      "lfs": {
+        "sha256": "3755e7528ed04b12821ad985d4363001567e3332389584db4890be7a993f519d",
+        "size": 4777758,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Le_musée_d'air_contemporain_-_KPTN.mp3",
+      "size": 4502016,
+      "lfs": {
+        "sha256": "b1ae1344f2175ae6ac557b12e13fa0588a2f0b8e306d44c33817a0cad074c9fd",
+        "size": 4502016,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Le_royaume_des_glous_glous_-_Raoul_de_QSM.mp3",
+      "size": 3902464,
+      "lfs": {
+        "sha256": "e47691e8e06c2d6d99acacea80914c5a426b99b91eedefc85411032b183ec79c",
+        "size": 3902464,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Les_files_d'attente_-_Law'.mp3",
+      "size": 4771127,
+      "lfs": {
+        "sha256": "cd9a4427916613dcf843f7c5a8dd30d4b4a239c2519aeed6eeceb5ebaed439fa",
+        "size": 4771127,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Libre_by_CybeR_AttaCK_-_CyberAttacK.mp3",
+      "size": 5146112,
+      "lfs": {
+        "sha256": "70604fd7244fa10f682a747b09af76bd80eaf71219dca5da31a7df07b6fb55b7",
+        "size": 5146112,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Mes_Larmes_-_kobzx2z.mp3",
+      "size": 3591680,
+      "lfs": {
+        "sha256": "1f859ea736ab1441519db9b13c678dc7daae398d4321cb08ad5cd143d0076f15",
+        "size": 3591680,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Mère_nature_-_Law'.mp3",
+      "size": 5970199,
+      "lfs": {
+        "sha256": "6ecdd11c9405e24a3340aaa97e3bfa6a05470a2a1c9ed34fe8e7e56f50d05a51",
+        "size": 5970199,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/POIGNEE_DE_MAIN_-_Cabbac.mp3",
+      "size": 4920832,
+      "lfs": {
+        "sha256": "52e5d222730025734a40dcca67ffd71704e4b999ae3fc479d146f7183387d76c",
+        "size": 4920832,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Pas_que_tes_pas_-_AZUL.mp3",
+      "size": 5177856,
+      "lfs": {
+        "sha256": "b9bc3c76bc608b357e19b1bca48855bc3ca7ec53e9e91182796151a2bb0f6666",
+        "size": 5177856,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Pluie_d'entre_deux_saisons_-_Midnight_Prefou.mp3",
+      "size": 4459520,
+      "lfs": {
+        "sha256": "e87d6c3c530bf01b8517f7fd8b95b2a590589107aa9a0e0fef023254fd763675",
+        "size": 4459520,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Séculaire_feat._Nÿme_-_saru.mp3",
+      "size": 3728384,
+      "lfs": {
+        "sha256": "5430fecd37ee3cf84b3baa6183a5f4605693d40319286a6fd8249a7efb9d7b92",
+        "size": 3728384,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/Une_Vie_De_Roi_-_david.mp3",
+      "size": 6317568,
+      "lfs": {
+        "sha256": "5fdba4d17deb5611720d9d1b5549dae2251449d127c1fcc9a48ccf023b1a9901",
+        "size": 6317568,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/de_bonne_humeur_-_Le_Nez_Tordu.mp3",
+      "size": 4089336,
+      "lfs": {
+        "sha256": "6ac043b00c663a6bffdf491f4c892e78a63e2db6f4d99c3eb67bb95cdac1c5a2",
+        "size": 4089336,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "subsets/fr/mp3/l'abandon_-_flo.mp3",
+      "size": 4821573,
+      "lfs": {
+        "sha256": "425298cdc78b4ab51361e5a1f79db50279ca960d2adb3f3e5bb7b8a32b7f8c4e",
+        "size": 4821573,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "vocab/french.characters",
+      "size": 281
+    },
+    {
+      "rfilename": "vocab/german.characters",
+      "size": 251
+    },
+    {
+      "rfilename": "vocab/international.characters",
+      "size": 510
+    },
+    {
+      "rfilename": "vocab/spanish.characters",
+      "size": 244
+    }
+  ]
+}

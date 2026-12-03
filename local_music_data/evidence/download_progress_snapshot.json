@@ -1,0 +1,11 @@
+{
+  "observed_date": "2026-12-03",
+  "process_pid": 137286,
+  "process_alive": true,
+  "full_snapshot_complete": false,
+  "completed_mp3_at_observation": 351,
+  "completed_mp3_bytes": 769127551,
+  "metadata_records_extracted_from_source_git": 8117,
+  "local_download_dir": "full/music-arena",
+  "note": "This is a progress snapshot, not the final downloader summary."
+}

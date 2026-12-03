@@ -1,0 +1,134 @@
+{
+  "dataset": "music-arena/music-arena-dataset",
+  "revision": "4dbe538410a1c14eb65270839c6fcd150c65c9fe",
+  "observed_date": "2026-12-03",
+  "metadata_files": 8117,
+  "released_mp3_files": 13090,
+  "released_audio_bytes": 25183127391,
+  "unique_audio_sha256": 13090,
+  "unresolved_audio_paths": [],
+  "withheld_audio_rows": 3144,
+  "by_model": {
+    "acestep": {
+      "unique_audio": 347,
+      "hours": 3.329,
+      "with_lyrics_noninstrumental": 344,
+      "with_lyrics_hours": 3.304,
+      "with_lyrics_60s_plus": 4,
+      "with_lyrics_60s_hours": 0.467
+    },
+    "riffusion-fuzz-1-1": {
+      "unique_audio": 1261,
+      "hours": 64.495,
+      "with_lyrics_noninstrumental": 631,
+      "with_lyrics_hours": 34.318,
+      "with_lyrics_60s_plus": 627,
+      "with_lyrics_60s_hours": 34.283
+    },
+    "preview-jerboa": {
+      "unique_audio": 127,
+      "hours": 6.996,
+      "with_lyrics_noninstrumental": 127,
+      "with_lyrics_hours": 6.996,
+      "with_lyrics_60s_plus": 127,
+      "with_lyrics_60s_hours": 6.996
+    },
+    "preview-ocelot": {
+      "unique_audio": 134,
+      "hours": 7.292,
+      "with_lyrics_noninstrumental": 134,
+      "with_lyrics_hours": 7.292,
+      "with_lyrics_60s_plus": 134,
+      "with_lyrics_60s_hours": 7.292
+    },
+    "musicgen-small": {
+      "unique_audio": 726,
+      "hours": 6.036,
+      "with_lyrics_noninstrumental": 0,
+      "with_lyrics_hours": 0,
+      "with_lyrics_60s_plus": 0,
+      "with_lyrics_60s_hours": 0
+    },
+    "magenta-rt-large": {
+      "unique_audio": 1352,
+      "hours": 7.677,
+      "with_lyrics_noninstrumental": 0,
+      "with_lyrics_hours": 0,
+      "with_lyrics_60s_plus": 0,
+      "with_lyrics_60s_hours": 0
+    },
+    "riffusion-fuzz-1-0": {
+      "unique_audio": 863,
+      "hours": 45.295,
+      "with_lyrics_noninstrumental": 487,
+      "with_lyrics_hours": 26.561,
+      "with_lyrics_60s_plus": 485,
+      "with_lyrics_60s_hours": 26.539
+    },
+    "sonauto-v2-2": {
+      "unique_audio": 2100,
+      "hours": 54.6,
+      "with_lyrics_noninstrumental": 992,
+      "with_lyrics_hours": 25.718,
+      "with_lyrics_60s_plus": 965,
+      "with_lyrics_60s_hours": 25.502
+    },
+    "elevenlabs-music-v1": {
+      "unique_audio": 1267,
+      "hours": 9.292,
+      "with_lyrics_noninstrumental": 615,
+      "with_lyrics_hours": 4.844,
+      "with_lyrics_60s_plus": 28,
+      "with_lyrics_60s_hours": 1.514
+    },
+    "musicgen-medium": {
+      "unique_audio": 1051,
+      "hours": 8.718,
+      "with_lyrics_noninstrumental": 0,
+      "with_lyrics_hours": 0,
+      "with_lyrics_60s_plus": 0,
+      "with_lyrics_60s_hours": 0
+    },
+    "sonauto-v3-preview": {
+      "unique_audio": 308,
+      "hours": 11.179,
+      "with_lyrics_noninstrumental": 187,
+      "with_lyrics_hours": 6.991,
+      "with_lyrics_60s_plus": 174,
+      "with_lyrics_60s_hours": 6.882
+    },
+    "lyria-3-30s": {
+      "unique_audio": 470,
+      "hours": 3.96,
+      "with_lyrics_noninstrumental": 267,
+      "with_lyrics_hours": 2.251,
+      "with_lyrics_60s_plus": 0,
+      "with_lyrics_60s_hours": 0
+    },
+    "acestep-1.5-turbo-1.7b": {
+      "unique_audio": 1499,
+      "hours": 46.793,
+      "with_lyrics_noninstrumental": 780,
+      "with_lyrics_hours": 38.695,
+      "with_lyrics_60s_plus": 740,
+      "with_lyrics_60s_hours": 38.369
+    },
+    "lyria-3-pro-preview": {
+      "unique_audio": 1142,
+      "hours": 49.103,
+      "with_lyrics_noninstrumental": 621,
+      "with_lyrics_hours": 26.449,
+      "with_lyrics_60s_plus": 592,
+      "with_lyrics_60s_hours": 26.227
+    },
+    "magenta-rt-2-base": {
+      "unique_audio": 443,
+      "hours": 2.529,
+      "with_lyrics_noninstrumental": 0,
+      "with_lyrics_hours": 0,
+      "with_lyrics_60s_plus": 0,
+      "with_lyrics_60s_hours": 0
+    }
+  },
+  "note": "Source lyrics and is_instrumental are metadata, not independent transcription or vocal detection. Hours use source duration, not all decoded."
+}
