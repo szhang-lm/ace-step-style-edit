@@ -1,0 +1,10 @@
+{
+  "source_revision": "a3899e7add50f5c189d9fc8cd8e96b90160cd30f",
+  "scope": "full_dataset_unfiltered",
+  "songs": 70379,
+  "metadata_hours": 3385.565015659576,
+  "manifest_sha256": "f17d818c430f169af1c74402004c641d9f17a14bfa3bb608310a00399ad91200",
+  "metadata_sha256": "0aed5e6cc394fe43fb0f04535e140c9676eb69cb0f12169d654ab16846437de3",
+  "author_card_declared_songs": 69469,
+  "audio_downloaded_on_server": 0
+}

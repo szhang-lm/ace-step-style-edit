@@ -34,9 +34,21 @@ def download(record, revision, destination, model_id="Qwen/Qwen2.5-3B-Instruct")
     with urlopen(Request(url, headers=headers), timeout=90) as response:
         if offset and response.status != 206:
             offset = 0
+        response_headers = getattr(response, "headers", {})
+        length = response_headers.get("Content-Length")
+        range_header = response_headers.get("Content-Range")
+        transferred = 0
+        if range_header and not range_header.startswith(f"bytes {offset}-"):
+            raise ValueError("Unexpected response range")
         with partial.open("ab" if offset else "wb") as handle:
             while block := response.read(4 * 1024 * 1024):
                 handle.write(block)
+                transferred += len(block)
+        if length is not None and transferred != int(length):
+            raise ValueError("Incomplete HTTP transfer")
+        if range_header and "/" in range_header and range_header.split("/")[-1].isdigit():
+            if partial.stat().st_size != int(range_header.split("/")[-1]):
+                raise ValueError("Incomplete ranged download")
     if expected is not None and partial.stat().st_size != expected:
         raise ValueError(f"Incomplete model file: {name}")
     with partial.open("rb") as handle:

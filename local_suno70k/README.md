@@ -1,106 +1,120 @@
-# 本地下载曲风微调数据
+# 本地下载完整 Suno70k 数据集
 
-2026-12-03。下载的是 SongEcho 作者公开的 **Suno70k 歌曲**，无需重新生成，也不调用付费合成 API。清单包含歌曲下载链接、完整原始歌词字段和 Qwen 整理的音乐属性描述。服务器已取得并校验元数据，但两个代理访问 Suno CDN 均返回 403，**本次服务器新增歌曲音频为 0，尚未启动这批数据的训练**。
+2026-12-03 按用户要求修正：**默认下载作者公开元数据中的全部歌曲，保留完整原始标注，之后在服务器筛选训练数据。** 此说明替代上一版“先下载 192 首爵士/摇滚”的默认要求。
 
-## 下载哪一批
+## 全量范围
 
-先下载 [acquisition_pilot.json](acquisition_pilot.json) 中的 192 首候选。爵士、摇滚交替排列，前 4 首即各 2 首，方便先测试网络。
+- 全量清单：[full_manifest.jsonl](full_manifest.jsonl)，**70,379 个不同歌曲 ID 和音频链接**，没有曲风、歌词长度、语言、时长或质量过滤。
+- 同步保存作者的完整 `suno70k_metadata.jsonl`（147,125,288 字节）、`qwen2_caption_postprocess.json`（18,417,399 字节）和数据说明，逐文件校验 SHA256。原始字段不删除、不改写；源数据缺少歌词或描述的歌曲也下载，缺失留到后续处理。
+- 作者数据卡写的是 69,469 首，但本次固定版本的元数据实际有 **70,379 条，ID 全部唯一**。下载以文件实查数量为准。实查统计和哈希见 [full_dataset_summary.json](full_dataset_summary.json)。元数据总时长约 **3,385.57 小时**，不是已经通过音频质量检查的时长。
+- 原来的 [acquisition_pilot.json](acquisition_pilot.json)（192 首）和 [candidate_pool.json](candidate_pool.json)（1,262 首）仅保留为历史筛选记录；**它们都不是完整数据集，默认命令不再使用它们**。
 
-| 曲风 | 候选歌曲 | 元数据时长 | 训练 / 验证 / 测试候选 |
-|---|---:|---:|---:|
-| 爵士 | 96 | 4.86 小时 | 77 / 11 / 8 |
-| 摇滚 | 96 | 4.80 小时 | 74 / 11 / 11 |
-| 合计 | 192 | 9.66 小时 | 151 / 22 / 19 |
+作者提供的是歌曲 MP3 链接及标注，音频从 Suno CDN 下载；这里“完整”包括全部音频条目、原始元数据和描述，不额外下载视频、封面或模型权重。链接失效会逐首记录，不因失败将它从清单中删除，也不把部分成功写成全量完成。
 
-这些是**元数据初筛候选**。尚未核验实际歌词完整度、英语语言、曲风和音频质量，因此不能写成 9.66 小时高质量训练数据。描述是音乐属性列表，并非逐首人工撰写的精细描述；例如包含人声类型、钢琴/吉他/贝斯/鼓、情绪和速度词。具体 BPM、调性也可能有误，后续不会未经核验直接作为硬条件。
+## 本地下载命令
 
-初筛要求：原标签与描述一致，爵士和摇滚不冲突；是原始生成而非编辑裁剪；时长 60–240 秒；去掉方括号标签后至少 50 个英文词；描述至少 5 个属性，包含人声与乐器，并排除明显无歌词/通用占位描述。作者的原始歌词是生成输入，可能包含未实际演唱的部分，下载后还要独立转写检查。
+已有仓库先更新：
 
-完整 [candidate_pool.json](candidate_pool.json) 是 1,262 首、元数据约 63.33 小时的备选池，其中爵士 112 首/5.66 小时、摇滚 1,150 首/57.67 小时。先验收小批次，再决定扩充，不能把两类不均衡的数据直接混成“几十小时足够”。
+```bash
+git pull origin main
+```
 
-## 本地操作
-
-仓库主分支 `main`：已有仓库在根目录执行 `git pull origin main`；首次下载可执行：
+第一次获取仓库：
 
 ```bash
 git clone https://github.com/szhang-lm/ace-step-style-edit.git
 cd ace-step-style-edit
 ```
 
-Python **3.11 或以上**，无需第三方 Python 包。Windows 可将 `python` 换为 `py -3.11`，macOS/Linux 可换为 `python3`。在仓库根目录执行；`ffprobe` 和 `ffmpeg` 可选，未安装时仍可下载，解码检查留到服务器完成。
+Python **3.11 或以上**，无需第三方 Python 包、GPU 或安装 ACE。Windows 可把 `python` 换成 `py -3.11`，macOS/Linux 可换成 `python3`。以下命令均在仓库根目录执行。
 
-先试 4 首：
-
-```bash
-python local_suno70k/download_audio.py --limit 4 --workers 2
-```
-
-确认出现 `download_complete: 4` 后，下载整批并打包：
+**直接下载完整数据集：**
 
 ```bash
-python local_suno70k/download_audio.py --workers 4 --pack suno70k_pilot_192.zip
+python local_suno70k/download_audio.py --workers 8
 ```
 
-出现个别链接失效可先交回已有结果，错误类型会记录。再次执行同一命令会跳过已完整下载的文件，`.partial` 文件支持续传；打包前按 SHA256 检查文件是否被改动。
+脚本先下载并校验完整标注文件，再逐首获取全量清单中的 MP3，不需要 Suno 合成账号，不发起付费生成。默认保存到 `local_suno70k/acquired_full/`。之前的 192 首脚本和旧目录仍保留；本次使用全量目录，互不覆盖。
 
-若只需打包已经下载的文件，不再请求网络：
+建议指定空间足够的磁盘，例如 Windows：
 
 ```bash
-python local_suno70k/download_audio.py --pack-only --pack suno70k_pilot_192.zip
+python local_suno70k/download_audio.py --output D:/music_data/suno70k_full --workers 8
 ```
 
-若希望把下载放在其他磁盘：
+macOS/Linux 替换成自己的目录，例如 `--output /data/suno70k_full`。按元数据时长和假设 128–192 kbps MP3 估算，音频可能约 195–293 GB；这是容量估算，实际大小由下载文件决定。打包还需要存放 ZIP 的空间，优先下载到后续可以直接传回服务器的磁盘。
 
-```bash
-python local_suno70k/download_audio.py --output D:/music_data/suno70k --workers 4 --pack D:/music_data/suno70k_pilot_192.zip
+如果只想先验证网络，可临时加 `--limit 4`；它会下载完整标注、只获取前 4 首音频。随后执行上面的**不带 `--limit`** 命令，就会继续下载剩余全部歌曲。
+
+相同命令可反复执行：已登记且大小一致的完整文件跳过；失败文件重试；`.partial` 文件续传。临时网络错误默认额外重试 2 次，403/404 记录为失败，后续重跑仍会尝试。每完成 20 首显示一次进度。全量默认暂不逐首解码，先把文件收齐，服务器再做音频与内容筛选；如果希望本地同时全段解码，安装 ffmpeg 后加 `--decode`。
+
+若 Python 仍无法联网，可设置本地已有的 HTTP/HTTPS 代理；不要把 Cookie、登录信息或代理认证写入 Git。服务器两个代理访问 Suno CDN 都返回 403，所以本次不在服务器继续尝试全量音频下载。
+
+## 怎样确认全部下完
+
+查看输出目录中的 `acquisition_summary.json`：
+
+```json
+{
+  "dataset_total": 70379,
+  "download_complete": 70379,
+  "failed_ids": [],
+  "not_attempted": 0,
+  "full_dataset_complete": true
+}
 ```
 
-macOS/Linux 把 `D:/music_data/suno70k` 换成自己的目录即可。若本地 Python 仍无法联网，可给 Python 配置自己已有的 HTTP/HTTPS 代理；不要把 Cookie、登录凭据或代理认证提交到仓库。
+以上是**应达到的完成条件示例，不是当前已经完成的结果**。`full_dataset_complete` 为 false 表示有歌曲尚未获取成功；失败 ID 和错误记录会保留。`training_ready` 仍为 0，质量验收由服务器后续完成。
 
-只想查看或手动下载某首歌，打开清单中的 `audio_url`。所有地址形如：
+默认目录：
 
 ```text
-https://cdn1.suno.ai/<歌曲id>.mp3
-```
-
-手动下载应保留清单对应的 `<id>.mp3` 文件名，后续由服务器重新登记；自动脚本不会假定手工文件已经通过质量验收。
-
-默认文件位置：
-
-```text
-local_suno70k/acquired/
-├── audio/jazz/<id>.mp3
-├── audio/jazz/<id>.lyrics.txt
-├── audio/jazz/<id>.caption.txt
-├── audio/rock/...
+local_suno70k/acquired_full/
+├── metadata/
+│   ├── README.md
+│   ├── suno70k_metadata.jsonl
+│   └── qwen2_caption_postprocess.json
+├── audio/all/<id>.mp3
+├── audio/all/<id>.lyrics.txt
+├── audio/all/<id>.caption.txt
 ├── acquisition_log.jsonl
 ├── acquisition_summary.json
 └── audio_candidates.json
 ```
 
-`download_complete` 表示下载已正常结束；`audio_verified` 表示有 ffmpeg 时通过全段解码和时长检查；`training_ready` 仍为 false，等待服务器核验歌词和曲风。文件哈希只证明文件一致，不能证明音乐质量。
+每首保存 MP3、歌词侧文件和描述侧文件；无歌词或无对应描述的侧文件可以为空，原始标注仍完整保留。下载记录使用 UTF-8，记录歌曲 ID、路径、字节数、SHA256 和失败类型；下载校验不等于歌词或曲风质量合格。
 
-## 交回服务器与后续实验
+## 传回服务器
 
-将 ZIP 放到 `/cfs/cfs-h80qwxi5/kkszhang/song_gene_and_edit_handoff_20261202/`，把路径发给服务器上的助手。音频、ZIP、账号和模型权重不上传 GitHub。
+全量目录可直接上传到 CFS，保留 `metadata/`、`audio/` 和记录文件，然后提供目录路径。若需要 ZIP，下载完再执行：
 
-收到音频后，依次完成：
+```bash
+python local_suno70k/download_audio.py --pack-only --pack suno70k_full.zip
+```
 
-1. 核对清单和哈希、全段解码、重复音频与实际时长，按来源/歌词组保持训练、验证和测试隔离。
-2. 独立 ASR 检查实际歌词是否匹配；描述和实际曲风互相核验，去除错误属性、纯伴奏、明显截断与低质量歌曲。保留筛选原因，统计最终通过率及有效小时数。
-3. 保留 ACE 原生文字条件和歌词通路，先训练生成器 LoRA。第一版覆盖自注意力和交叉注意力，rank=8 / alpha=16，约 550 万可训练参数；加前馈层约 1,022 万参数作为后续对照。结构接入已验证，数值训练尚未进行。
-4. 初始用 4 卡、bf16、每卡 batch=1、梯度累积=4、学习率 1e-4、梯度检查点；先小批验证梯度、保存/加载及真实生成，再依据独立验证集选择步数，不沿用旧的两首歌反复训练结论。
-5. 同歌词、目标描述、种子和调用配置比较原版与微调版。分别检查目标曲风、歌词保持与旋律保持，先验证文字生成，再做未见歌曲 Cover；数据量和训练损失不能代替效果证据。
+指定了其他磁盘时，打包也要传同一个 `--output`：
 
-同一创作者、相同规范化歌词、同创作者相同标题的关系先合并再划分；这能避免已知版本泄漏，后续还需音频去重和近似歌词检查。当前测试候选为预留数据，不参与选步数或调整阈值；最终独立 Cover 测试集另行固定。
+```bash
+python local_suno70k/download_audio.py --output D:/music_data/suno70k_full --pack-only --pack D:/music_data/suno70k_full.zip
+```
 
-你之前的歌曲处理 pipeline 留待同步后复用，本次没有查找其文档或重写它。这批候选用于**文字条件的曲风生成微调**，不要求原歌与跨曲风版本强配对；音频参考条件替代文字是之后的研究。
+打包包含已成功下载的音频、全部原始元数据、全量清单与下载记录，支持大 ZIP；每首按 SHA256 检查，不纳入 `.partial` 和无关文件。即使部分链接失败也可交回现有文件，是否全量完成仍以统计文件为准。将目录或 ZIP 放到 `/cfs/cfs-h80qwxi5/kkszhang/song_gene_and_edit_handoff_20261202/` 或其他 CFS 目录，告诉服务器助手路径即可。音频、ZIP 和账号凭据不上传 GitHub。
 
-## 来源与限制
+## 服务器收到数据后
 
-- 作者数据说明：[SongEcho / Suno70k 数据卡](https://huggingface.co/datasets/lsfhuihuiff/suno70k/blob/a3899e7add50f5c189d9fc8cd8e96b90160cd30f/README.md)。版本固定为 `a3899e7add50f5c189d9fc8cd8e96b90160cd30f`。
-- 元数据及描述：[suno70k_metadata.jsonl](https://huggingface.co/datasets/lsfhuihuiff/suno70k/resolve/a3899e7add50f5c189d9fc8cd8e96b90160cd30f/suno70k_metadata.jsonl)、[qwen2_caption_postprocess.json](https://huggingface.co/datasets/lsfhuihuiff/suno70k/resolve/a3899e7add50f5c189d9fc8cd8e96b90160cd30f/qwen2_caption_postprocess.json)。哈希见 [metadata_verified.json](metadata_verified.json)。
-- 生成器 LoRA 接入证据：[lora_injection_audit.json](lora_injection_audit.json)，对当前 decoder 结构执行 PEFT 注入，并检查仅 LoRA 参数可训练；未运行数值前向或新歌曲训练。
-- 作者发布的是元数据和歌曲链接；公开链接可能失效。描述是自动属性，数据集声明的元数据许可不等于已核验每条音频的完整使用授权，论文需记录来源及数据用途。
+先检查全量清单、哈希、实际时长、重复音频和解码质量，再筛选需要的曲风、语言、歌词及详细描述。保留所有原始数据和筛选原因；原生成歌词可能没有被完整唱出，Qwen 属性描述也可能错误，需要独立检查。待筛选完成后按歌曲及关联版本分训练/验证/测试集，不沿用 192 首清单的划分充当全量划分。
 
-本地脚本已在服务器用模拟下载、临时音频和断点文件测试；尚未在 Windows/macOS 实机或本地真实 Suno 下载环境验证。
+训练仍按已确定的方向：保留 ACE 原生文字条件和歌词通路，先微调生成器 LoRA。自注意力＋交叉注意力约 550 万可训练参数，加前馈层约 1,022 万参数留作对照。接入结构已验证，实际训练未开始。之后同歌词、目标曲风、种子及采样配置比较原版与微调版的曲风、歌词和旋律保持。
+
+用户已有歌曲处理 pipeline 待同步后复用，本次没有查找其文档。完整数据集先下载、服务器后筛选，不再要求用户只下载预选批次。
+
+## 固定来源和验证
+
+作者数据版本 `a3899e7add50f5c189d9fc8cd8e96b90160cd30f`，数据卡与文件地址：
+
+- [数据说明](https://huggingface.co/datasets/lsfhuihuiff/suno70k/blob/a3899e7add50f5c189d9fc8cd8e96b90160cd30f/README.md)
+- [全部原始元数据](https://huggingface.co/datasets/lsfhuihuiff/suno70k/resolve/a3899e7add50f5c189d9fc8cd8e96b90160cd30f/suno70k_metadata.jsonl)
+- [全部属性描述](https://huggingface.co/datasets/lsfhuihuiff/suno70k/resolve/a3899e7add50f5c189d9fc8cd8e96b90160cd30f/qwen2_caption_postprocess.json)
+- [文件大小与 SHA256](metadata_verified.json)、[LoRA 接入证据](lora_injection_audit.json)
+
+全量清单已对照校验后的源文件，70379/70379 个 ID 和下载 URL 一致，无筛选。测试涵盖缺少歌词/描述的歌曲仍保留、跨曲风下载、断点续传、HTTP 截断不误标完成、重跑保留旧成功项、失败重试和打包。尚未验证本地实际全量下载、Windows/macOS 实机、链接全部有效或本批训练效果。
